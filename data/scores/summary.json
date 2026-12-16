@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-12-16T18:21:18.029Z",
+  "tolerances": {
+    "tempC": 1.6666666666666665,
+    "precipMm": 1.27,
+    "wetThresholdMm": 0.254
+  },
+  "sources": {}
+}
