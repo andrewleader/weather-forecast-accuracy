@@ -1,0 +1,212 @@
+[
+    {
+        "id": "https://api.weather.gov/stations/KSEA",
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -122.31361,
+                47.44472
+            ]
+        },
+        "properties": {
+            "@id": "https://api.weather.gov/stations/KSEA",
+            "@type": "wx:ObservationStation",
+            "elevation": {
+                "unitCode": "wmoUnit:m",
+                "value": 130.1496
+            },
+            "stationIdentifier": "KSEA",
+            "name": "Seattle, Seattle-Tacoma International Airport",
+            "timeZone": "America/Los_Angeles",
+            "provider": "ASOS-HFM",
+            "subProvider": "",
+            "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 19926.501674374
+            },
+            "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 207
+            },
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ316",
+            "county": "https://api.weather.gov/zones/county/WAC033",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ654"
+        }
+    },
+    {
+        "id": "https://api.weather.gov/stations/E0123",
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -122.53133,
+                47.67417
+            ]
+        },
+        "properties": {
+            "@id": "https://api.weather.gov/stations/E0123",
+            "@type": "wx:ObservationStation",
+            "elevation": {
+                "unitCode": "wmoUnit:m",
+                "value": 45.72
+            },
+            "stationIdentifier": "E0123",
+            "name": "EW0123 Bainbridge Island",
+            "timeZone": "America/Los_Angeles",
+            "provider": "APRSWXNET",
+            "subProvider": "",
+            "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 26593.895775702
+            },
+            "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 287
+            },
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ323",
+            "county": "https://api.weather.gov/zones/county/WAC035",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ654"
+        }
+    },
+    {
+        "id": "https://api.weather.gov/stations/TALPE",
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -121.418,
+                47.427
+            ]
+        },
+        "properties": {
+            "@id": "https://api.weather.gov/stations/TALPE",
+            "@type": "wx:ObservationStation",
+            "elevation": {
+                "unitCode": "wmoUnit:m",
+                "value": 905.8656
+            },
+            "stationIdentifier": "TALPE",
+            "name": "ALPENTAL EXIT",
+            "timeZone": "America/Los_Angeles",
+            "provider": "MesoWest",
+            "subProvider": "WA DOT",
+            "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 1824.0340884958
+            },
+            "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 76
+            },
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ303",
+            "county": "https://api.weather.gov/zones/county/WAC033",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ659"
+        }
+    },
+    {
+        "id": "https://api.weather.gov/stations/D4827",
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -121.77817,
+                47.49917
+            ]
+        },
+        "properties": {
+            "@id": "https://api.weather.gov/stations/D4827",
+            "@type": "wx:ObservationStation",
+            "elevation": {
+                "unitCode": "wmoUnit:m",
+                "value": 134.959344
+            },
+            "stationIdentifier": "D4827",
+            "name": "DW4827 North Bend",
+            "timeZone": "America/Los_Angeles",
+            "provider": "APRSWXNET",
+            "subProvider": "",
+            "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 26674.642933508
+            },
+            "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 288
+            },
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ307",
+            "county": "https://api.weather.gov/zones/county/WAC033",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ657"
+        }
+    },
+    {
+        "id": "https://api.weather.gov/stations/STRW1",
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -120.72028,
+                48.34694
+            ]
+        },
+        "properties": {
+            "@id": "https://api.weather.gov/stations/STRW1",
+            "@type": "wx:ObservationStation",
+            "elevation": {
+                "unitCode": "wmoUnit:m",
+                "value": 374.904
+            },
+            "stationIdentifier": "STRW1",
+            "name": "STEHEKIN-AIRSTRIP",
+            "timeZone": "America/Los_Angeles",
+            "provider": "RAWS",
+            "subProvider": "",
+            "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 35946.827069994
+            },
+            "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 218
+            },
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ048",
+            "county": "https://api.weather.gov/zones/county/WAC007",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ697"
+        }
+    },
+    {
+        "id": "https://api.weather.gov/stations/EKA01",
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -124.1602,
+                40.8098
+            ]
+        },
+        "properties": {
+            "@id": "https://api.weather.gov/stations/EKA01",
+            "@type": "wx:ObservationStation",
+            "elevation": {
+                "unitCode": "wmoUnit:m",
+                "value": 6.096
+            },
+            "stationIdentifier": "EKA01",
+            "name": "Eureka WFO",
+            "timeZone": "America/Los_Angeles",
+            "provider": "MesoWest",
+            "subProvider": "EKAWFO",
+            "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 1283.3882621847
+            },
+            "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 61
+            },
+            "forecast": "https://api.weather.gov/zones/forecast/CAZ103",
+            "county": "https://api.weather.gov/zones/county/CAC023",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/CAZ404"
+        }
+    }
+]

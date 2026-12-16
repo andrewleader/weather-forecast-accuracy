@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Forecast Accuracy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">Forecast verification</p><h1>Weather Forecast Accuracy</h1><p>How closely NOAA, Pirate Weather, and Open-Meteo forecasts matched NOAA station observations for daytime (9am-5pm) and overnight (8pm-8am) periods.</p><p><a class="page-link" href="details.html">Inspect a forecast day</a></p><p id="updated">Loading results...</p></header>
+    <section class="day-picker" aria-label="Choose results to show">
+      <label>Period<select id="window"><option value="day">Daytime 9am-5pm</option><option value="overnight">Overnight 8pm-8am</option></select></label>
+      <label>Measure<select id="metric"></select></label>
+    </section>
+    <section class="metric-guide" aria-labelledby="metric-guide-heading">
+      <h2 id="metric-guide-heading">Reading the results</h2>
+      <dl>
+        <div><dt>Average error</dt><dd>The typical size of the difference between forecast and observation. Lower is better.</dd></div>
+        <div><dt>Forecast tendency</dt><dd>Whether forecasts generally run too high (+) or too low (-).</dd></div>
+        <div id="tolerance-guide"><dt>Close enough</dt><dd></dd></div>
+        <div><dt>Comparisons</dt><dd>The number of forecast and observation pairs included in the result.</dd></div>
+      </dl>
+    </section>
+    <section id="results" aria-live="polite"></section>
+  </main>
+  <template id="source-template"><article><h2></h2><section class="score-group"><h3>Overall accuracy</h3><div class="table-host"></div></section><details class="location-scores"><summary>Accuracy by station</summary><div></div></details></article></template>
+  <script src="main.js?v=weather-1"></script>
+</body>
+</html>

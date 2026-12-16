@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forecast Day Detail | Weather Forecast Accuracy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">Forecast verification</p><h1>Forecast Day Detail</h1><p>Compare each source's forecast with what each station observed. Differences are forecast minus observed.</p><p><a class="page-link" href="index.html">Back to accuracy summary</a></p></header>
+    <section class="day-picker" aria-label="Choose forecast results">
+      <label>Forecast obtained date<select id="issued-date"></select></label>
+      <label>Target date<select id="target-date"></select></label>
+    </section>
+    <p id="detail-status" aria-live="polite">Loading forecast days...</p>
+    <section class="detail-table" aria-live="polite">
+      <table>
+        <thead><tr><th>Station</th><th>Period</th><th>Observed</th><th>NOAA / NWS</th><th>Pirate Weather</th><th>Open-Meteo</th></tr></thead>
+        <tbody id="detail-rows"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="details.js?v=weather-1"></script>
+</body>
+</html>
