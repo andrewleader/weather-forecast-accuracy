@@ -2,6 +2,8 @@
 
 A static, daily tracker that compares weather forecasts from **NOAA/NWS**, **Pirate Weather**, and **Open-Meteo** against observations from NOAA weather stations. It is modeled on `smoke-forecast-accuracy`.
 
+Live site at https://andrewleader.github.io/weather-forecast-accuracy/
+
 For every station in [STATIONS.json](STATIONS.json) it scores forecasts for two local-time periods:
 
 | Period | Local time | Measures |
