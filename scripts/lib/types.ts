@@ -1,4 +1,4 @@
-export type Source = "nws" | "pirate-weather" | "open-meteo";
+export type Source = "nws" | "pirate-weather" | "open-meteo" | "apple-weather";
 export type WindowKind = "day" | "overnight";
 export type Metric = "temp" | "precip";
 

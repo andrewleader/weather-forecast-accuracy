@@ -1,4 +1,4 @@
-const labels = { nws: "NOAA / NWS", "pirate-weather": "Pirate Weather", "open-meteo": "Open-Meteo" };
+const labels = { nws: "NOAA / NWS", "pirate-weather": "Pirate Weather", "open-meteo": "Open-Meteo", "apple-weather": "Apple Weather" };
 const windowSelect = document.querySelector("#window");
 const metricSelect = document.querySelector("#metric");
 let summary;

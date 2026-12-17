@@ -30,6 +30,10 @@ jobs:
       - run: npm run run:daily
         env:
           PIRATE_WEATHER_API_KEY: ${{ secrets.PIRATE_WEATHER_API_KEY }}
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+          APPLE_SERVICE_ID: ${{ vars.APPLE_SERVICE_ID }}
+          APPLE_KEY_ID: ${{ vars.APPLE_KEY_ID }}
+          APPLE_PRIVATE_KEY: ${{ secrets.APPLE_PRIVATE_KEY }}
           NWS_USER_AGENT: ${{ secrets.NWS_USER_AGENT }}
       - run: |
           git config user.name "github-actions[bot]"

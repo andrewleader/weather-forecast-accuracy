@@ -1,6 +1,6 @@
 # Weather Forecast Accuracy
 
-A static, daily tracker that compares weather forecasts from **NOAA/NWS**, **Pirate Weather**, and **Open-Meteo** against observations from NOAA weather stations. It is modeled on `smoke-forecast-accuracy`.
+A static, daily tracker that compares weather forecasts from **NOAA/NWS**, **Pirate Weather**, **Open-Meteo**, and **Apple Weather** (WeatherKit) against observations from NOAA weather stations. It is modeled on `smoke-forecast-accuracy`.
 
 Live site at https://andrewleader.github.io/weather-forecast-accuracy/
 
@@ -40,9 +40,23 @@ Set these values in `.env` (ignored by git):
 ```dotenv
 PIRATE_WEATHER_API_KEY=
 NWS_USER_AGENT=weather-forecast-accuracy (you@example.com)
+APPLE_TEAM_ID=
+APPLE_SERVICE_ID=
+APPLE_KEY_ID=
+APPLE_PRIVATE_KEY=
 ```
 
-`NWS_USER_AGENT` identifies you to api.weather.gov, which requires a contact in the `User-Agent`. Open-Meteo needs no key (free, non-commercial use). Without `PIRATE_WEATHER_API_KEY`, only the Pirate Weather source is skipped.
+`NWS_USER_AGENT` identifies you to api.weather.gov, which requires a contact in the `User-Agent`. Open-Meteo needs no key (free, non-commercial use). A source whose credentials are missing is skipped; the others still run.
+
+### Apple WeatherKit credentials
+
+WeatherKit's REST API needs an Apple Developer Program membership (500,000 calls/month included). In [Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources):
+
+1. **Team ID** – shown under Membership details (10 characters) → `APPLE_TEAM_ID`.
+2. **Identifier** – register an identifier with the WeatherKit capability enabled (an App ID, plus a Services ID such as `com.example.weatherkit-client`) → `APPLE_SERVICE_ID` is the identifier used as the token subject.
+3. **Key** – under Keys, create a key with **WeatherKit** enabled and download the `.p8` once → `APPLE_KEY_ID` (10 characters) and `APPLE_PRIVATE_KEY` (the full `.p8` text including the BEGIN/END lines).
+
+The scripts sign a short-lived ES256 token from these values; nothing else is needed. In `.env` the private key may be written on one line with `\n` between lines.
 
 ## Commands
 
@@ -75,7 +89,14 @@ site/                                            Static GitHub Pages dashboard
 Add these repository secrets:
 
 - `PIRATE_WEATHER_API_KEY`
+- `APPLE_PRIVATE_KEY`
 - `NWS_USER_AGENT` (for example `weather-forecast-accuracy (you@example.com)`)
+
+And these repository variables (Settings → Secrets and variables → Actions → Variables):
+
+- `APPLE_TEAM_ID`
+- `APPLE_SERVICE_ID`
+- `APPLE_KEY_ID`
 
 Set the repository's GitHub Pages source to **GitHub Actions**. The workflow commits updated `data/` files to the default branch and publishes `site/` and `data/`.
 

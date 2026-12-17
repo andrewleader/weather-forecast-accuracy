@@ -1,9 +1,10 @@
+import { appleDeveloperToken } from "./apple.js";
 import { HOUR_MS } from "./dates.js";
 import { getJson, nwsHeaders } from "./http.js";
 import type { HourlyForecast, Source, Station } from "./types.js";
 
-export const sources: Source[] = ["nws", "pirate-weather", "open-meteo"];
-export const sourceLabels: Record<Source, string> = { nws: "NOAA / NWS", "pirate-weather": "Pirate Weather", "open-meteo": "Open-Meteo" };
+export const sources: Source[] = ["nws", "pirate-weather", "open-meteo", "apple-weather"];
+export const sourceLabels: Record<Source, string> = { nws: "NOAA / NWS", "pirate-weather": "Pirate Weather", "open-meteo": "Open-Meteo", "apple-weather": "Apple Weather" };
 
 const hourStart = (ms: number) => new Date(Math.floor(ms / HOUR_MS) * HOUR_MS).toISOString();
 
@@ -73,8 +74,21 @@ async function openMeteo(station: Station): Promise<HourlyForecast[]> {
   return toSeries(hours);
 }
 
+async function appleWeather(station: Station): Promise<HourlyForecast[]> {
+  const url = `https://weatherkit.apple.com/api/v1/weather/en/${station.lat}/${station.lng}?dataSets=forecastHourly&timezone=UTC`;
+  const body = await getJson<{ forecastHourly?: { hours: Array<{ forecastStart: string; temperature?: number; precipitationAmount?: number }> } }>(
+    url, { Authorization: `Bearer ${appleDeveloperToken()}` });
+  const hours = new Map<number, { tempC: number | null; precipMm: number | null }>();
+  for (const hour of body.forecastHourly?.hours ?? []) {
+    // precipitationAmount is the liquid-equivalent accumulation (mm) over the hour starting at forecastStart.
+    hours.set(Date.parse(hour.forecastStart), { tempC: hour.temperature ?? null, precipMm: hour.precipitationAmount ?? null });
+  }
+  return toSeries(hours);
+}
+
 export const fetchers: Record<Source, (station: Station) => Promise<HourlyForecast[]>> = {
   nws,
   "pirate-weather": pirateWeather,
-  "open-meteo": openMeteo
+  "open-meteo": openMeteo,
+  "apple-weather": appleWeather
 };
