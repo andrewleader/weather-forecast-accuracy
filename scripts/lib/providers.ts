@@ -75,7 +75,11 @@ async function openMeteo(station: Station): Promise<HourlyForecast[]> {
 }
 
 async function appleWeather(station: Station): Promise<HourlyForecast[]> {
-  const url = `https://weatherkit.apple.com/api/v1/weather/en/${station.lat}/${station.lng}?dataSets=forecastHourly&timezone=UTC`;
+  // WeatherKit returns only 24 hours unless hourlyEnd is given; its hourly forecast extends 10 days.
+  const start = new Date(Math.floor(Date.now() / HOUR_MS) * HOUR_MS);
+  const end = new Date(start.getTime() + 240 * HOUR_MS);
+  const stamp = (date: Date) => date.toISOString().replace(".000Z", "Z");
+  const url = `https://weatherkit.apple.com/api/v1/weather/en/${station.lat}/${station.lng}?dataSets=forecastHourly&timezone=UTC&hourlyStart=${stamp(start)}&hourlyEnd=${stamp(end)}`;
   const body = await getJson<{ forecastHourly?: { hours: Array<{ forecastStart: string; temperature?: number; precipitationAmount?: number }> } }>(
     url, { Authorization: `Bearer ${appleDeveloperToken()}` });
   const hours = new Map<number, { tempC: number | null; precipMm: number | null }>();
