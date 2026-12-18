@@ -85,6 +85,7 @@ export interface ScoreSummary {
 
 export interface ForecastDaySummary {
   generatedAt: string;
+  stations: Array<{ id: string; label: string; timeZone: string }>;
   days: Array<{
     issuedDate: string;
     targetDate: string;

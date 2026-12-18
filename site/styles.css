@@ -23,4 +23,17 @@ table { width: 100%; border-collapse: collapse; margin-top: 14px; font: .9rem/1.
 .day-picker select { background: var(--panel); border: 1px solid var(--ink); border-radius: 3px; color: var(--ink); font: 1rem Georgia, "Times New Roman", serif; padding: 9px 34px 9px 10px; }
 .detail-table { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; box-shadow: 5px 5px 0 #d3dde1; overflow-x: auto; padding: 6px 20px 20px; }
 .detail-table td { text-align: left; white-space: normal; }
+.hourly-table td, .hourly-table th { text-align: center; white-space: nowrap; }
+.hourly-table th:first-child { text-align: left; }
+.hourly-table td.heat { background: color-mix(in srgb, var(--heat) var(--pct), #fff); }
+.hourly-table td.na { color: var(--muted); }
+.hourly-table td.observed { font-weight: 700; background: #eef3f5; }
+.hourly-table .val { display: block; }
+.hourly-table .delta { display: block; font-size: .78rem; opacity: .8; }
+.hourly-table tfoot tr:first-child th, .hourly-table tfoot tr:first-child td { border-top: 2px solid var(--ink); }
+.hourly-table tfoot th { font-size: .78rem; }
+.heat-legend { align-items: center; display: flex; flex-wrap: wrap; font: .8rem/1.3 ui-monospace, monospace; gap: 10px; margin-bottom: 18px; }
+.heat-legend[hidden] { display: none; }
+.heat-bar { border: 1px solid var(--line); display: inline-block; height: .9rem; width: 140px; }
+.hourly-notes { font-size: .9rem; margin-top: 16px; }
 @media (max-width: 600px) { main { padding: 44px 16px; } h1 { font-size: 2.3rem; } .metric-guide dl { grid-template-columns: 1fr; } article { padding: 14px; } .detail-table { padding: 6px 14px 14px; } th, td { padding: 10px 6px; } }

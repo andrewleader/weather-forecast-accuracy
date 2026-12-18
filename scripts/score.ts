@@ -56,5 +56,6 @@ const days = [...dayMap.values()]
   .filter((day) => issueDates.includes(day.issuedDate))
   .sort((a, b) => b.issuedDate.localeCompare(a.issuedDate) || a.targetDate.localeCompare(b.targetDate));
 for (const day of days) day.rows.sort((a, b) => a.label.localeCompare(b.label) || a.window.localeCompare(b.window));
-await writeJson(dataPath("details", "forecast-days.json"), { generatedAt: new Date().toISOString(), days } satisfies ForecastDaySummary, undefined);
+const stationList = [...stations.values()].map(({ id, label, timeZone }) => ({ id, label, timeZone }));
+await writeJson(dataPath("details", "forecast-days.json"), { generatedAt: new Date().toISOString(), stations: stationList, days } satisfies ForecastDaySummary, undefined);
 console.log(`Scored ${forecasts.length} forecast records; ${days.length} forecast days with observations.`);

@@ -82,6 +82,14 @@ data/details/forecast-days.json                  Per-day drill-down (most recent
 site/                                            Static GitHub Pages dashboard
 ```
 
+## Dashboard
+
+- **Accuracy summary** (`index.html`) – scores by source, lead time, period and measure.
+- **Forecast day detail** (`details.html`) – each source's window high/low/total against the observation.
+- **Hourly forecast vs observed** (`hourly.html`) – pick a forecast date, target date, station, period and measure (temperature or precipitation) to see every hour: the observed value, each source's forecast, and the difference, shaded by how far off it was. Rows at the bottom give the period high/low/total, the average hourly error, and the hourly tendency. Temperature is compared at the end of each hour; precipitation over the hour. Observed hourly temperature is the midpoint of the hour's lowest and highest readings.
+
+The hourly page reads `data/forecast-history` and `data/actuals` directly, so it needs no extra generated data.
+
 ## Scheduled Deployment
 
 [daily.yml](.github/workflows/daily.yml) runs every day at **6:07 PM Pacific** (the cron `timezone` handles DST). At that time the day period has ended and the overnight period that ended this morning is complete.

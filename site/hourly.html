@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hourly Forecast vs Observed | Weather Forecast Accuracy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">Forecast verification</p><h1>Hourly Forecast vs Observed</h1><p>Every hour of a scored period: what each source forecast, what the station observed, and how far off each forecast was.</p><p><a class="page-link" href="index.html">Accuracy summary</a> &middot; <a class="page-link" href="details.html">Forecast day detail</a></p></header>
+    <section class="day-picker" aria-label="Choose what to compare">
+      <label>Forecast obtained<select id="issued-date"></select></label>
+      <label>Target date<select id="target-date"></select></label>
+      <label>Station<select id="station"></select></label>
+      <label>Period<select id="period"></select></label>
+      <label>Measure<select id="metric"><option value="temp">Temperature</option><option value="precip">Liquid precipitation</option></select></label>
+    </section>
+    <p id="hourly-status" aria-live="polite">Loading forecast days...</p>
+    <div class="heat-legend" id="legend" hidden>
+      <span id="legend-low"></span><span class="heat-bar" id="legend-bar"></span><span id="legend-high"></span>
+    </div>
+    <section class="detail-table hourly-table" aria-live="polite">
+      <table>
+        <thead id="hourly-head"></thead>
+        <tbody id="hourly-rows"></tbody>
+        <tfoot id="hourly-foot"></tfoot>
+      </table>
+    </section>
+    <p class="hourly-notes" id="hourly-notes"></p>
+  </main>
+  <script src="hourly.js?v=hourly-2"></script>
+</body>
+</html>
