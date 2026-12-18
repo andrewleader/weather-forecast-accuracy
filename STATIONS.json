@@ -35,38 +35,30 @@
         }
     },
     {
-        "id": "https://api.weather.gov/stations/E0123",
+        "id": "https://api.weather.gov/stations/KPAE",
         "type": "Feature",
         "geometry": {
             "type": "Point",
             "coordinates": [
-                -122.53133,
-                47.67417
+                -122.28305,
+                47.92331
             ]
         },
         "properties": {
-            "@id": "https://api.weather.gov/stations/E0123",
+            "@id": "https://api.weather.gov/stations/KPAE",
             "@type": "wx:ObservationStation",
             "elevation": {
                 "unitCode": "wmoUnit:m",
-                "value": 45.72
+                "value": 157.8864
             },
-            "stationIdentifier": "E0123",
-            "name": "EW0123 Bainbridge Island",
+            "stationIdentifier": "KPAE",
+            "name": "Everett Snohomish County",
             "timeZone": "America/Los_Angeles",
-            "provider": "APRSWXNET",
+            "provider": "ASOS",
             "subProvider": "",
-            "distance": {
-                "unitCode": "wmoUnit:m",
-                "value": 26593.895775702
-            },
-            "bearing": {
-                "unitCode": "wmoUnit:degree_(angle)",
-                "value": 287
-            },
-            "forecast": "https://api.weather.gov/zones/forecast/WAZ323",
-            "county": "https://api.weather.gov/zones/county/WAC035",
-            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ654"
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ313",
+            "county": "https://api.weather.gov/zones/county/WAC061",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ653"
         }
     },
     {
@@ -105,105 +97,81 @@
         }
     },
     {
-        "id": "https://api.weather.gov/stations/D4827",
+        "id": "https://api.weather.gov/stations/KEAT",
         "type": "Feature",
         "geometry": {
             "type": "Point",
             "coordinates": [
-                -121.77817,
-                47.49917
+                -120.20121,
+                47.39749
             ]
         },
         "properties": {
-            "@id": "https://api.weather.gov/stations/D4827",
+            "@id": "https://api.weather.gov/stations/KEAT",
             "@type": "wx:ObservationStation",
             "elevation": {
                 "unitCode": "wmoUnit:m",
-                "value": 134.959344
+                "value": 373.9896
             },
-            "stationIdentifier": "D4827",
-            "name": "DW4827 North Bend",
+            "stationIdentifier": "KEAT",
+            "name": "Wenatchee - Pangborn Memorial Airport",
             "timeZone": "America/Los_Angeles",
-            "provider": "APRSWXNET",
+            "provider": "ASOS",
             "subProvider": "",
-            "distance": {
-                "unitCode": "wmoUnit:m",
-                "value": 26674.642933508
-            },
-            "bearing": {
-                "unitCode": "wmoUnit:degree_(angle)",
-                "value": 288
-            },
-            "forecast": "https://api.weather.gov/zones/forecast/WAZ307",
-            "county": "https://api.weather.gov/zones/county/WAC033",
-            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ657"
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ041",
+            "county": "https://api.weather.gov/zones/county/WAC017",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ705"
         }
     },
     {
-        "id": "https://api.weather.gov/stations/STRW1",
+        "id": "https://api.weather.gov/stations/KOMK",
         "type": "Feature",
         "geometry": {
             "type": "Point",
             "coordinates": [
-                -120.72028,
-                48.34694
+                -119.52086,
+                48.46116
             ]
         },
         "properties": {
-            "@id": "https://api.weather.gov/stations/STRW1",
+            "@id": "https://api.weather.gov/stations/KOMK",
             "@type": "wx:ObservationStation",
             "elevation": {
                 "unitCode": "wmoUnit:m",
-                "value": 374.904
+                "value": 394.1064
             },
-            "stationIdentifier": "STRW1",
-            "name": "STEHEKIN-AIRSTRIP",
+            "stationIdentifier": "KOMK",
+            "name": "Omak Airport",
             "timeZone": "America/Los_Angeles",
-            "provider": "RAWS",
+            "provider": "ASOS",
             "subProvider": "",
-            "distance": {
-                "unitCode": "wmoUnit:m",
-                "value": 35946.827069994
-            },
-            "bearing": {
-                "unitCode": "wmoUnit:degree_(angle)",
-                "value": 218
-            },
-            "forecast": "https://api.weather.gov/zones/forecast/WAZ048",
-            "county": "https://api.weather.gov/zones/county/WAC007",
-            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ697"
+            "forecast": "https://api.weather.gov/zones/forecast/WAZ043",
+            "county": "https://api.weather.gov/zones/county/WAC047",
+            "fireWeatherZone": "https://api.weather.gov/zones/fire/WAZ703"
         }
     },
     {
-        "id": "https://api.weather.gov/stations/EKA01",
+        "id": "https://api.weather.gov/stations/KACV",
         "type": "Feature",
         "geometry": {
             "type": "Point",
             "coordinates": [
-                -124.1602,
-                40.8098
+                -124.10861,
+                40.97806
             ]
         },
         "properties": {
-            "@id": "https://api.weather.gov/stations/EKA01",
+            "@id": "https://api.weather.gov/stations/KACV",
             "@type": "wx:ObservationStation",
             "elevation": {
                 "unitCode": "wmoUnit:m",
-                "value": 6.096
+                "value": 66.1416
             },
-            "stationIdentifier": "EKA01",
-            "name": "Eureka WFO",
+            "stationIdentifier": "KACV",
+            "name": "Arcata / Eureka, Arcata Airport",
             "timeZone": "America/Los_Angeles",
-            "provider": "MesoWest",
-            "subProvider": "EKAWFO",
-            "distance": {
-                "unitCode": "wmoUnit:m",
-                "value": 1283.3882621847
-            },
-            "bearing": {
-                "unitCode": "wmoUnit:degree_(angle)",
-                "value": 61
-            },
+            "provider": "ASOS",
+            "subProvider": "",
             "forecast": "https://api.weather.gov/zones/forecast/CAZ103",
             "county": "https://api.weather.gov/zones/county/CAC023",
             "fireWeatherZone": "https://api.weather.gov/zones/fire/CAZ404"
