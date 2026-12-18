@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:51:38.523Z",
+  "generatedAt": "2026-12-18T05:31:41.924Z",
   "tolerances": {
     "tempC": 1.6666666666666665,
     "precipMm": 1.27,
@@ -54,7 +54,7 @@
           }
         },
         "E0123": {
-          "label": "EW0123 Bainbridge Island",
+          "label": "E0123",
           "scores": {
             "day": {
               "temp": {
@@ -84,7 +84,7 @@
           }
         },
         "D4827": {
-          "label": "DW4827 North Bend",
+          "label": "D4827",
           "scores": {
             "day": {
               "temp": {
@@ -148,7 +148,7 @@
           }
         },
         "E0123": {
-          "label": "EW0123 Bainbridge Island",
+          "label": "E0123",
           "scores": {
             "day": {
               "temp": {
@@ -178,7 +178,7 @@
           }
         },
         "D4827": {
-          "label": "DW4827 North Bend",
+          "label": "D4827",
           "scores": {
             "day": {
               "temp": {
@@ -242,7 +242,7 @@
           }
         },
         "E0123": {
-          "label": "EW0123 Bainbridge Island",
+          "label": "E0123",
           "scores": {
             "day": {
               "temp": {
@@ -272,7 +272,7 @@
           }
         },
         "D4827": {
-          "label": "DW4827 North Bend",
+          "label": "D4827",
           "scores": {
             "day": {
               "temp": {
@@ -336,7 +336,7 @@
           }
         },
         "E0123": {
-          "label": "EW0123 Bainbridge Island",
+          "label": "E0123",
           "scores": {
             "day": {
               "temp": {
@@ -366,7 +366,7 @@
           }
         },
         "D4827": {
-          "label": "DW4827 North Bend",
+          "label": "D4827",
           "scores": {
             "day": {
               "temp": {

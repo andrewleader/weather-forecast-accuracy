@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:51:38.536Z",
+  "generatedAt": "2026-12-18T05:31:41.933Z",
   "days": [
     {
       "issuedDate": "2026-12-16",
@@ -35,7 +35,7 @@
         },
         {
           "stationId": "D4827",
-          "label": "DW4827 North Bend",
+          "label": "D4827",
           "window": "day",
           "leadDays": 1,
           "actual": {
@@ -62,36 +62,8 @@
           }
         },
         {
-          "stationId": "EKA01",
-          "label": "Eureka WFO",
-          "window": "day",
-          "leadDays": 1,
-          "actual": {
-            "tempC": null,
-            "precipMm": null
-          },
-          "forecasts": {
-            "nws": {
-              "tempC": 15,
-              "precipMm": 0
-            },
-            "pirate-weather": {
-              "tempC": 14.5,
-              "precipMm": 0
-            },
-            "open-meteo": {
-              "tempC": 13.3,
-              "precipMm": 0
-            },
-            "apple-weather": {
-              "tempC": 13.4,
-              "precipMm": 0
-            }
-          }
-        },
-        {
           "stationId": "E0123",
-          "label": "EW0123 Bainbridge Island",
+          "label": "E0123",
           "window": "day",
           "leadDays": 1,
           "actual": {
@@ -114,6 +86,34 @@
             "apple-weather": {
               "tempC": 8.5,
               "precipMm": 2.96
+            }
+          }
+        },
+        {
+          "stationId": "EKA01",
+          "label": "EKA01",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": null,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 15,
+              "precipMm": 0
+            },
+            "pirate-weather": {
+              "tempC": 14.5,
+              "precipMm": 0
+            },
+            "open-meteo": {
+              "tempC": 13.3,
+              "precipMm": 0
+            },
+            "apple-weather": {
+              "tempC": 13.4,
+              "precipMm": 0
             }
           }
         },
@@ -147,7 +147,7 @@
         },
         {
           "stationId": "STRW1",
-          "label": "STEHEKIN-AIRSTRIP",
+          "label": "STRW1",
           "window": "day",
           "leadDays": 1,
           "actual": {
