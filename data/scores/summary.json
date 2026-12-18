@@ -1,9 +1,386 @@
 {
-  "generatedAt": "2026-12-17T08:19:52.639Z",
+  "generatedAt": "2026-12-18T04:51:38.523Z",
   "tolerances": {
     "tempC": 1.6666666666666665,
     "precipMm": 1.27,
     "wetThresholdMm": 0.254
   },
-  "sources": {}
+  "sources": {
+    "nws": {
+      "overall": {
+        "day": {
+          "temp": {
+            "1": {
+              "count": 4,
+              "mae": 0.43,
+              "bias": 0.43,
+              "withinTolerancePct": 100
+            }
+          },
+          "precip": {
+            "1": {
+              "count": 1,
+              "mae": 2.1,
+              "bias": -2.1,
+              "withinTolerancePct": 0,
+              "wetDryHitPct": 100
+            }
+          }
+        }
+      },
+      "locations": {
+        "KSEA": {
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": 0.4,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 2.1,
+                  "bias": -2.1,
+                  "withinTolerancePct": 0,
+                  "wetDryHitPct": 100
+                }
+              }
+            }
+          }
+        },
+        "E0123": {
+          "label": "EW0123 Bainbridge Island",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0,
+                  "bias": 0,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "TALPE": {
+          "label": "ALPENTAL EXIT",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.8,
+                  "bias": 0.8,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "D4827": {
+          "label": "DW4827 North Bend",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.5,
+                  "bias": 0.5,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "pirate-weather": {
+      "overall": {
+        "day": {
+          "temp": {
+            "1": {
+              "count": 4,
+              "mae": 0.45,
+              "bias": 0.45,
+              "withinTolerancePct": 100
+            }
+          },
+          "precip": {
+            "1": {
+              "count": 1,
+              "mae": 0.45,
+              "bias": -0.45,
+              "withinTolerancePct": 100,
+              "wetDryHitPct": 100
+            }
+          }
+        }
+      },
+      "locations": {
+        "KSEA": {
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.3,
+                  "bias": 0.3,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.45,
+                  "bias": -0.45,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100
+                }
+              }
+            }
+          }
+        },
+        "E0123": {
+          "label": "EW0123 Bainbridge Island",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.2,
+                  "bias": 0.2,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "TALPE": {
+          "label": "ALPENTAL EXIT",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.8,
+                  "bias": 0.8,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "D4827": {
+          "label": "DW4827 North Bend",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.5,
+                  "bias": 0.5,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "open-meteo": {
+      "overall": {
+        "day": {
+          "temp": {
+            "1": {
+              "count": 4,
+              "mae": 1.18,
+              "bias": 0.83,
+              "withinTolerancePct": 75
+            }
+          },
+          "precip": {
+            "1": {
+              "count": 1,
+              "mae": 0.1,
+              "bias": 0.1,
+              "withinTolerancePct": 100,
+              "wetDryHitPct": 100
+            }
+          }
+        }
+      },
+      "locations": {
+        "KSEA": {
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.5,
+                  "bias": -0.5,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.1,
+                  "bias": 0.1,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100
+                }
+              }
+            }
+          }
+        },
+        "E0123": {
+          "label": "EW0123 Bainbridge Island",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.2,
+                  "bias": -0.2,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "TALPE": {
+          "label": "ALPENTAL EXIT",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 3.5,
+                  "bias": 3.5,
+                  "withinTolerancePct": 0
+                }
+              }
+            }
+          }
+        },
+        "D4827": {
+          "label": "DW4827 North Bend",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.5,
+                  "bias": 0.5,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "apple-weather": {
+      "overall": {
+        "day": {
+          "temp": {
+            "1": {
+              "count": 4,
+              "mae": 0.7,
+              "bias": -0.3,
+              "withinTolerancePct": 100
+            }
+          },
+          "precip": {
+            "1": {
+              "count": 1,
+              "mae": 0.84,
+              "bias": 0.84,
+              "withinTolerancePct": 100,
+              "wetDryHitPct": 100
+            }
+          }
+        }
+      },
+      "locations": {
+        "KSEA": {
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.2,
+                  "bias": -0.2,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.84,
+                  "bias": 0.84,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100
+                }
+              }
+            }
+          }
+        },
+        "E0123": {
+          "label": "EW0123 Bainbridge Island",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": -0.4,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "TALPE": {
+          "label": "ALPENTAL EXIT",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.8,
+                  "bias": 0.8,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        },
+        "D4827": {
+          "label": "DW4827 North Bend",
+          "scores": {
+            "day": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.4,
+                  "bias": -1.4,
+                  "withinTolerancePct": 100
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
 }

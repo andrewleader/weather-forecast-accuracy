@@ -1,4 +1,179 @@
 {
-  "generatedAt": "2026-12-17T08:19:52.640Z",
-  "days": []
+  "generatedAt": "2026-12-18T04:51:38.536Z",
+  "days": [
+    {
+      "issuedDate": "2026-12-16",
+      "targetDate": "2026-12-17",
+      "rows": [
+        {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 0.9,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 1.7,
+              "precipMm": 0.76
+            },
+            "pirate-weather": {
+              "tempC": 1.7,
+              "precipMm": 3.24
+            },
+            "open-meteo": {
+              "tempC": 4.4,
+              "precipMm": 2.5
+            },
+            "apple-weather": {
+              "tempC": 1.7,
+              "precipMm": 3.54
+            }
+          }
+        },
+        {
+          "stationId": "D4827",
+          "label": "DW4827 North Bend",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 7.8,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 8.3,
+              "precipMm": 0.8
+            },
+            "pirate-weather": {
+              "tempC": 8.3,
+              "precipMm": 2.57
+            },
+            "open-meteo": {
+              "tempC": 8.3,
+              "precipMm": 3.7
+            },
+            "apple-weather": {
+              "tempC": 6.4,
+              "precipMm": 3.19
+            }
+          }
+        },
+        {
+          "stationId": "EKA01",
+          "label": "Eureka WFO",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": null,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 15,
+              "precipMm": 0
+            },
+            "pirate-weather": {
+              "tempC": 14.5,
+              "precipMm": 0
+            },
+            "open-meteo": {
+              "tempC": 13.3,
+              "precipMm": 0
+            },
+            "apple-weather": {
+              "tempC": 13.4,
+              "precipMm": 0
+            }
+          }
+        },
+        {
+          "stationId": "E0123",
+          "label": "EW0123 Bainbridge Island",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 8.9,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 8.9,
+              "precipMm": 1.19
+            },
+            "pirate-weather": {
+              "tempC": 9.1,
+              "precipMm": 1.95
+            },
+            "open-meteo": {
+              "tempC": 8.7,
+              "precipMm": 2.2
+            },
+            "apple-weather": {
+              "tempC": 8.5,
+              "precipMm": 2.96
+            }
+          }
+        },
+        {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 9,
+            "precipMm": 2.4
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 9.4,
+              "precipMm": 0.3
+            },
+            "pirate-weather": {
+              "tempC": 9.3,
+              "precipMm": 1.95
+            },
+            "open-meteo": {
+              "tempC": 8.5,
+              "precipMm": 2.5
+            },
+            "apple-weather": {
+              "tempC": 8.8,
+              "precipMm": 3.24
+            }
+          }
+        },
+        {
+          "stationId": "STRW1",
+          "label": "STEHEKIN-AIRSTRIP",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": null,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 1.7,
+              "precipMm": 2.03
+            },
+            "pirate-weather": {
+              "tempC": 8.2,
+              "precipMm": 0.22
+            },
+            "open-meteo": {
+              "tempC": 7.8,
+              "precipMm": 1.5
+            },
+            "apple-weather": {
+              "tempC": 0,
+              "precipMm": 2.51
+            }
+          }
+        }
+      ]
+    }
+  ]
 }
