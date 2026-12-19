@@ -706,7 +706,7 @@
     "targetDate": "2026-12-25",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
+    "tempC": 7.3,
     "precipMm": 3.96
   },
   {
@@ -806,7 +806,7 @@
     "targetDate": "2026-12-25",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
+    "tempC": 6.9,
     "precipMm": 0.73
   },
   {
@@ -906,7 +906,7 @@
     "targetDate": "2026-12-25",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
+    "tempC": 0.1,
     "precipMm": 11.87
   },
   {
@@ -1006,7 +1006,7 @@
     "targetDate": "2026-12-25",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
+    "tempC": 0,
     "precipMm": 0.26
   },
   {
@@ -1106,7 +1106,7 @@
     "targetDate": "2026-12-25",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
+    "tempC": -0.3,
     "precipMm": 0.57
   },
   {
@@ -1206,7 +1206,7 @@
     "targetDate": "2026-12-25",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
+    "tempC": 12.1,
     "precipMm": 6.43
   },
   {
@@ -1216,8 +1216,8 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 2.8,
-    "precipMm": 8.2
+    "tempC": 2.3,
+    "precipMm": 5.7
   },
   {
     "stationId": "KSEA",
@@ -1226,8 +1226,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 4.8,
-    "precipMm": 2.9
+    "tempC": 4.4,
+    "precipMm": 0.4
   },
   {
     "stationId": "KSEA",
@@ -1236,8 +1236,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 0.1,
-    "precipMm": 18.35
+    "tempC": 0.4,
+    "precipMm": 8.6
   },
   {
     "stationId": "KSEA",
@@ -1246,8 +1246,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 1.2,
-    "precipMm": 15.95
+    "tempC": 1.1,
+    "precipMm": 21.43
   },
   {
     "stationId": "KSEA",
@@ -1326,8 +1326,8 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 0.7,
-    "precipMm": 13.3
+    "tempC": 2.8,
+    "precipMm": 5.8
   },
   {
     "stationId": "KPAE",
@@ -1336,8 +1336,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 3.8,
-    "precipMm": 0.4
+    "tempC": 4.3,
+    "precipMm": 0
   },
   {
     "stationId": "KPAE",
@@ -1346,8 +1346,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 1.1,
-    "precipMm": 7.83
+    "tempC": 0.9,
+    "precipMm": 1.8
   },
   {
     "stationId": "KPAE",
@@ -1356,8 +1356,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 1.3,
-    "precipMm": 2.9
+    "tempC": 1,
+    "precipMm": 25.05
   },
   {
     "stationId": "KPAE",
@@ -1436,8 +1436,8 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": -3.1,
-    "precipMm": 14
+    "tempC": -4.6,
+    "precipMm": 20.5
   },
   {
     "stationId": "TALPE",
@@ -1446,8 +1446,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 0.1,
-    "precipMm": 3.3
+    "tempC": -0.1,
+    "precipMm": 1.1
   },
   {
     "stationId": "TALPE",
@@ -1456,8 +1456,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -5.2,
-    "precipMm": 21.33
+    "tempC": -6,
+    "precipMm": 12.2
   },
   {
     "stationId": "TALPE",
@@ -1466,8 +1466,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": -2,
-    "precipMm": 12.2
+    "tempC": 0.2,
+    "precipMm": 4.1
   },
   {
     "stationId": "TALPE",
@@ -1546,7 +1546,7 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 0.1,
+    "tempC": 0.7,
     "precipMm": 0.8
   },
   {
@@ -1556,8 +1556,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 4.2,
-    "precipMm": 1.5
+    "tempC": 4.8,
+    "precipMm": 0
   },
   {
     "stationId": "KEAT",
@@ -1566,8 +1566,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -1.8,
-    "precipMm": 22.78
+    "tempC": -1.5,
+    "precipMm": 10.8
   },
   {
     "stationId": "KEAT",
@@ -1576,8 +1576,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 0.4,
-    "precipMm": 9.1
+    "tempC": -0.3,
+    "precipMm": 6.6
   },
   {
     "stationId": "KEAT",
@@ -1656,7 +1656,7 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 0.8,
+    "tempC": 0.3,
     "precipMm": 0
   },
   {
@@ -1666,7 +1666,7 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 4.4,
+    "tempC": 5.6,
     "precipMm": 0
   },
   {
@@ -1676,8 +1676,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -2.6,
-    "precipMm": 9.08
+    "tempC": -1.3,
+    "precipMm": 1.1
   },
   {
     "stationId": "KOMK",
@@ -1686,8 +1686,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": -1.2,
-    "precipMm": 3.38
+    "tempC": -0.7,
+    "precipMm": 4.01
   },
   {
     "stationId": "KOMK",
@@ -1766,8 +1766,8 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 8.5,
-    "precipMm": 0.7
+    "tempC": 9.8,
+    "precipMm": 0
   },
   {
     "stationId": "KACV",
@@ -1777,7 +1777,7 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 13.1,
-    "precipMm": 1.8
+    "precipMm": 0.4
   },
   {
     "stationId": "KACV",
@@ -1786,8 +1786,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 8.8,
-    "precipMm": 8
+    "tempC": 11.3,
+    "precipMm": 0.8
   },
   {
     "stationId": "KACV",
@@ -1796,8 +1796,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 14.1,
-    "precipMm": 14.13
+    "tempC": 11.4,
+    "precipMm": 33.68
   },
   {
     "stationId": "KACV",
@@ -1876,8 +1876,8 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 4.2,
-    "precipMm": 2.37
+    "tempC": 4.3,
+    "precipMm": 2.01
   },
   {
     "stationId": "KSEA",
@@ -1887,7 +1887,7 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 6.2,
-    "precipMm": 0.8
+    "precipMm": 0.5
   },
   {
     "stationId": "KSEA",
@@ -1897,7 +1897,7 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": 2.7,
-    "precipMm": 4.35
+    "precipMm": 1.77
   },
   {
     "stationId": "KSEA",
@@ -1907,7 +1907,7 @@
     "leadDays": 2,
     "window": "day",
     "tempC": 2,
-    "precipMm": 18.87
+    "precipMm": 19.95
   },
   {
     "stationId": "KSEA",
@@ -1986,8 +1986,8 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 3.2,
-    "precipMm": 8.9
+    "tempC": 3.3,
+    "precipMm": 7.71
   },
   {
     "stationId": "KPAE",
@@ -1996,8 +1996,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 4.9,
-    "precipMm": 1.3
+    "tempC": 5,
+    "precipMm": 1.15
   },
   {
     "stationId": "KPAE",
@@ -2006,8 +2006,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 1.8,
-    "precipMm": 2.37
+    "tempC": 1.6,
+    "precipMm": 0.33
   },
   {
     "stationId": "KPAE",
@@ -2016,8 +2016,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 2.2,
-    "precipMm": 10.96
+    "tempC": 2.1,
+    "precipMm": 14.92
   },
   {
     "stationId": "KPAE",
@@ -2097,7 +2097,7 @@
     "leadDays": 0,
     "window": "overnight",
     "tempC": -2,
-    "precipMm": 26.38
+    "precipMm": 25.45
   },
   {
     "stationId": "TALPE",
@@ -2106,8 +2106,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": -1.2,
-    "precipMm": 3.85
+    "tempC": -1.4,
+    "precipMm": 3.9
   },
   {
     "stationId": "TALPE",
@@ -2117,7 +2117,7 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": -3.8,
-    "precipMm": 8.84
+    "precipMm": 5.3
   },
   {
     "stationId": "TALPE",
@@ -2127,7 +2127,7 @@
     "leadDays": 2,
     "window": "day",
     "tempC": -1.4,
-    "precipMm": 13.6
+    "precipMm": 12.07
   },
   {
     "stationId": "TALPE",
@@ -2207,7 +2207,7 @@
     "leadDays": 0,
     "window": "overnight",
     "tempC": 1.2,
-    "precipMm": 2.13
+    "precipMm": 2
   },
   {
     "stationId": "KEAT",
@@ -2217,7 +2217,7 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 3.6,
-    "precipMm": 0.39
+    "precipMm": 0.18
   },
   {
     "stationId": "KEAT",
@@ -2227,7 +2227,7 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": -1.1,
-    "precipMm": 12.14
+    "precipMm": 5.95
   },
   {
     "stationId": "KEAT",
@@ -2236,8 +2236,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": -0.4,
-    "precipMm": 10.29
+    "tempC": -0.2,
+    "precipMm": 9.38
   },
   {
     "stationId": "KEAT",
@@ -2317,7 +2317,7 @@
     "leadDays": 0,
     "window": "overnight",
     "tempC": 0.2,
-    "precipMm": 0.7
+    "precipMm": 0.68
   },
   {
     "stationId": "KOMK",
@@ -2326,7 +2326,7 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 4.3,
+    "tempC": 4.4,
     "precipMm": 0
   },
   {
@@ -2336,8 +2336,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -1.7,
-    "precipMm": 4.16
+    "tempC": -1.3,
+    "precipMm": 0.3
   },
   {
     "stationId": "KOMK",
@@ -2346,8 +2346,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 0.6,
-    "precipMm": 3.08
+    "tempC": 0.4,
+    "precipMm": 3.91
   },
   {
     "stationId": "KOMK",
@@ -2426,7 +2426,7 @@
     "targetDate": "2026-12-18",
     "leadDays": 0,
     "window": "overnight",
-    "tempC": 10.3,
+    "tempC": 10.1,
     "precipMm": 0
   },
   {
@@ -2436,8 +2436,8 @@
     "targetDate": "2026-12-19",
     "leadDays": 1,
     "window": "day",
-    "tempC": 14.4,
-    "precipMm": 0.53
+    "tempC": 14.3,
+    "precipMm": 0.56
   },
   {
     "stationId": "KACV",
@@ -2447,7 +2447,7 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": 11.7,
-    "precipMm": 1.66
+    "precipMm": 0.95
   },
   {
     "stationId": "KACV",
@@ -2456,8 +2456,8 @@
     "targetDate": "2026-12-20",
     "leadDays": 2,
     "window": "day",
-    "tempC": 14,
-    "precipMm": 13.23
+    "tempC": 13.9,
+    "precipMm": 13.49
   },
   {
     "stationId": "KACV",
