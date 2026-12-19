@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:45:43.129Z",
+  "generatedAt": "2026-12-19T17:56:06.014Z",
   "tolerances": {
     "tempC": 1.6666666666666665,
     "precipMm": 1.27,
@@ -47,20 +47,35 @@
         "overnight": {
           "temp": {
             "1": {
+              "count": 8,
+              "mae": 0.99,
+              "bias": 0.64,
+              "withinTolerancePct": 87.5
+            },
+            "2": {
               "count": 2,
-              "mae": 0.8,
-              "bias": 0.8,
-              "withinTolerancePct": 100
+              "mae": 1.4,
+              "bias": 0.6,
+              "withinTolerancePct": 50
             }
           },
           "precip": {
             "1": {
+              "count": 6,
+              "mae": 1.31,
+              "bias": -1.25,
+              "withinTolerancePct": 66.7,
+              "wetDryHitPct": 100,
+              "hourlyWetDryHits": 64,
+              "hourlyWetDryTotal": 72
+            },
+            "2": {
               "count": 1,
-              "mae": 3.79,
-              "bias": -3.79,
+              "mae": 1.46,
+              "bias": -1.46,
               "withinTolerancePct": 0,
               "wetDryHitPct": 100,
-              "hourlyWetDryHits": 9,
+              "hourlyWetDryHits": 4,
               "hourlyWetDryTotal": 12
             }
           }
@@ -109,20 +124,35 @@
             "overnight": {
               "temp": {
                 "1": {
+                  "count": 2,
+                  "mae": 1.15,
+                  "bias": 1.15,
+                  "withinTolerancePct": 50
+                },
+                "2": {
                   "count": 1,
-                  "mae": 0.3,
-                  "bias": 0.3,
-                  "withinTolerancePct": 100
+                  "mae": 2,
+                  "bias": 2,
+                  "withinTolerancePct": 0
                 }
               },
               "precip": {
                 "1": {
-                  "count": 1,
-                  "mae": 3.79,
-                  "bias": -3.79,
+                  "count": 2,
+                  "mae": 3.35,
+                  "bias": -3.34,
                   "withinTolerancePct": 0,
                   "wetDryHitPct": 100,
-                  "hourlyWetDryHits": 9,
+                  "hourlyWetDryHits": 21,
+                  "hourlyWetDryTotal": 24
+                },
+                "2": {
+                  "count": 1,
+                  "mae": 1.46,
+                  "bias": -1.46,
+                  "withinTolerancePct": 0,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 4,
                   "hourlyWetDryTotal": 12
                 }
               }
@@ -166,9 +196,15 @@
             "overnight": {
               "temp": {
                 "1": {
+                  "count": 2,
+                  "mae": 0.75,
+                  "bias": 0.55,
+                  "withinTolerancePct": 100
+                },
+                "2": {
                   "count": 1,
-                  "mae": 1.3,
-                  "bias": 1.3,
+                  "mae": 0.8,
+                  "bias": -0.8,
                   "withinTolerancePct": 100
                 }
               }
@@ -213,6 +249,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.6,
+                  "bias": 1.6,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.97,
+                  "bias": -0.97,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 7,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -237,6 +294,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.1,
+                  "bias": -1.1,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.17,
+                  "bias": 0.17,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -265,6 +343,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.1,
+                  "bias": -0.1,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0,
+                  "bias": 0,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -289,6 +388,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.3,
+                  "bias": 1.3,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0,
+                  "bias": 0,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -337,20 +457,35 @@
         "overnight": {
           "temp": {
             "1": {
+              "count": 8,
+              "mae": 1.38,
+              "bias": 1.38,
+              "withinTolerancePct": 62.5
+            },
+            "2": {
               "count": 2,
-              "mae": 1,
-              "bias": 1,
-              "withinTolerancePct": 100
+              "mae": 1.55,
+              "bias": 1.55,
+              "withinTolerancePct": 50
             }
           },
           "precip": {
             "1": {
+              "count": 6,
+              "mae": 1.24,
+              "bias": -0.83,
+              "withinTolerancePct": 66.7,
+              "wetDryHitPct": 83.3,
+              "hourlyWetDryHits": 50,
+              "hourlyWetDryTotal": 72
+            },
+            "2": {
               "count": 1,
-              "mae": 2.69,
-              "bias": -2.69,
+              "mae": 1.97,
+              "bias": -1.97,
               "withinTolerancePct": 0,
               "wetDryHitPct": 100,
-              "hourlyWetDryHits": 4,
+              "hourlyWetDryHits": 10,
               "hourlyWetDryTotal": 12
             }
           }
@@ -399,20 +534,35 @@
             "overnight": {
               "temp": {
                 "1": {
+                  "count": 2,
+                  "mae": 1.8,
+                  "bias": 1.8,
+                  "withinTolerancePct": 50
+                },
+                "2": {
                   "count": 1,
-                  "mae": 0.8,
-                  "bias": 0.8,
-                  "withinTolerancePct": 100
+                  "mae": 2.9,
+                  "bias": 2.9,
+                  "withinTolerancePct": 0
                 }
               },
               "precip": {
                 "1": {
-                  "count": 1,
-                  "mae": 2.69,
-                  "bias": -2.69,
+                  "count": 2,
+                  "mae": 2.56,
+                  "bias": -2.56,
                   "withinTolerancePct": 0,
                   "wetDryHitPct": 100,
-                  "hourlyWetDryHits": 4,
+                  "hourlyWetDryHits": 9,
+                  "hourlyWetDryTotal": 24
+                },
+                "2": {
+                  "count": 1,
+                  "mae": 1.97,
+                  "bias": -1.97,
+                  "withinTolerancePct": 0,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 10,
                   "hourlyWetDryTotal": 12
                 }
               }
@@ -456,9 +606,15 @@
             "overnight": {
               "temp": {
                 "1": {
+                  "count": 2,
+                  "mae": 0.6,
+                  "bias": 0.6,
+                  "withinTolerancePct": 100
+                },
+                "2": {
                   "count": 1,
-                  "mae": 1.2,
-                  "bias": 1.2,
+                  "mae": 0.2,
+                  "bias": 0.2,
                   "withinTolerancePct": 100
                 }
               }
@@ -503,6 +659,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.9,
+                  "bias": 1.9,
+                  "withinTolerancePct": 0
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.09,
+                  "bias": -1.09,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 5,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -527,6 +704,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.8,
+                  "bias": 0.8,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0,
+                  "bias": 0,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -555,6 +753,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.8,
+                  "bias": 0.8,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.21,
+                  "bias": 1.21,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 0,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -579,6 +798,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 2.7,
+                  "bias": 2.7,
+                  "withinTolerancePct": 0
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0,
+                  "bias": 0,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -627,20 +867,35 @@
         "overnight": {
           "temp": {
             "1": {
-              "count": 2,
-              "mae": 0.5,
+              "count": 8,
+              "mae": 1.25,
               "bias": 0.2,
-              "withinTolerancePct": 100
+              "withinTolerancePct": 62.5
+            },
+            "2": {
+              "count": 2,
+              "mae": 2.7,
+              "bias": 0.6,
+              "withinTolerancePct": 0
             }
           },
           "precip": {
             "1": {
+              "count": 6,
+              "mae": 1.62,
+              "bias": -1.22,
+              "withinTolerancePct": 66.7,
+              "wetDryHitPct": 66.7,
+              "hourlyWetDryHits": 56,
+              "hourlyWetDryTotal": 72
+            },
+            "2": {
               "count": 1,
-              "mae": 6.5,
-              "bias": -6.5,
-              "withinTolerancePct": 0,
+              "mae": 0.5,
+              "bias": -0.5,
+              "withinTolerancePct": 100,
               "wetDryHitPct": 100,
-              "hourlyWetDryHits": 7,
+              "hourlyWetDryHits": 10,
               "hourlyWetDryTotal": 12
             }
           }
@@ -689,20 +944,35 @@
             "overnight": {
               "temp": {
                 "1": {
-                  "count": 1,
-                  "mae": 0.3,
-                  "bias": -0.3,
+                  "count": 2,
+                  "mae": 0.4,
+                  "bias": -0.4,
                   "withinTolerancePct": 100
+                },
+                "2": {
+                  "count": 1,
+                  "mae": 3.3,
+                  "bias": 3.3,
+                  "withinTolerancePct": 0
                 }
               },
               "precip": {
                 "1": {
-                  "count": 1,
-                  "mae": 6.5,
-                  "bias": -6.5,
-                  "withinTolerancePct": 0,
+                  "count": 2,
+                  "mae": 3.45,
+                  "bias": -3.05,
+                  "withinTolerancePct": 50,
                   "wetDryHitPct": 100,
-                  "hourlyWetDryHits": 7,
+                  "hourlyWetDryHits": 15,
+                  "hourlyWetDryTotal": 24
+                },
+                "2": {
+                  "count": 1,
+                  "mae": 0.5,
+                  "bias": -0.5,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 10,
                   "hourlyWetDryTotal": 12
                 }
               }
@@ -746,10 +1016,16 @@
             "overnight": {
               "temp": {
                 "1": {
+                  "count": 2,
+                  "mae": 1.65,
+                  "bias": -0.95,
+                  "withinTolerancePct": 50
+                },
+                "2": {
                   "count": 1,
-                  "mae": 0.7,
-                  "bias": 0.7,
-                  "withinTolerancePct": 100
+                  "mae": 2.1,
+                  "bias": -2.1,
+                  "withinTolerancePct": 0
                 }
               }
             }
@@ -793,6 +1069,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": 0.4,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 2.01,
+                  "bias": -2.01,
+                  "withinTolerancePct": 0,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 7,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -817,6 +1114,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.8,
+                  "bias": -0.8,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": 0.4,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 0,
+                  "hourlyWetDryHits": 11,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -845,6 +1163,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.8,
+                  "bias": 1.8,
+                  "withinTolerancePct": 0
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": 0.4,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 0,
+                  "hourlyWetDryHits": 11,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -869,6 +1208,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 2.9,
+                  "bias": 2.9,
+                  "withinTolerancePct": 0
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0,
+                  "bias": 0,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -917,20 +1277,35 @@
         "overnight": {
           "temp": {
             "1": {
+              "count": 8,
+              "mae": 1.21,
+              "bias": 0.51,
+              "withinTolerancePct": 87.5
+            },
+            "2": {
               "count": 2,
-              "mae": 0.7,
-              "bias": -0.1,
-              "withinTolerancePct": 100
+              "mae": 1.4,
+              "bias": 0.4,
+              "withinTolerancePct": 50
             }
           },
           "precip": {
             "1": {
+              "count": 6,
+              "mae": 1.41,
+              "bias": -0.25,
+              "withinTolerancePct": 50,
+              "wetDryHitPct": 66.7,
+              "hourlyWetDryHits": 52,
+              "hourlyWetDryTotal": 72
+            },
+            "2": {
               "count": 1,
-              "mae": 2.36,
-              "bias": -2.36,
-              "withinTolerancePct": 0,
+              "mae": 0.83,
+              "bias": 0.83,
+              "withinTolerancePct": 100,
               "wetDryHitPct": 100,
-              "hourlyWetDryHits": 8,
+              "hourlyWetDryHits": 4,
               "hourlyWetDryTotal": 12
             }
           }
@@ -979,20 +1354,35 @@
             "overnight": {
               "temp": {
                 "1": {
-                  "count": 1,
-                  "mae": 0.8,
-                  "bias": -0.8,
+                  "count": 2,
+                  "mae": 0.95,
+                  "bias": 0.15,
                   "withinTolerancePct": 100
+                },
+                "2": {
+                  "count": 1,
+                  "mae": 1.8,
+                  "bias": 1.8,
+                  "withinTolerancePct": 0
                 }
               },
               "precip": {
                 "1": {
-                  "count": 1,
-                  "mae": 2.36,
-                  "bias": -2.36,
+                  "count": 2,
+                  "mae": 2.48,
+                  "bias": -2.48,
                   "withinTolerancePct": 0,
                   "wetDryHitPct": 100,
-                  "hourlyWetDryHits": 8,
+                  "hourlyWetDryHits": 15,
+                  "hourlyWetDryTotal": 24
+                },
+                "2": {
+                  "count": 1,
+                  "mae": 0.83,
+                  "bias": 0.83,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 4,
                   "hourlyWetDryTotal": 12
                 }
               }
@@ -1036,9 +1426,15 @@
             "overnight": {
               "temp": {
                 "1": {
+                  "count": 2,
+                  "mae": 1,
+                  "bias": -0.4,
+                  "withinTolerancePct": 100
+                },
+                "2": {
                   "count": 1,
-                  "mae": 0.6,
-                  "bias": 0.6,
+                  "mae": 1,
+                  "bias": -1,
                   "withinTolerancePct": 100
                 }
               }
@@ -1083,6 +1479,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": 0.4,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.69,
+                  "bias": 0.69,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 3,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -1107,6 +1524,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.6,
+                  "bias": -0.6,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 2.1,
+                  "bias": 2.1,
+                  "withinTolerancePct": 0,
+                  "wetDryHitPct": 0,
+                  "hourlyWetDryHits": 10,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }
@@ -1135,6 +1573,27 @@
                   "hourlyWetDryTotal": 8
                 }
               }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.6,
+                  "bias": 0.6,
+                  "withinTolerancePct": 100
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.44,
+                  "bias": 0.44,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 0,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
+                }
+              }
             }
           }
         },
@@ -1159,6 +1618,27 @@
                   "wetDryHitPct": 100,
                   "hourlyWetDryHits": 8,
                   "hourlyWetDryTotal": 8
+                }
+              }
+            },
+            "overnight": {
+              "temp": {
+                "1": {
+                  "count": 1,
+                  "mae": 4.2,
+                  "bias": 4.2,
+                  "withinTolerancePct": 0
+                }
+              },
+              "precip": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.24,
+                  "bias": 0.24,
+                  "withinTolerancePct": 100,
+                  "wetDryHitPct": 100,
+                  "hourlyWetDryHits": 12,
+                  "hourlyWetDryTotal": 12
                 }
               }
             }

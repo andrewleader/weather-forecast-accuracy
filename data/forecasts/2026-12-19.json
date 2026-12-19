@@ -1,0 +1,2472 @@
+[
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 2.2,
+    "precipMm": 4.74
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 3.3,
+    "precipMm": 11.47
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 1.1,
+    "precipMm": 1.86
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 2.8,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -1.7,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 1.7,
+    "precipMm": 0.55
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -0.6,
+    "precipMm": 0.76
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 5.6,
+    "precipMm": 5.16
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 5,
+    "precipMm": 5.25
+  },
+  {
+    "stationId": "KSEA",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": null,
+    "precipMm": 3.56
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 1.7,
+    "precipMm": 1.69
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 3.3,
+    "precipMm": 8.93
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 1.1,
+    "precipMm": 1.86
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.3,
+    "precipMm": 0.08
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -1.1,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.8,
+    "precipMm": 0.34
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 0.6,
+    "precipMm": 1.1
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 6.7,
+    "precipMm": 6.65
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 6.7,
+    "precipMm": 3.89
+  },
+  {
+    "stationId": "KPAE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": null,
+    "precipMm": 3.13
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -3.3,
+    "precipMm": 9.57
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": -1.7,
+    "precipMm": 13.72
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.4,
+    "precipMm": 9.14
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -3.9,
+    "precipMm": 4.32
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -7.8,
+    "precipMm": 0.42
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3.9,
+    "precipMm": 0.93
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -7.8,
+    "precipMm": 8.3
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -1.7,
+    "precipMm": 12.11
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -2.2,
+    "precipMm": 8.64
+  },
+  {
+    "stationId": "TALPE",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": null,
+    "precipMm": 4.15
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -1.7,
+    "precipMm": 9.82
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": -0.6,
+    "precipMm": 7.96
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -5,
+    "precipMm": 1.1
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -1.1,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -8.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3.9,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -8.9,
+    "precipMm": 0.42
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -2.8,
+    "precipMm": 1.02
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -4.4,
+    "precipMm": 0.17
+  },
+  {
+    "stationId": "KEAT",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": null,
+    "precipMm": 1.19
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -2.8,
+    "precipMm": 1.35
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.6,
+    "precipMm": 2.88
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.4,
+    "precipMm": 1.35
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -1.7,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -10.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -5.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -11.1,
+    "precipMm": 0.17
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -2.2,
+    "precipMm": 1.27
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -3.9,
+    "precipMm": 0.34
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": null,
+    "precipMm": 1.23
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 11.7,
+    "precipMm": 1.35
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 13.3,
+    "precipMm": 15.49
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.9,
+    "precipMm": 14.39
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7.8,
+    "precipMm": 5.29
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 0,
+    "precipMm": 2.96
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 9.4,
+    "precipMm": 0.04
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -0.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 11.1,
+    "precipMm": 14.82
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 5,
+    "precipMm": 13.72
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 12.8,
+    "precipMm": 5.33
+  },
+  {
+    "stationId": "KACV",
+    "source": "nws",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 6.1,
+    "precipMm": null
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 2.5,
+    "precipMm": 1.7
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 2.8,
+    "precipMm": 14.41
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 0.9,
+    "precipMm": 5.16
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.3,
+    "precipMm": 0.43
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -1.1,
+    "precipMm": 0.02
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 1.7,
+    "precipMm": 0.09
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 0.1,
+    "precipMm": 0.22
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 5.9,
+    "precipMm": 4.81
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 4.8,
+    "precipMm": 9.57
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 1.5,
+    "precipMm": 0.88
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 3,
+    "precipMm": 7.82
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 0.7,
+    "precipMm": 4.14
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.3,
+    "precipMm": 0.18
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -0.9,
+    "precipMm": 0.02
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.2,
+    "precipMm": 0.07
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -0.4,
+    "precipMm": 0.15
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 5.6,
+    "precipMm": 1.98
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 4.6,
+    "precipMm": 2.26
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -3.5,
+    "precipMm": 2.16
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": -2.3,
+    "precipMm": 7.12
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.7,
+    "precipMm": 8.72
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -3.7,
+    "precipMm": 4.58
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -7.9,
+    "precipMm": 0.72
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3.7,
+    "precipMm": 0.08
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -7.3,
+    "precipMm": 0.28
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -1.4,
+    "precipMm": 15.03
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -1.6,
+    "precipMm": 22.76
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -1.2,
+    "precipMm": 1.34
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.9,
+    "precipMm": 4.83
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -2.3,
+    "precipMm": 1.63
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 0,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -8.7,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -9,
+    "precipMm": 0.02
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -2.4,
+    "precipMm": 0.77
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 0.97
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -2.2,
+    "precipMm": 0.34
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0,
+    "precipMm": 2.31
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -3.5,
+    "precipMm": 3.06
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -1.2,
+    "precipMm": 0.15
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -9.4,
+    "precipMm": 0.11
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -5.2,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -10.5,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -2.2,
+    "precipMm": 1.3
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -4.3,
+    "precipMm": 0.93
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 11,
+    "precipMm": 2.29
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 13.2,
+    "precipMm": 11.68
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 2.4,
+    "precipMm": 12.95
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7,
+    "precipMm": 3.85
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 1.3,
+    "precipMm": 1.35
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 8.9,
+    "precipMm": 0.13
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 0.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 10.2,
+    "precipMm": 12.49
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 5.5,
+    "precipMm": 16
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 1,
+    "precipMm": 2.9
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.9,
+    "precipMm": 33.6
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -0.9,
+    "precipMm": 0.6
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.9,
+    "precipMm": 1.8
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -1.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.7,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 1.9,
+    "precipMm": 0.5
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 4.3,
+    "precipMm": 1.9
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 2.7,
+    "precipMm": 9.6
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 6.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 1.7,
+    "precipMm": 0.4
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 1.3,
+    "precipMm": 0.4
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.9,
+    "precipMm": 32.2
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 0.2,
+    "precipMm": 4.03
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 2.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -3.7,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.1,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -3.6,
+    "precipMm": 0.7
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 2,
+    "precipMm": 5.9
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 2.3,
+    "precipMm": 1.6
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 0.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 7
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 9.4
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -5.3,
+    "precipMm": 16.88
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -2,
+    "precipMm": 14.8
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -13,
+    "precipMm": 0.8
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -2.4,
+    "precipMm": 0.1
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -7.2,
+    "precipMm": 2.5
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -1.7,
+    "precipMm": 6.1
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -5.5,
+    "precipMm": 4
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -2.8,
+    "precipMm": 0
+  },
+  {
+    "stationId": "TALPE",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": -5,
+    "precipMm": 0.3
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -1.4,
+    "precipMm": 4.7
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 9.7
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 1.1
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 0.5,
+    "precipMm": 0.3
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -12.4,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -12.5,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -3.2,
+    "precipMm": 2
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -10.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -2.4,
+    "precipMm": 0.4
+  },
+  {
+    "stationId": "KEAT",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": -3,
+    "precipMm": 9.6
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -0.4,
+    "precipMm": 0.8
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.3,
+    "precipMm": 5.5
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.3,
+    "precipMm": 5.18
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 0,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -10.2,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -4.4,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -12.5,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -3.7,
+    "precipMm": 1.8
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -12.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -4.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": -4.8,
+    "precipMm": 0.9
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 11.3,
+    "precipMm": 1.4
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 11.6,
+    "precipMm": 10.5
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 4.4,
+    "precipMm": 10.58
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 6.8,
+    "precipMm": 4.9
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 3.5,
+    "precipMm": 3.2
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 9.2,
+    "precipMm": 0.3
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 2.1,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 6.1,
+    "precipMm": 4.9
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -0.5,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 9.1,
+    "precipMm": 17.2
+  },
+  {
+    "stationId": "KACV",
+    "source": "open-meteo",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 7.4,
+    "precipMm": 17.9
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 3.1,
+    "precipMm": 0.32
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 3.2,
+    "precipMm": 14.59
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 0.3,
+    "precipMm": 3.75
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 4,
+    "precipMm": 0.6
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -1.8,
+    "precipMm": 0.27
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -0.4,
+    "precipMm": 0.32
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 9.1,
+    "precipMm": 5.08
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 5.4,
+    "precipMm": 2.4
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 10.5,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KSEA",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 5.8,
+    "precipMm": 5.42
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 1.7,
+    "precipMm": 0.68
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 2.9,
+    "precipMm": 10.29
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -0.1,
+    "precipMm": 3.77
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.6,
+    "precipMm": 0.29
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -2.2,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.6,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -0.5,
+    "precipMm": 0.62
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 6.9,
+    "precipMm": 7
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 4.6,
+    "precipMm": 2.09
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 9.7,
+    "precipMm": 0.55
+  },
+  {
+    "stationId": "KPAE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 6.1,
+    "precipMm": 7.17
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -3.5,
+    "precipMm": 1.38
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": -1.6,
+    "precipMm": 12.13
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 13.06
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -2.9,
+    "precipMm": 5.78
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -6.5,
+    "precipMm": 0.76
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3.7,
+    "precipMm": 0.03
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -5.4,
+    "precipMm": 0.23
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 1.5,
+    "precipMm": 9.79
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -0.3,
+    "precipMm": 5.98
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 1.6,
+    "precipMm": 4.18
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": -1.2,
+    "precipMm": 1.55
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -0.8,
+    "precipMm": 1.65
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0,
+    "precipMm": 10.97
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -3.4,
+    "precipMm": 2.01
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 0.11
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -8.2,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -2.9,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -7.1,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 0.7,
+    "precipMm": 0.53
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -0.5,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 2.2,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KEAT",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 1,
+    "precipMm": 2.37
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": -0.9,
+    "precipMm": 0.14
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.9,
+    "precipMm": 2.92
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -2.8,
+    "precipMm": 3.97
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -0.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -8.3,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -3.9,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -9.1,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 0,
+    "precipMm": 1.53
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -2.2,
+    "precipMm": 0.06
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 2.4,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KOMK",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 0.8,
+    "precipMm": 0.28
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-19",
+    "leadDays": 0,
+    "window": "overnight",
+    "tempC": 11.7,
+    "precipMm": 0.64
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 13.5,
+    "precipMm": 12.19
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-20",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 5.1,
+    "precipMm": 13.92
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 3.87
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-21",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 4.1,
+    "precipMm": 4.37
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 9.3,
+    "precipMm": 0.05
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-22",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 3.8,
+    "precipMm": 0
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 11.9,
+    "precipMm": 15.44
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-24",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 6.7,
+    "precipMm": 8.61
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 13.6,
+    "precipMm": 31.74
+  },
+  {
+    "stationId": "KACV",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-19",
+    "targetDate": "2026-12-26",
+    "leadDays": 7,
+    "window": "overnight",
+    "tempC": 10,
+    "precipMm": 11.51
+  }
+]
