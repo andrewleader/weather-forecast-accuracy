@@ -67,6 +67,9 @@ export interface ScoreBucket {
   bias: number;
   withinTolerancePct: number;
   wetDryHitPct?: number;
+  // Hours (across all comparisons) where forecast and observation agreed on rain vs no rain, and hours compared.
+  hourlyWetDryHits?: number;
+  hourlyWetDryTotal?: number;
 }
 
 export type LeadScores = Record<string, ScoreBucket>;

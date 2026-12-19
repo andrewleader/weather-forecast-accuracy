@@ -1,7 +1,7 @@
-import { score, tolerances } from "./lib/scoring.js";
-import { dataPath, readJsonDirectory, writeJson } from "./lib/storage.js";
+import { hourlyWetDry, score, tolerances, type ScorePair } from "./lib/scoring.js";
+import { dataPath, readJson, readJsonDirectory, writeJson } from "./lib/storage.js";
 import { loadStations } from "./lib/stations.js";
-import type { ActualRecord, ForecastDaySummary, ForecastRecord, Metric, ScoreSummary, Source, SourceScores, WindowScores } from "./lib/types.js";
+import type { ActualRecord, ForecastDaySummary, ForecastHistory, ForecastRecord, Metric, ScoreSummary, Source, SourceScores, WindowScores } from "./lib/types.js";
 
 const MAX_DETAIL_ISSUE_DATES = 60;
 const stations = new Map(loadStations().map((station) => [station.id, station]));
@@ -10,8 +10,14 @@ const actuals = new Map((await readJsonDirectory<ActualRecord[]>(dataPath("actua
   .map((actual) => [`${actual.stationId}:${actual.targetDate}:${actual.window}`, actual]));
 const metrics: Metric[] = ["temp", "precip"];
 const value = (record: { tempC: number | null; precipMm: number | null }, metric: Metric) => metric === "temp" ? record.tempC : record.precipMm;
+const histories = new Map<string, ForecastHistory | null>();
+async function historyFor(issuedDate: string, source: Source): Promise<ForecastHistory | null> {
+  const key = `${issuedDate}/${source}`;
+  if (!histories.has(key)) histories.set(key, await readJson<ForecastHistory | null>(dataPath("forecast-history", issuedDate, `${source}.json`), null));
+  return histories.get(key)!;
+}
 
-const groups = new Map<string, Array<{ forecast: number; actual: number }>>();
+const groups = new Map<string, ScorePair[]>();
 const sources: ScoreSummary["sources"] = {};
 for (const forecast of forecasts) {
   const actual = actuals.get(`${forecast.stationId}:${forecast.targetDate}:${forecast.window}`);
@@ -20,7 +26,11 @@ for (const forecast of forecasts) {
     const forecastValue = value(forecast, metric);
     const actualValue = value(actual, metric);
     if (forecastValue === null || actualValue === null) continue;
-    const pair = { forecast: forecastValue, actual: actualValue };
+    const pair: ScorePair = { forecast: forecastValue, actual: actualValue };
+    if (metric === "precip") {
+      const series = (await historyFor(forecast.issuedDate, forecast.source))?.stations.find((entry) => entry.stationId === forecast.stationId);
+      pair.hourly = hourlyWetDry(series, actual.hours);
+    }
     for (const scope of ["overall", forecast.stationId]) {
       const key = [forecast.source, scope, forecast.window, metric, forecast.leadDays].join("|");
       groups.set(key, [...(groups.get(key) ?? []), pair]);

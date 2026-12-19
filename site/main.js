@@ -12,15 +12,20 @@ function table(leadScores, metric) {
   const fmt = metric === "temp" ? fmtTemp : fmtPrecip;
   const wetDry = metric === "precip";
   const body = Object.entries(leadScores).sort(([a], [b]) => Number(a) - Number(b)).map(([lead, score]) =>
-    `<tr><th>${lead} day${lead === "1" ? "" : "s"}</th><td>${fmt(score.mae, false)}</td><td>${fmt(score.bias, true)}</td><td>${score.withinTolerancePct}%</td>${wetDry ? `<td>${score.wetDryHitPct}%</td>` : ""}<td>${score.count}</td></tr>`).join("");
-  return `<table><thead><tr><th>Forecast lead</th><th>Average error</th><th>Forecast tendency</th><th>Close enough</th>${wetDry ? "<th>Rain/no rain correct</th>" : ""}<th>Comparisons</th></tr></thead><tbody>${body}</tbody></table>`;
+    `<tr><th>${lead} day${lead === "1" ? "" : "s"}</th><td>${fmt(score.mae, false)}</td><td>${fmt(score.bias, true)}</td><td>${score.withinTolerancePct}%</td>${wetDry ? `<td>${score.wetDryHitPct}%</td><td>${hourlyWetDry(score)}</td>` : ""}<td>${score.count}</td></tr>`).join("");
+  return `<table><thead><tr><th>Forecast lead</th><th>Average error</th><th>Forecast tendency</th><th>Close enough</th>${wetDry ? "<th>Rain/no rain correct</th><th>Hours rain/no rain correct</th>" : ""}<th>Comparisons</th></tr></thead><tbody>${body}</tbody></table>`;
+}
+
+function hourlyWetDry(score) {
+  if (!score.hourlyWetDryTotal) return "&mdash;";
+  return `${score.hourlyWetDryHits}/${score.hourlyWetDryTotal} (${Math.round(score.hourlyWetDryHits / score.hourlyWetDryTotal * 100)}%)`;
 }
 
 function render() {
   const window = windowSelect.value;
   const metric = metricSelect.value;
   const tolerance = metric === "temp" ? fmtTemp(summary.tolerances.tempC, false) : fmtPrecip(summary.tolerances.precipMm, false);
-  document.querySelector("#tolerance-guide dd").textContent = `The share of forecasts within ${tolerance} of the observed value.` + (metric === "precip" ? ` Rain/no rain correct counts agreement on whether at least ${fmtPrecip(summary.tolerances.wetThresholdMm, false)} fell.` : "");
+  document.querySelector("#tolerance-guide dd").textContent = `The share of forecasts within ${tolerance} of the observed value.` + (metric === "precip" ? ` Rain/no rain correct counts agreement on whether at least ${fmtPrecip(summary.tolerances.wetThresholdMm, false)} fell over the whole period. Hours rain/no rain correct does the same for each hour (hours agreeing / hours compared).` : "");
   const target = document.querySelector("#results");
   target.innerHTML = "";
   for (const [source, scores] of Object.entries(summary.sources)) {
