@@ -67,9 +67,14 @@ export interface ScoreBucket {
   bias: number;
   withinTolerancePct: number;
   wetDryHitPct?: number;
-  // Hours (across all comparisons) where forecast and observation agreed on rain vs no rain, and hours compared.
-  hourlyWetDryHits?: number;
-  hourlyWetDryTotal?: number;
+  // Rain hours (wet = at least the wet threshold), summed over all comparisons. Observed rain hours caught by a
+  // forecast within the timing tolerance, and forecast rain hours with no observed rain within it (false alarms).
+  rainHoursObserved?: number;
+  rainHoursDetected?: number;
+  rainHoursForecast?: number;
+  rainHoursFalseAlarm?: number;
+  // Average gap between forecast and observed running rainfall totals (mm), averaged over comparisons.
+  cumulativeErrorMm?: number;
 }
 
 export type LeadScores = Record<string, ScoreBucket>;
@@ -82,7 +87,7 @@ export interface SourceScores {
 
 export interface ScoreSummary {
   generatedAt: string;
-  tolerances: { tempC: number; precipMm: number; wetThresholdMm: number };
+  tolerances: { tempC: number; precipMm: number; wetThresholdMm: number; timingToleranceHours: number };
   sources: Partial<Record<Source, SourceScores>>;
 }
 

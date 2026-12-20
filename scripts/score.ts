@@ -1,4 +1,4 @@
-import { hourlyWetDry, score, tolerances, type ScorePair } from "./lib/scoring.js";
+import { rainHours, score, timingToleranceHours, tolerances, type ScorePair } from "./lib/scoring.js";
 import { dataPath, readJson, readJsonDirectory, writeJson } from "./lib/storage.js";
 import { loadStations } from "./lib/stations.js";
 import type { ActualRecord, ForecastDaySummary, ForecastHistory, ForecastRecord, Metric, ScoreSummary, Source, SourceScores, WindowScores } from "./lib/types.js";
@@ -29,7 +29,7 @@ for (const forecast of forecasts) {
     const pair: ScorePair = { forecast: forecastValue, actual: actualValue };
     if (metric === "precip") {
       const series = (await historyFor(forecast.issuedDate, forecast.source))?.stations.find((entry) => entry.stationId === forecast.stationId);
-      pair.hourly = hourlyWetDry(series, actual.hours);
+      pair.hourly = rainHours(series, actual.hours);
     }
     for (const scope of ["overall", forecast.stationId]) {
       const key = [forecast.source, scope, forecast.window, metric, forecast.leadDays].join("|");
@@ -46,7 +46,7 @@ for (const [key, pairs] of groups) {
   }
   ((target[window] ??= {})[metric] ??= {})[lead] = score(metric, pairs);
 }
-await writeJson(dataPath("scores", "summary.json"), { generatedAt: new Date().toISOString(), tolerances, sources } satisfies ScoreSummary);
+await writeJson(dataPath("scores", "summary.json"), { generatedAt: new Date().toISOString(), tolerances: { ...tolerances, timingToleranceHours }, sources } satisfies ScoreSummary);
 
 const dayMap = new Map<string, ForecastDaySummary["days"][number]>();
 for (const forecast of forecasts) {

@@ -36,4 +36,7 @@ table { width: 100%; border-collapse: collapse; margin-top: 14px; font: .9rem/1.
 .heat-legend[hidden] { display: none; }
 .heat-bar { border: 1px solid var(--line); display: inline-block; height: .9rem; width: 140px; }
 .hourly-notes { font-size: .9rem; margin-top: 16px; }
+td.scored { background: var(--tint); }
+.score-legend { align-items: center; display: flex; flex-wrap: wrap; font: .8rem/1.4 ui-monospace, monospace; gap: 8px; margin: 0 0 18px; }
+.score-bar { background: linear-gradient(90deg, hsl(0 65% 80%), hsl(60 65% 80%), hsl(120 65% 80%)); border: 1px solid var(--line); display: inline-block; height: .9rem; width: 120px; }
 @media (max-width: 600px) { main { padding: 44px 16px; } h1 { font-size: 2.3rem; } .metric-guide dl { grid-template-columns: 1fr; } article { padding: 14px; } .detail-table { padding: 6px 14px 14px; } th, td { padding: 10px 6px; } }

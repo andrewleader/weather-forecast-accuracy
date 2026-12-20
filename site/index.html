@@ -19,12 +19,14 @@
         <div><dt>Average error</dt><dd>The typical size of the difference between forecast and observation. Lower is better.</dd></div>
         <div><dt>Forecast tendency</dt><dd>Whether forecasts generally run too high (+) or too low (-).</dd></div>
         <div id="tolerance-guide"><dt>Close enough</dt><dd></dd></div>
+        <div id="rain-guide" hidden><dt>Rain hours</dt><dd></dd></div>
         <div><dt>Comparisons</dt><dd>The number of forecast and observation pairs included in the result.</dd></div>
       </dl>
     </section>
+    <p class="score-legend"><span>Worst</span><span class="score-bar"></span><span>Best</span> Cells are shaded by how good the result is. Errors reach red at twice the "close enough" tolerance. Counts and comparisons aren't shaded.</p>
     <section id="results" aria-live="polite"></section>
   </main>
   <template id="source-template"><article><h2></h2><section class="score-group"><h3>Overall accuracy</h3><div class="table-host"></div></section><details class="location-scores"><summary>Accuracy by station</summary><div></div></details></article></template>
-  <script src="main.js?v=weather-2"></script>
+  <script src="main.js?v=weather-4"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { windowBounds } from "./dates.js";
 import { hourlyPrecipitation, summarizeWindow, type Observation } from "./observations.js";
 import { nwsHourly } from "./providers.js";
-import { hourlyWetDry } from "./scoring.js";
+import { rainHours } from "./scoring.js";
 import { summarizeForecast } from "./windows.js";
 
 const obs = (time: string, tempC: number | null, extra: Partial<Observation> = {}): Observation =>
@@ -45,20 +45,22 @@ test("special reports after a routine report count toward the next hour", () => 
   assert.equal(hourly.get(Date.parse("2026-12-15T07:00:00Z") / 3_600_000), 1.5);
 });
 
-test("hourly wet/dry counts only hours with both an observation and a forecast", () => {
-  const series = { start: "2026-12-17T17:00:00.000Z", precipMm: [0, 0.5, 0, null, 0.1] };
-  const hours = [
-    { hourEnding: "2026-12-17T18:00:00.000Z", precipMm: 0 },      // forecast 0 vs 0: hit
-    { hourEnding: "2026-12-17T19:00:00.000Z", precipMm: 0 },      // forecast 0.5 (wet) vs dry: miss
-    { hourEnding: "2026-12-17T20:00:00.000Z", precipMm: 1.3 },    // forecast 0 vs wet: miss
-    { hourEnding: "2026-12-17T21:00:00.000Z", precipMm: 0.3 },    // forecast missing: skipped
-    { hourEnding: "2026-12-17T22:00:00.000Z", precipMm: 0 },      // forecast 0.1 is below the wet threshold: hit
-    { hourEnding: "2026-12-17T23:00:00.000Z", precipMm: null }    // no observation: skipped
-  ].map((hour) => ({ ...hour, tempMinC: null, tempMaxC: null, observations: 1 }));
-  assert.deepEqual(hourlyWetDry(series, hours), { hits: 2, total: 4 });
-  assert.deepEqual(hourlyWetDry(undefined, hours), { hits: 0, total: 0 });
+test("rain hour scores forgive a one-hour timing error but not a missing or invented rain hour", () => {
+  const hour = (end: number, precipMm: number | null) => ({ hourEnding: `2026-12-17T${String(end).padStart(2, "0")}:00:00.000Z`, precipMm, tempMinC: null, tempMaxC: null, observations: 1 });
+  // Observed: rain in the hour ending 20:00 only.
+  const observed = [hour(18, 0), hour(19, 0), hour(20, 1), hour(21, 0), hour(22, 0), hour(23, 0)];
+  const series = (precipMm: number[]) => ({ start: "2026-12-17T17:00:00.000Z", precipMm });
+  const early = rainHours(series([0, 1, 0, 0, 0, 0]), observed);
+  assert.deepEqual({ ...early, cumulativeErrorMm: undefined }, { observedWet: 1, detected: 1, forecastWet: 1, falseAlarms: 0, cumulativeErrorMm: undefined });
+  const twoOff = rainHours(series([1, 0, 0, 0, 0, 0]), observed);
+  assert.equal(twoOff.detected, 0);
+  assert.equal(twoOff.falseAlarms, 1);
+  const dry = rainHours(series([0, 0, 0, 0, 0, 0]), observed);
+  assert.deepEqual({ observedWet: dry.observedWet, detected: dry.detected, forecastWet: dry.forecastWet }, { observedWet: 1, detected: 0, forecastWet: 0 });
+  // A one-hour shift leaves a smaller running-total gap than forecasting no rain.
+  assert.ok(early.cumulativeErrorMm! < dry.cumulativeErrorMm!);
+  assert.deepEqual(rainHours(undefined, observed), { observedWet: 0, detected: 0, forecastWet: 0, falseAlarms: 0, cumulativeErrorMm: null });
 });
-
 test("window summaries need 75% hourly coverage and skip precipitation for non-reporting stations", () => {
   const start = new Date("2026-12-16T17:00:00Z");
   const end = new Date("2026-12-17T01:00:00Z");

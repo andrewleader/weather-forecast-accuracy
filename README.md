@@ -17,8 +17,17 @@ Liquid precipitation is the liquid-equivalent of all precipitation (rain plus sn
 
 1. **Collect forecasts** – each run fetches an hourly forecast per station from every source, stores it in `data/forecast-history`, and reduces it to the window values for lead times of 1, 2, 3, 5 and 7 days (plus 0 days for the overnight period, which starts at 8pm the same evening). A window is only recorded when the forecast covers all of its hours.
 2. **Collect actuals** – for every finished window that has forecasts but no (complete) observation, one `api.weather.gov/stations/{id}/observations` request per station retrieves the observations and derives the window's high/low temperature and precipitation. api.weather.gov only keeps about a week of observations, so incomplete windows are retried on later runs within that period.
-3. **Score** – compares each forecast with its observation: average error (MAE), signed bias, the share within tolerance (±3 °F, ±0.05 in), and rain/no-rain agreement (0.01 in threshold).
+3. **Score** – compares each forecast with its observation: average error (MAE), signed bias, the share within tolerance (±3 °F, ±0.05 in), and rain/no rain agreement for the whole period (0.01 in threshold). For precipitation it also scores the hourly timing of rain (see below).
 4. GitHub Actions commits the updated data and publishes the dashboard to GitHub Pages.
+
+### Hourly rain scores
+
+Matching hour by hour double-penalizes a forecast that is merely early or late (a miss plus a false alarm), and counting dry-dry hours as correct rewards "no rain" on dry days. So precipitation timing is scored on rain hours only (an hour with at least 0.01 in), with a **±1 hour** tolerance (`timingToleranceHours` in [scoring.ts](scripts/lib/scoring.ts)):
+
+- **Rain hours caught** – observed rain hours with a forecast rain hour within the tolerance.
+- **False alarm hours** – forecast rain hours with no observed rain hour within the tolerance.
+- **Rain timing score** – caught ÷ (observed rain hours + false alarm hours), a critical success index. Undefined (shown as —) when a row has no observed or forecast rain hours.
+- **Running total error** – the average gap between forecast and observed accumulated rainfall through the period, so a small timing shift costs little but missing the rain entirely costs a lot.
 
 ### Observation rules
 
