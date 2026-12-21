@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:55:34.047Z",
+  "generatedAt": "2026-12-21T08:08:16.007Z",
   "stations": [
     {
       "id": "KSEA",
@@ -34,6 +34,180 @@
   ],
   "days": [
     {
+      "issuedDate": "2026-12-19",
+      "targetDate": "2026-12-20",
+      "rows": [
+        {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": -1.7,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -2.2,
+              "precipMm": 10.2
+            },
+            "pirate-weather": {
+              "tempC": -2.4,
+              "precipMm": 8.27
+            },
+            "open-meteo": {
+              "tempC": -0.5,
+              "precipMm": 11.2
+            },
+            "apple-weather": {
+              "tempC": -1.4,
+              "precipMm": 13.43
+            }
+          }
+        },
+        {
+          "stationId": "KACV",
+          "label": "Arcata / Eureka, Arcata Airport",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 16.1,
+            "precipMm": 5.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 13.3,
+              "precipMm": 14.35
+            },
+            "pirate-weather": {
+              "tempC": 13,
+              "precipMm": 12.19
+            },
+            "open-meteo": {
+              "tempC": 12.1,
+              "precipMm": 3.6
+            },
+            "apple-weather": {
+              "tempC": 13.7,
+              "precipMm": 10.93
+            }
+          }
+        },
+        {
+          "stationId": "KPAE",
+          "label": "Everett Snohomish County",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 2.2,
+            "precipMm": 14.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 3.3,
+              "precipMm": 4.74
+            },
+            "pirate-weather": {
+              "tempC": 3.1,
+              "precipMm": 4.23
+            },
+            "open-meteo": {
+              "tempC": 3.4,
+              "precipMm": 21.5
+            },
+            "apple-weather": {
+              "tempC": 2.8,
+              "precipMm": 12.81
+            }
+          }
+        },
+        {
+          "stationId": "KOMK",
+          "label": "Omak Airport",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": -0.6,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 0,
+              "precipMm": 1.65
+            },
+            "pirate-weather": {
+              "tempC": -0.3,
+              "precipMm": 1.73
+            },
+            "open-meteo": {
+              "tempC": 0.1,
+              "precipMm": 2.4
+            },
+            "apple-weather": {
+              "tempC": 0.5,
+              "precipMm": 2.92
+            }
+          }
+        },
+        {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 3,
+            "precipMm": 12.2
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 2.8,
+              "precipMm": 10.84
+            },
+            "pirate-weather": {
+              "tempC": 2.8,
+              "precipMm": 12.11
+            },
+            "open-meteo": {
+              "tempC": 2.5,
+              "precipMm": 34.1
+            },
+            "apple-weather": {
+              "tempC": 2.9,
+              "precipMm": 20.05
+            }
+          }
+        },
+        {
+          "stationId": "KEAT",
+          "label": "Wenatchee - Pangborn Memorial Airport",
+          "window": "day",
+          "leadDays": 1,
+          "actual": {
+            "tempC": -0.6,
+            "precipMm": 4.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -0.6,
+              "precipMm": 9.74
+            },
+            "pirate-weather": {
+              "tempC": 0.7,
+              "precipMm": 5.88
+            },
+            "open-meteo": {
+              "tempC": 0,
+              "precipMm": 11.9
+            },
+            "apple-weather": {
+              "tempC": 0.1,
+              "precipMm": 12.29
+            }
+          }
+        }
+      ]
+    },
+    {
       "issuedDate": "2026-12-18",
       "targetDate": "2026-12-19",
       "rows": [
@@ -66,6 +240,34 @@
           }
         },
         {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "overnight",
+          "leadDays": 1,
+          "actual": {
+            "tempC": -1.9,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -3.3,
+              "precipMm": 9.57
+            },
+            "pirate-weather": {
+              "tempC": -3.1,
+              "precipMm": 2.16
+            },
+            "open-meteo": {
+              "tempC": -6,
+              "precipMm": 12.2
+            },
+            "apple-weather": {
+              "tempC": -4.1,
+              "precipMm": 3.41
+            }
+          }
+        },
+        {
           "stationId": "KACV",
           "label": "Arcata / Eureka, Arcata Airport",
           "window": "day",
@@ -90,6 +292,34 @@
             "apple-weather": {
               "tempC": 14.4,
               "precipMm": 0.07
+            }
+          }
+        },
+        {
+          "stationId": "KACV",
+          "label": "Arcata / Eureka, Arcata Airport",
+          "window": "overnight",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 8,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 11.7,
+              "precipMm": 0.85
+            },
+            "pirate-weather": {
+              "tempC": 10.7,
+              "precipMm": 0.08
+            },
+            "open-meteo": {
+              "tempC": 11.3,
+              "precipMm": 0.8
+            },
+            "apple-weather": {
+              "tempC": 11.7,
+              "precipMm": 0.58
             }
           }
         },
@@ -122,6 +352,34 @@
           }
         },
         {
+          "stationId": "KPAE",
+          "label": "Everett Snohomish County",
+          "window": "overnight",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 2,
+            "precipMm": 0.8
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 1.7,
+              "precipMm": 1.69
+            },
+            "pirate-weather": {
+              "tempC": 2.3,
+              "precipMm": 0.88
+            },
+            "open-meteo": {
+              "tempC": 0.9,
+              "precipMm": 1.8
+            },
+            "apple-weather": {
+              "tempC": 1.6,
+              "precipMm": 0.31
+            }
+          }
+        },
+        {
           "stationId": "KOMK",
           "label": "Omak Airport",
           "window": "day",
@@ -146,6 +404,34 @@
             "apple-weather": {
               "tempC": 4.5,
               "precipMm": 0
+            }
+          }
+        },
+        {
+          "stationId": "KOMK",
+          "label": "Omak Airport",
+          "window": "overnight",
+          "leadDays": 1,
+          "actual": {
+            "tempC": null,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -2.8,
+              "precipMm": 1.35
+            },
+            "pirate-weather": {
+              "tempC": -2,
+              "precipMm": 0.34
+            },
+            "open-meteo": {
+              "tempC": -1.3,
+              "precipMm": 1.1
+            },
+            "apple-weather": {
+              "tempC": -1.1,
+              "precipMm": 0.23
             }
           }
         },
@@ -178,6 +464,34 @@
           }
         },
         {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "overnight",
+          "leadDays": 1,
+          "actual": {
+            "tempC": 2.8,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 2.2,
+              "precipMm": 4.74
+            },
+            "pirate-weather": {
+              "tempC": 2.6,
+              "precipMm": 1.7
+            },
+            "open-meteo": {
+              "tempC": 0.4,
+              "precipMm": 8.6
+            },
+            "apple-weather": {
+              "tempC": 2.3,
+              "precipMm": 1.36
+            }
+          }
+        },
+        {
           "stationId": "KEAT",
           "label": "Wenatchee - Pangborn Memorial Airport",
           "window": "day",
@@ -202,6 +516,208 @@
             "apple-weather": {
               "tempC": 3.6,
               "precipMm": 0.32
+            }
+          }
+        },
+        {
+          "stationId": "KEAT",
+          "label": "Wenatchee - Pangborn Memorial Airport",
+          "window": "overnight",
+          "leadDays": 1,
+          "actual": {
+            "tempC": -1,
+            "precipMm": 1.1
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -1.7,
+              "precipMm": 9.82
+            },
+            "pirate-weather": {
+              "tempC": -0.1,
+              "precipMm": 1.34
+            },
+            "open-meteo": {
+              "tempC": -1.5,
+              "precipMm": 10.8
+            },
+            "apple-weather": {
+              "tempC": -0.9,
+              "precipMm": 4.64
+            }
+          }
+        }
+      ]
+    },
+    {
+      "issuedDate": "2026-12-18",
+      "targetDate": "2026-12-20",
+      "rows": [
+        {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "day",
+          "leadDays": 2,
+          "actual": {
+            "tempC": -1.7,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -1.7,
+              "precipMm": 13.72
+            },
+            "pirate-weather": {
+              "tempC": -2.2,
+              "precipMm": 7.12
+            },
+            "open-meteo": {
+              "tempC": 0.2,
+              "precipMm": 3.76
+            },
+            "apple-weather": {
+              "tempC": -1.3,
+              "precipMm": 8.87
+            }
+          }
+        },
+        {
+          "stationId": "KACV",
+          "label": "Arcata / Eureka, Arcata Airport",
+          "window": "day",
+          "leadDays": 2,
+          "actual": {
+            "tempC": 16.1,
+            "precipMm": 5.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 13.3,
+              "precipMm": 18.41
+            },
+            "pirate-weather": {
+              "tempC": 12.3,
+              "precipMm": 14.63
+            },
+            "open-meteo": {
+              "tempC": 11.4,
+              "precipMm": 31.88
+            },
+            "apple-weather": {
+              "tempC": 13.5,
+              "precipMm": 15.99
+            }
+          }
+        },
+        {
+          "stationId": "KPAE",
+          "label": "Everett Snohomish County",
+          "window": "day",
+          "leadDays": 2,
+          "actual": {
+            "tempC": 2.2,
+            "precipMm": 14.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 3.3,
+              "precipMm": 8.93
+            },
+            "pirate-weather": {
+              "tempC": 2.5,
+              "precipMm": 7.82
+            },
+            "open-meteo": {
+              "tempC": 2.7,
+              "precipMm": 24.15
+            },
+            "apple-weather": {
+              "tempC": 3,
+              "precipMm": 15.89
+            }
+          }
+        },
+        {
+          "stationId": "KOMK",
+          "label": "Omak Airport",
+          "window": "day",
+          "leadDays": 2,
+          "actual": {
+            "tempC": -0.6,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 0.6,
+              "precipMm": 2.88
+            },
+            "pirate-weather": {
+              "tempC": 0.2,
+              "precipMm": 2.31
+            },
+            "open-meteo": {
+              "tempC": 0,
+              "precipMm": 2.83
+            },
+            "apple-weather": {
+              "tempC": 0.7,
+              "precipMm": 3.12
+            }
+          }
+        },
+        {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "day",
+          "leadDays": 2,
+          "actual": {
+            "tempC": 3,
+            "precipMm": 12.2
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 3.3,
+              "precipMm": 11.47
+            },
+            "pirate-weather": {
+              "tempC": 2.7,
+              "precipMm": 14.41
+            },
+            "open-meteo": {
+              "tempC": 2.1,
+              "precipMm": 19.85
+            },
+            "apple-weather": {
+              "tempC": 2.9,
+              "precipMm": 18.63
+            }
+          }
+        },
+        {
+          "stationId": "KEAT",
+          "label": "Wenatchee - Pangborn Memorial Airport",
+          "window": "day",
+          "leadDays": 2,
+          "actual": {
+            "tempC": -0.6,
+            "precipMm": 4.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -0.6,
+              "precipMm": 7.96
+            },
+            "pirate-weather": {
+              "tempC": 1.5,
+              "precipMm": 4.83
+            },
+            "open-meteo": {
+              "tempC": -0.4,
+              "precipMm": 5.65
+            },
+            "apple-weather": {
+              "tempC": -0.1,
+              "precipMm": 9.43
             }
           }
         }
@@ -582,6 +1098,34 @@
           }
         },
         {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "overnight",
+          "leadDays": 2,
+          "actual": {
+            "tempC": -1.9,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -2.8,
+              "precipMm": 9.23
+            },
+            "pirate-weather": {
+              "tempC": -2.1,
+              "precipMm": 4.95
+            },
+            "open-meteo": {
+              "tempC": -5.3,
+              "precipMm": 1
+            },
+            "apple-weather": {
+              "tempC": -2.9,
+              "precipMm": 7.44
+            }
+          }
+        },
+        {
           "stationId": "KACV",
           "label": "Arcata / Eureka, Arcata Airport",
           "window": "day",
@@ -606,6 +1150,34 @@
             "apple-weather": {
               "tempC": 14.3,
               "precipMm": 0.45
+            }
+          }
+        },
+        {
+          "stationId": "KACV",
+          "label": "Arcata / Eureka, Arcata Airport",
+          "window": "overnight",
+          "leadDays": 2,
+          "actual": {
+            "tempC": 8,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 11.1,
+              "precipMm": 3.64
+            },
+            "pirate-weather": {
+              "tempC": 11.5,
+              "precipMm": 1.86
+            },
+            "open-meteo": {
+              "tempC": 11.5,
+              "precipMm": 0.9
+            },
+            "apple-weather": {
+              "tempC": 12.6,
+              "precipMm": 1.16
             }
           }
         },
@@ -638,6 +1210,34 @@
           }
         },
         {
+          "stationId": "KPAE",
+          "label": "Everett Snohomish County",
+          "window": "overnight",
+          "leadDays": 2,
+          "actual": {
+            "tempC": 2,
+            "precipMm": 0.8
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 2.2,
+              "precipMm": 3.22
+            },
+            "pirate-weather": {
+              "tempC": 2,
+              "precipMm": 1.24
+            },
+            "open-meteo": {
+              "tempC": 1.3,
+              "precipMm": 2.3
+            },
+            "apple-weather": {
+              "tempC": 0.9,
+              "precipMm": 3.94
+            }
+          }
+        },
+        {
           "stationId": "KOMK",
           "label": "Omak Airport",
           "window": "day",
@@ -662,6 +1262,34 @@
             "apple-weather": {
               "tempC": 3.1,
               "precipMm": 0
+            }
+          }
+        },
+        {
+          "stationId": "KOMK",
+          "label": "Omak Airport",
+          "window": "overnight",
+          "leadDays": 2,
+          "actual": {
+            "tempC": null,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -1.7,
+              "precipMm": 2.2
+            },
+            "pirate-weather": {
+              "tempC": -0.9,
+              "precipMm": 0.51
+            },
+            "open-meteo": {
+              "tempC": -1.5,
+              "precipMm": 0
+            },
+            "apple-weather": {
+              "tempC": -1,
+              "precipMm": 2.06
             }
           }
         },
@@ -694,6 +1322,34 @@
           }
         },
         {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "overnight",
+          "leadDays": 2,
+          "actual": {
+            "tempC": 2.8,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 2.8,
+              "precipMm": 4.83
+            },
+            "pirate-weather": {
+              "tempC": 3.1,
+              "precipMm": 2.11
+            },
+            "open-meteo": {
+              "tempC": 3.4,
+              "precipMm": 1.1
+            },
+            "apple-weather": {
+              "tempC": 1.3,
+              "precipMm": 6.33
+            }
+          }
+        },
+        {
           "stationId": "KEAT",
           "label": "Wenatchee - Pangborn Memorial Airport",
           "window": "day",
@@ -718,6 +1374,208 @@
             "apple-weather": {
               "tempC": 2.7,
               "precipMm": 0.02
+            }
+          }
+        },
+        {
+          "stationId": "KEAT",
+          "label": "Wenatchee - Pangborn Memorial Airport",
+          "window": "overnight",
+          "leadDays": 2,
+          "actual": {
+            "tempC": -1,
+            "precipMm": 1.1
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -1.7,
+              "precipMm": 5.59
+            },
+            "pirate-weather": {
+              "tempC": 0.2,
+              "precipMm": 1.29
+            },
+            "open-meteo": {
+              "tempC": -0.5,
+              "precipMm": 0.1
+            },
+            "apple-weather": {
+              "tempC": -0.7,
+              "precipMm": 7.95
+            }
+          }
+        }
+      ]
+    },
+    {
+      "issuedDate": "2026-12-17",
+      "targetDate": "2026-12-20",
+      "rows": [
+        {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "day",
+          "leadDays": 3,
+          "actual": {
+            "tempC": -1.7,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -1.7,
+              "precipMm": 7.32
+            },
+            "pirate-weather": {
+              "tempC": -1.5,
+              "precipMm": 3.64
+            },
+            "open-meteo": {
+              "tempC": -1.5,
+              "precipMm": 2.9
+            },
+            "apple-weather": {
+              "tempC": -0.6,
+              "precipMm": 10.09
+            }
+          }
+        },
+        {
+          "stationId": "KACV",
+          "label": "Arcata / Eureka, Arcata Airport",
+          "window": "day",
+          "leadDays": 3,
+          "actual": {
+            "tempC": 16.1,
+            "precipMm": 5.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 11.1,
+              "precipMm": 17.19
+            },
+            "pirate-weather": {
+              "tempC": 11.3,
+              "precipMm": 15.32
+            },
+            "open-meteo": {
+              "tempC": 14,
+              "precipMm": 31.4
+            },
+            "apple-weather": {
+              "tempC": 13.4,
+              "precipMm": 15.32
+            }
+          }
+        },
+        {
+          "stationId": "KPAE",
+          "label": "Everett Snohomish County",
+          "window": "day",
+          "leadDays": 3,
+          "actual": {
+            "tempC": 2.2,
+            "precipMm": 14.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 4.4,
+              "precipMm": 4.66
+            },
+            "pirate-weather": {
+              "tempC": 3.5,
+              "precipMm": 2.45
+            },
+            "open-meteo": {
+              "tempC": 4,
+              "precipMm": 0
+            },
+            "apple-weather": {
+              "tempC": 1.9,
+              "precipMm": 18.48
+            }
+          }
+        },
+        {
+          "stationId": "KOMK",
+          "label": "Omak Airport",
+          "window": "day",
+          "leadDays": 3,
+          "actual": {
+            "tempC": -0.6,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 0.6,
+              "precipMm": 2.37
+            },
+            "pirate-weather": {
+              "tempC": 0.6,
+              "precipMm": 1.3
+            },
+            "open-meteo": {
+              "tempC": -0.1,
+              "precipMm": 0
+            },
+            "apple-weather": {
+              "tempC": 0,
+              "precipMm": 3.66
+            }
+          }
+        },
+        {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "day",
+          "leadDays": 3,
+          "actual": {
+            "tempC": 3,
+            "precipMm": 12.2
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 3.9,
+              "precipMm": 5.67
+            },
+            "pirate-weather": {
+              "tempC": 3.5,
+              "precipMm": 4.34
+            },
+            "open-meteo": {
+              "tempC": 4.7,
+              "precipMm": 0.4
+            },
+            "apple-weather": {
+              "tempC": 2.3,
+              "precipMm": 20.2
+            }
+          }
+        },
+        {
+          "stationId": "KEAT",
+          "label": "Wenatchee - Pangborn Memorial Airport",
+          "window": "day",
+          "leadDays": 3,
+          "actual": {
+            "tempC": -0.6,
+            "precipMm": 4.7
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 1.1,
+              "precipMm": 3.47
+            },
+            "pirate-weather": {
+              "tempC": 1.9,
+              "precipMm": 2.48
+            },
+            "open-meteo": {
+              "tempC": 0,
+              "precipMm": 3.5
+            },
+            "apple-weather": {
+              "tempC": -0.5,
+              "precipMm": 7.86
             }
           }
         }
@@ -1104,6 +1962,34 @@
           }
         },
         {
+          "stationId": "TALPE",
+          "label": "ALPENTAL EXIT",
+          "window": "overnight",
+          "leadDays": 3,
+          "actual": {
+            "tempC": -1.9,
+            "precipMm": null
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": -2.2,
+              "precipMm": 24.3
+            },
+            "pirate-weather": {
+              "tempC": -2.4,
+              "precipMm": 16.33
+            },
+            "open-meteo": {
+              "tempC": -3.8,
+              "precipMm": 11.4
+            },
+            "apple-weather": {
+              "tempC": -2.8,
+              "precipMm": 7.81
+            }
+          }
+        },
+        {
           "stationId": "KSEA",
           "label": "Seattle, Seattle-Tacoma International Airport",
           "window": "day",
@@ -1128,6 +2014,34 @@
             "apple-weather": {
               "tempC": 5.8,
               "precipMm": 5.26
+            }
+          }
+        },
+        {
+          "stationId": "KSEA",
+          "label": "Seattle, Seattle-Tacoma International Airport",
+          "window": "overnight",
+          "leadDays": 3,
+          "actual": {
+            "tempC": 2.8,
+            "precipMm": 0
+          },
+          "forecasts": {
+            "nws": {
+              "tempC": 2.8,
+              "precipMm": 12.78
+            },
+            "pirate-weather": {
+              "tempC": 3.2,
+              "precipMm": 10.9
+            },
+            "open-meteo": {
+              "tempC": 1.7,
+              "precipMm": 6.2
+            },
+            "apple-weather": {
+              "tempC": 2.4,
+              "precipMm": 4.32
             }
           }
         }
