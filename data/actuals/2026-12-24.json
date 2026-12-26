@@ -71,6 +71,105 @@
     ]
   },
   {
+    "stationId": "KACV",
+    "targetDate": "2026-12-24",
+    "window": "overnight",
+    "startsAt": "2026-12-25T04:00:00.000Z",
+    "endsAt": "2026-12-25T16:00:00.000Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "tempC": 2.8,
+    "precipMm": 5.6,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": 100,
+    "observationCount": 41,
+    "hours": [
+      {
+        "hourEnding": "2026-12-25T05:00:00.000Z",
+        "tempMinC": 6,
+        "tempMaxC": 6,
+        "precipMm": 2.5,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T06:00:00.000Z",
+        "tempMinC": 6.7,
+        "tempMaxC": 6.7,
+        "precipMm": 0.3,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T07:00:00.000Z",
+        "tempMinC": 6,
+        "tempMaxC": 6.1,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T08:00:00.000Z",
+        "tempMinC": 4.4,
+        "tempMaxC": 4.4,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T09:00:00.000Z",
+        "tempMinC": 3.3,
+        "tempMaxC": 4,
+        "precipMm": 0,
+        "observations": 7
+      },
+      {
+        "hourEnding": "2026-12-25T10:00:00.000Z",
+        "tempMinC": 2.8,
+        "tempMaxC": 3.3,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T11:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 4.4,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T12:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T13:00:00.000Z",
+        "tempMinC": 5.6,
+        "tempMaxC": 5.6,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T14:00:00.000Z",
+        "tempMinC": 6,
+        "tempMaxC": 7,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T15:00:00.000Z",
+        "tempMinC": 6,
+        "tempMaxC": 6.1,
+        "precipMm": 1,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T16:00:00.000Z",
+        "tempMinC": 6.1,
+        "tempMaxC": 6.1,
+        "precipMm": 1.8,
+        "observations": 1
+      }
+    ]
+  },
+  {
     "stationId": "KEAT",
     "targetDate": "2026-12-24",
     "window": "day",
@@ -138,6 +237,105 @@
         "tempMaxC": -3,
         "precipMm": 0,
         "observations": 6
+      }
+    ]
+  },
+  {
+    "stationId": "KEAT",
+    "targetDate": "2026-12-24",
+    "window": "overnight",
+    "startsAt": "2026-12-25T04:00:00.000Z",
+    "endsAt": "2026-12-25T16:00:00.000Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "tempC": -8,
+    "precipMm": 0,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": 100,
+    "observationCount": 56,
+    "hours": [
+      {
+        "hourEnding": "2026-12-25T05:00:00.000Z",
+        "tempMinC": -6,
+        "tempMaxC": -5,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T06:00:00.000Z",
+        "tempMinC": -6.1,
+        "tempMaxC": -6.1,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T07:00:00.000Z",
+        "tempMinC": -7,
+        "tempMaxC": -6,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T08:00:00.000Z",
+        "tempMinC": -6.7,
+        "tempMaxC": -6.7,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T09:00:00.000Z",
+        "tempMinC": -8,
+        "tempMaxC": -6.7,
+        "precipMm": 0,
+        "observations": 7
+      },
+      {
+        "hourEnding": "2026-12-25T10:00:00.000Z",
+        "tempMinC": -6.7,
+        "tempMaxC": -6,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T11:00:00.000Z",
+        "tempMinC": -6.1,
+        "tempMaxC": -5.6,
+        "precipMm": 0,
+        "observations": 5
+      },
+      {
+        "hourEnding": "2026-12-25T12:00:00.000Z",
+        "tempMinC": -7.2,
+        "tempMaxC": -6,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T13:00:00.000Z",
+        "tempMinC": -6.7,
+        "tempMaxC": -6.7,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T14:00:00.000Z",
+        "tempMinC": -6.1,
+        "tempMaxC": -6,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T15:00:00.000Z",
+        "tempMinC": -6.1,
+        "tempMaxC": -5,
+        "precipMm": 0,
+        "observations": 7
+      },
+      {
+        "hourEnding": "2026-12-25T16:00:00.000Z",
+        "tempMinC": -5,
+        "tempMaxC": -5,
+        "precipMm": 0,
+        "observations": 4
       }
     ]
   },
@@ -213,6 +411,105 @@
     ]
   },
   {
+    "stationId": "KOMK",
+    "targetDate": "2026-12-24",
+    "window": "overnight",
+    "startsAt": "2026-12-25T04:00:00.000Z",
+    "endsAt": "2026-12-25T16:00:00.000Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "tempC": -3.3,
+    "precipMm": 0,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": 100,
+    "observationCount": 40,
+    "hours": [
+      {
+        "hourEnding": "2026-12-25T05:00:00.000Z",
+        "tempMinC": -2,
+        "tempMaxC": -2,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T06:00:00.000Z",
+        "tempMinC": -2.8,
+        "tempMaxC": -2.8,
+        "precipMm": 0,
+        "observations": 2
+      },
+      {
+        "hourEnding": "2026-12-25T07:00:00.000Z",
+        "tempMinC": -3,
+        "tempMaxC": -2.8,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T08:00:00.000Z",
+        "tempMinC": -3.3,
+        "tempMaxC": -3,
+        "precipMm": 0,
+        "observations": 2
+      },
+      {
+        "hourEnding": "2026-12-25T09:00:00.000Z",
+        "tempMinC": -3.3,
+        "tempMaxC": -3,
+        "precipMm": 0,
+        "observations": 7
+      },
+      {
+        "hourEnding": "2026-12-25T10:00:00.000Z",
+        "tempMinC": -3.3,
+        "tempMaxC": -3.3,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T11:00:00.000Z",
+        "tempMinC": -3.3,
+        "tempMaxC": -3,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T12:00:00.000Z",
+        "tempMinC": -3.3,
+        "tempMaxC": -3,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T13:00:00.000Z",
+        "tempMinC": -2.8,
+        "tempMaxC": -2.8,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T14:00:00.000Z",
+        "tempMinC": -3,
+        "tempMaxC": -2.8,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T15:00:00.000Z",
+        "tempMinC": -3,
+        "tempMaxC": -2.8,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T16:00:00.000Z",
+        "tempMinC": -2.8,
+        "tempMaxC": -2.8,
+        "precipMm": 0,
+        "observations": 1
+      }
+    ]
+  },
+  {
     "stationId": "KPAE",
     "targetDate": "2026-12-24",
     "window": "day",
@@ -280,6 +577,105 @@
         "tempMaxC": 5,
         "precipMm": 0,
         "observations": 8
+      }
+    ]
+  },
+  {
+    "stationId": "KPAE",
+    "targetDate": "2026-12-24",
+    "window": "overnight",
+    "startsAt": "2026-12-25T04:00:00.000Z",
+    "endsAt": "2026-12-25T16:00:00.000Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "tempC": 4,
+    "precipMm": 0.6,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": 100,
+    "observationCount": 53,
+    "hours": [
+      {
+        "hourEnding": "2026-12-25T05:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T06:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T07:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 4.4,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T08:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0.3,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T09:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0.3,
+        "observations": 10
+      },
+      {
+        "hourEnding": "2026-12-25T10:00:00.000Z",
+        "tempMinC": 4.4,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 2
+      },
+      {
+        "hourEnding": "2026-12-25T11:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T12:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T13:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T14:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T15:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T16:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 2
       }
     ]
   },
@@ -355,17 +751,116 @@
     ]
   },
   {
+    "stationId": "KSEA",
+    "targetDate": "2026-12-24",
+    "window": "overnight",
+    "startsAt": "2026-12-25T04:00:00.000Z",
+    "endsAt": "2026-12-25T16:00:00.000Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "tempC": 4,
+    "precipMm": 3.9,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": 100,
+    "observationCount": 44,
+    "hours": [
+      {
+        "hourEnding": "2026-12-25T05:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 9
+      },
+      {
+        "hourEnding": "2026-12-25T06:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T07:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0.8,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T08:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0.5,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T09:00:00.000Z",
+        "tempMinC": 4,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-25T10:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T11:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 5,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T12:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 6,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T13:00:00.000Z",
+        "tempMinC": 6.1,
+        "tempMaxC": 6.1,
+        "precipMm": 0.3,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-25T14:00:00.000Z",
+        "tempMinC": 5.6,
+        "tempMaxC": 6,
+        "precipMm": 1,
+        "observations": 5
+      },
+      {
+        "hourEnding": "2026-12-25T15:00:00.000Z",
+        "tempMinC": 5.6,
+        "tempMaxC": 6,
+        "precipMm": 0.5,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T16:00:00.000Z",
+        "tempMinC": 5.6,
+        "tempMaxC": 5.6,
+        "precipMm": 0.8,
+        "observations": 2
+      }
+    ]
+  },
+  {
     "stationId": "TALPE",
     "targetDate": "2026-12-24",
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-25T08:53:46.047Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
     "tempC": null,
     "precipMm": null,
     "tempCoveragePct": 25,
     "precipCoveragePct": null,
-    "observationCount": 6,
+    "observationCount": 7,
     "hours": [
       {
         "hourEnding": "2026-12-24T18:00:00.000Z",
@@ -419,9 +914,108 @@
       {
         "hourEnding": "2026-12-25T01:00:00.000Z",
         "tempMinC": -2.9,
-        "tempMaxC": -2.8,
+        "tempMaxC": -2.7,
+        "precipMm": null,
+        "observations": 5
+      }
+    ]
+  },
+  {
+    "stationId": "TALPE",
+    "targetDate": "2026-12-24",
+    "window": "overnight",
+    "startsAt": "2026-12-25T04:00:00.000Z",
+    "endsAt": "2026-12-25T16:00:00.000Z",
+    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "tempC": -2.1,
+    "precipMm": null,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": null,
+    "observationCount": 47,
+    "hours": [
+      {
+        "hourEnding": "2026-12-25T05:00:00.000Z",
+        "tempMinC": -2.1,
+        "tempMaxC": -2,
+        "precipMm": null,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T06:00:00.000Z",
+        "tempMinC": -2.1,
+        "tempMaxC": -1.6,
         "precipMm": null,
         "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T07:00:00.000Z",
+        "tempMinC": -1.8,
+        "tempMaxC": -1.5,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T08:00:00.000Z",
+        "tempMinC": -1.4,
+        "tempMaxC": -1.2,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T09:00:00.000Z",
+        "tempMinC": -1.1,
+        "tempMaxC": -0.9,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T10:00:00.000Z",
+        "tempMinC": -1,
+        "tempMaxC": -0.6,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T11:00:00.000Z",
+        "tempMinC": -0.4,
+        "tempMaxC": -0.3,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T12:00:00.000Z",
+        "tempMinC": -0.3,
+        "tempMaxC": 0,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T13:00:00.000Z",
+        "tempMinC": -0.3,
+        "tempMaxC": -0.2,
+        "precipMm": null,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-25T14:00:00.000Z",
+        "tempMinC": -0.3,
+        "tempMaxC": -0.2,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T15:00:00.000Z",
+        "tempMinC": -0.2,
+        "tempMaxC": 0,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-25T16:00:00.000Z",
+        "tempMinC": -0.1,
+        "tempMaxC": 0,
+        "precipMm": null,
+        "observations": 5
       }
     ]
   }
