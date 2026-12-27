@@ -2,8 +2,8 @@ name: Collect and publish weather accuracy
 
 on:
   schedule:
-    # Every day at 6:07 PM Pacific
-    - cron: "7 18 * * *"
+    # Every day at 6:47 PM Pacific
+    - cron: "47 18 * * *"
       timezone: America/Los_Angeles
   workflow_dispatch:
 
