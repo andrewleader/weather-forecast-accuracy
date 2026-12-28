@@ -1,15 +1,16 @@
 import { rainHours, score, timingToleranceHours, tolerances, type ScorePair } from "./lib/scoring.js";
 import { dataPath, readJson, readJsonDirectory, writeJson } from "./lib/storage.js";
 import { loadStations } from "./lib/stations.js";
-import type { ActualRecord, ForecastDaySummary, ForecastHistory, ForecastRecord, Metric, ScoreSummary, Source, SourceScores, WindowScores } from "./lib/types.js";
+import type { ActualRecord, ForecastDaySummary, ForecastHistory, ForecastRecord, Metric, ScoreSummary, Source, SourceScores, WindowScores, WindowValues } from "./lib/types.js";
 
 const MAX_DETAIL_ISSUE_DATES = 60;
 const stations = new Map(loadStations().map((station) => [station.id, station]));
 const forecasts = (await readJsonDirectory<ForecastRecord[]>(dataPath("forecasts"))).flat();
 const actuals = new Map((await readJsonDirectory<ActualRecord[]>(dataPath("actuals"))).flat()
   .map((actual) => [`${actual.stationId}:${actual.targetDate}:${actual.window}`, actual]));
-const metrics: Metric[] = ["temp", "precip"];
-const value = (record: { tempC: number | null; precipMm: number | null }, metric: Metric) => metric === "temp" ? record.tempC : record.precipMm;
+const metrics: Metric[] = ["temp", "precip", "windSpeed", "windGust"];
+const value = (record: WindowValues, metric: Metric) => record[metric === "temp" ? "tempC" : metric === "precip" ? "precipMm" : metric === "windSpeed" ? "windSpeedMs" : "windGustMs"] ?? null;
+const values = (record: WindowValues): WindowValues => ({ tempC: record.tempC, precipMm: record.precipMm, windSpeedMs: record.windSpeedMs ?? null, windGustMs: record.windGustMs ?? null });
 const histories = new Map<string, ForecastHistory | null>();
 async function historyFor(issuedDate: string, source: Source): Promise<ForecastHistory | null> {
   const key = `${issuedDate}/${source}`;
@@ -55,10 +56,10 @@ for (const forecast of forecasts) {
   const day = dayMap.get(`${forecast.issuedDate}|${forecast.targetDate}`) ?? { issuedDate: forecast.issuedDate, targetDate: forecast.targetDate, rows: [] };
   let row = day.rows.find((entry) => entry.stationId === forecast.stationId && entry.window === forecast.window);
   if (!row) {
-    row = { stationId: forecast.stationId, label: stations.get(forecast.stationId)?.label ?? forecast.stationId, window: forecast.window, leadDays: forecast.leadDays, actual: { tempC: actual.tempC, precipMm: actual.precipMm }, forecasts: {} };
+    row = { stationId: forecast.stationId, label: stations.get(forecast.stationId)?.label ?? forecast.stationId, window: forecast.window, leadDays: forecast.leadDays, actual: values(actual), forecasts: {} };
     day.rows.push(row);
   }
-  row.forecasts[forecast.source] = { tempC: forecast.tempC, precipMm: forecast.precipMm };
+  row.forecasts[forecast.source] = values(forecast);
   dayMap.set(`${forecast.issuedDate}|${forecast.targetDate}`, day);
 }
 const issueDates = [...new Set([...dayMap.values()].map((day) => day.issuedDate))].sort().reverse().slice(0, MAX_DETAIL_ISSUE_DATES);

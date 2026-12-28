@@ -14,7 +14,7 @@
       <label>Target date<select id="target-date"></select></label>
       <label>Station<select id="station"></select></label>
       <label>Period<select id="period"></select></label>
-      <label>Measure<select id="metric"><option value="temp">Temperature</option><option value="precip">Liquid precipitation</option></select></label>
+      <label>Measure<select id="metric"><option value="temp">Temperature</option><option value="precip">Liquid precipitation</option><option value="windSpeed">Average wind speed</option><option value="windGust">Maximum wind gust</option></select></label>
     </section>
     <p id="hourly-status" aria-live="polite">Loading forecast days...</p>
     <div class="heat-legend" id="legend" hidden>
@@ -29,6 +29,6 @@
     </section>
     <p class="hourly-notes" id="hourly-notes"></p>
   </main>
-  <script src="hourly.js?v=hourly-2"></script>
+  <script src="hourly.js?v=wind-1"></script>
 </body>
 </html>

@@ -17,6 +17,20 @@ const METRICS = {
     digits: 2, scale: 0.05, over: "#1c8f87", under: "#d98a1f",
     legend: ["Forecast drier than observed", "Forecast wetter than observed"],
     unit: " in"
+  },
+  windSpeed: {
+    convert: (ms) => ms / 0.44704,
+    format: (value) => `${value.toFixed(1)} mph`,
+    digits: 1, scale: 5, over: "#d6452f", under: "#2f6fd6",
+    legend: ["Forecast wind weaker than observed", "Forecast wind stronger than observed"],
+    unit: " mph"
+  },
+  windGust: {
+    convert: (ms) => ms / 0.44704,
+    format: (value) => `${value.toFixed(1)} mph`,
+    digits: 1, scale: 5, over: "#d6452f", under: "#2f6fd6",
+    legend: ["Forecast gust weaker than observed", "Forecast gust stronger than observed"],
+    unit: " mph"
   }
 };
 
@@ -84,7 +98,7 @@ async function render() {
   const actual = actuals?.find((entry) => entry.stationId === station && entry.window === period);
   const series = histories.map((history) => history?.stations?.find((entry) => entry.stationId === station) ?? null);
   const timeZone = timeZoneOf(station);
-  const key = metric === "temp" ? "tempC" : "precipMm";
+  const key = { temp: "tempC", precip: "precipMm", windSpeed: "windSpeedMs", windGust: "windGustMs" }[metric];
 
   const hours = (actual?.hours ?? []).map((hour) => {
     const end = Date.parse(hour.hourEnding);
@@ -92,7 +106,8 @@ async function render() {
     // Observed temperature is the midpoint of the hour's lowest and highest reading (usually a single reading).
     if (metric === "temp" && hour.tempMinC !== null && hour.tempMaxC !== null) observedRaw = (hour.tempMinC + hour.tempMaxC) / 2;
     if (metric === "precip") observedRaw = hour.precipMm;
-    // Temperature is an instant (the top of the hour); precipitation is the accumulation over the hour that ends there.
+    if (metric === "windSpeed" || metric === "windGust") observedRaw = hour[key] ?? null;
+    // Temperature uses the end instant; precipitation and wind use the hour beginning one hour earlier.
     const at = metric === "temp" ? end : end - HOUR;
     return { end, observed: convertOrNull(metric, observedRaw), forecasts: series.map((entry) => convertOrNull(metric, forecastAt(entry, at, key))) };
   });
@@ -104,7 +119,7 @@ async function render() {
   const spec = METRICS[metric];
   const average = (values) => values.reduce((sum, value) => sum + value, 0) / values.length;
   const statRow = (label, format) => `<tr><th>${label}</th><td></td>${errors.map((values) => `<td>${values.length ? format(values) : "&mdash;"}</td>`).join("")}</tr>`;
-  const summaryLabel = metric === "precip" ? "Period total" : period === "day" ? "Period high" : "Period low";
+  const summaryLabel = metric === "precip" ? "Period total" : metric === "windSpeed" ? "Period average wind" : metric === "windGust" ? "Period maximum gust" : period === "day" ? "Period high" : "Period low";
   const summaryObserved = convertOrNull(metric, row.actual[key]);
   const summaryCells = SOURCES.map(([source]) => cell(metric, convertOrNull(metric, row.forecasts[source]?.[key] ?? null), summaryObserved)).join("");
   el("hourly-foot").innerHTML =
@@ -120,11 +135,15 @@ async function render() {
   const noObserved = !hours.some((hour) => hour.observed !== null);
   const missing = SOURCES.filter((_, index) => !histories[index]).map(([, label]) => label);
   status.textContent = `${row.label}, ${WINDOWS[period].toLowerCase()} on ${target}, forecast obtained ${issued} (${row.leadDays} day${row.leadDays === 1 ? "" : "s"} ahead).` +
-    (noObserved ? ` This station reported no hourly ${metric === "temp" ? "temperature" : "precipitation"} for this period, so only forecasts are shown.` : "") +
+    (noObserved ? ` This station reported no hourly ${{ temp: "temperature", precip: "precipitation", windSpeed: "wind speed", windGust: "gusts" }[metric]} for this period, so only forecasts are shown.` : "") +
     (missing.length ? ` No stored forecast from ${missing.join(", ")}.` : "");
   el("hourly-notes").textContent = metric === "temp"
     ? "Each hour compares the forecast temperature at the end of the hour with the observed temperature during that hour. Differences are forecast minus observed."
-    : "Each hour compares forecast and observed liquid-equivalent precipitation over that hour. Differences are forecast minus observed. Stations without a rain gauge have no observed values.";
+    : metric === "precip"
+      ? "Each hour compares forecast and observed liquid-equivalent precipitation over that hour. Differences are forecast minus observed. Stations without a rain gauge have no observed values."
+      : metric === "windSpeed"
+        ? "Each hour compares forecast sustained wind at the start of the hour with the mean reported wind speed during that hour. The period average weights each available hour equally and requires 75% observed coverage. Differences are forecast minus observed."
+        : "Each hour compares the forecast gust with the maximum gust reported during that hour. Missing gust reports stay unavailable, not zero. Period maximum requires gust reports in at least 75% of hours. Differences are forecast minus observed.";
 }
 
 function updateStations() {

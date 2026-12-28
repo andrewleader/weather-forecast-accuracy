@@ -3,9 +3,11 @@ const windowSelect = document.querySelector("#window");
 const metricSelect = document.querySelector("#metric");
 let summary;
 
-const metricsFor = (window) => [["temp", window === "day" ? "High temperature" : "Low temperature"], ["precip", "Liquid precipitation"]];
+const metricsFor = (window) => [["temp", window === "day" ? "High temperature" : "Low temperature"], ["precip", "Liquid precipitation"], ["windSpeed", "Average wind speed"], ["windGust", "Maximum wind gust"]];
 const fmtTemp = (celsiusDelta, signed) => { const value = Math.round(celsiusDelta * 1.8 * 10) / 10; return `${signed && value > 0 ? "+" : ""}${value.toFixed(1)}\u00b0F`; };
 const fmtPrecip = (mm, signed) => { const value = Math.round(mm / 25.4 * 100) / 100; return `${signed && value > 0 ? "+" : ""}${value.toFixed(2)} in`; };
+const fmtWind = (ms, signed) => { const value = Math.round(ms / 0.44704 * 10) / 10; return `${signed && value > 0 ? "+" : ""}${value.toFixed(1)} mph`; };
+const isWind = (metric) => metric === "windSpeed" || metric === "windGust";
 
 // Each helper returns a quality from 0 (worst, red) to 1 (best, green), or null when there is nothing to judge.
 const clamp = (value) => Math.max(0, Math.min(1, value));
@@ -17,11 +19,11 @@ const cell = (quality, content) => `${tint(quality)}${content}</td>`;
 
 function table(leadScores, metric) {
   if (!leadScores || !Object.keys(leadScores).length) return "<p>No scored forecasts yet.</p>";
-  const fmt = metric === "temp" ? fmtTemp : fmtPrecip;
-  const tolerance = metric === "temp" ? summary.tolerances.tempC : summary.tolerances.precipMm;
+  const fmt = metric === "temp" ? fmtTemp : metric === "precip" ? fmtPrecip : fmtWind;
+  const tolerance = (score) => metric === "temp" ? summary.tolerances.tempC : metric === "precip" ? summary.tolerances.precipMm : score.windToleranceMs;
   const wetDry = metric === "precip";
   const body = Object.entries(leadScores).sort(([a], [b]) => Number(a) - Number(b)).map(([lead, score]) =>
-    `<tr><th>${lead} day${lead === "1" ? "" : "s"}</th>${cell(errorQuality(score.mae, tolerance), fmt(score.mae, false))}${cell(errorQuality(score.bias, tolerance), fmt(score.bias, true))}${cell(score.withinTolerancePct / 100, `${score.withinTolerancePct}%`)}${wetDry ? `${cell(score.wetDryHitPct / 100, `${score.wetDryHitPct}%`)}${rainHourCells(score)}` : ""}<td>${score.count}</td></tr>`).join("");
+    `<tr><th>${lead} day${lead === "1" ? "" : "s"}</th>${cell(errorQuality(score.mae, tolerance(score)), fmt(score.mae, false))}${cell(errorQuality(score.bias, tolerance(score)), fmt(score.bias, true))}${cell(score.withinTolerancePct / 100, `${score.withinTolerancePct}%`)}${wetDry ? `${cell(score.wetDryHitPct / 100, `${score.wetDryHitPct}%`)}${rainHourCells(score)}` : ""}<td>${score.count}</td></tr>`).join("");
   return `<table><thead><tr><th>Forecast lead</th><th>Average error</th><th>Forecast tendency</th><th>Close enough</th>${wetDry ? "<th>Rain/no rain correct</th><th>Rain hours caught</th><th>False alarm hours</th><th>Rain timing score</th><th>Running total error</th>" : ""}<th>Comparisons</th></tr></thead><tbody>${body}</tbody></table>`;
 }
 
@@ -45,7 +47,9 @@ function render() {
   const window = windowSelect.value;
   const metric = metricSelect.value;
   const tolerance = metric === "temp" ? fmtTemp(summary.tolerances.tempC, false) : fmtPrecip(summary.tolerances.precipMm, false);
-  document.querySelector("#tolerance-guide dd").textContent = `The share of forecasts within ${tolerance} of the observed value.` + (metric === "precip" ? ` Rain/no rain correct counts agreement on whether at least ${fmtPrecip(summary.tolerances.wetThresholdMm, false)} fell over the whole period.` : "");
+  document.querySelector("#tolerance-guide dd").textContent = isWind(metric)
+    ? `The share of forecasts within \u00b1${(summary.tolerances.windRelative ?? 0.25) * 100}% of observed wind or \u00b1${fmtWind(summary.tolerances.windMinMs ?? 2 * 0.44704, false)}, whichever is larger. Error shading uses the mean tolerance across comparisons. Average wind weights each observed hour equally; maximum gust requires gust reports in at least 75% of hours. Missing gust reports are not calm.`
+    : `The share of forecasts within ${tolerance} of the observed value.` + (metric === "precip" ? ` Rain/no rain correct counts agreement on whether at least ${fmtPrecip(summary.tolerances.wetThresholdMm, false)} fell over the whole period.` : "");
   const rainGuide = document.querySelector("#rain-guide");
   rainGuide.hidden = metric !== "precip";
   const hours = summary.tolerances.timingToleranceHours ?? 1;

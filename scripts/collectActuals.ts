@@ -57,5 +57,6 @@ for (const [date, records] of stored) {
 console.log(`Updated ${collected} observation windows.`);
 
 function isComplete(actual: ActualRecord, station: Station): boolean {
-  return actual.tempC !== null && (!station.reportsPrecipitation || actual.precipMm !== null);
+  return actual.tempC !== null && (!station.reportsPrecipitation || actual.precipMm !== null)
+    && actual.windSpeedMs != null && actual.windGustMs != null;
 }

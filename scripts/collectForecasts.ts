@@ -58,10 +58,12 @@ function round(value: number | null): number | null {
 function toColumns(stationId: string, hours: HourlyForecast[]): ForecastHistory["stations"][number] {
   const byTime = new Map(hours.filter((hour) => Date.parse(hour.time) >= now.getTime() - HOUR_MS).map((hour) => [Date.parse(hour.time), hour]));
   const times = [...byTime.keys()].sort((a, b) => a - b);
-  const column = { stationId, start: times.length ? new Date(times[0]).toISOString() : "", tempC: [] as Array<number | null>, precipMm: [] as Array<number | null> };
+  const column = { stationId, start: times.length ? new Date(times[0]).toISOString() : "", tempC: [] as Array<number | null>, precipMm: [] as Array<number | null>, windSpeedMs: [] as Array<number | null>, windGustMs: [] as Array<number | null> };
   for (let ms = times[0]; ms <= times[times.length - 1]; ms += HOUR_MS) {
     column.tempC.push(byTime.get(ms)?.tempC ?? null);
     column.precipMm.push(round(byTime.get(ms)?.precipMm ?? null));
+    column.windSpeedMs.push(round(byTime.get(ms)?.windSpeedMs ?? null));
+    column.windGustMs.push(round(byTime.get(ms)?.windGustMs ?? null));
   }
   return column;
 }
@@ -73,9 +75,9 @@ function windowRecords(source: Source, stationId: string, timeZone: string, issu
     for (const window of windows) {
       const { start, end } = windowBounds(targetDate, window, timeZone);
       if (start <= now) continue;
-      const { tempC, precipMm } = summarizeForecast(hours, window, start, end);
-      if (tempC === null && precipMm === null) continue;
-      result.push({ stationId, source, issuedDate, targetDate, leadDays: lead, window, tempC, precipMm });
+      const values = summarizeForecast(hours, window, start, end);
+      if (Object.values(values).every((value) => value == null)) continue;
+      result.push({ stationId, source, issuedDate, targetDate, leadDays: lead, window, ...values });
     }
   }
   return result;

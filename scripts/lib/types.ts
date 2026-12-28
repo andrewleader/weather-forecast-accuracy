@@ -1,6 +1,15 @@
 export type Source = "nws" | "pirate-weather" | "open-meteo" | "apple-weather";
 export type WindowKind = "day" | "overnight";
-export type Metric = "temp" | "precip";
+export type Metric = "temp" | "precip" | "windSpeed" | "windGust";
+
+// Optional wind fields keep pre-wind archives readable; missing values are never treated as calm.
+export interface WindowValues {
+  // High temperature for a day window, low for overnight; wind is mean sustained speed and peak gust.
+  tempC: number | null;
+  precipMm: number | null;
+  windSpeedMs?: number | null;
+  windGustMs?: number | null;
+}
 
 export interface Station {
   id: string;
@@ -12,10 +21,8 @@ export interface Station {
 }
 
 // `time` is the UTC start of the hour. `precipMm` is liquid-equivalent precipitation over [time, time + 1h).
-export interface HourlyForecast {
+export interface HourlyForecast extends WindowValues {
   time: string;
-  tempC: number | null;
-  precipMm: number | null;
 }
 
 // Hourly series stored as parallel arrays starting at `start`, one entry per consecutive hour, to keep git history small.
@@ -23,19 +30,16 @@ export interface ForecastHistory {
   source: Source;
   obtainedAt: string;
   issuedDate: string;
-  stations: Array<{ stationId: string; start: string; tempC: Array<number | null>; precipMm: Array<number | null> }>;
+  stations: Array<{ stationId: string; start: string; tempC: Array<number | null>; precipMm: Array<number | null>; windSpeedMs?: Array<number | null>; windGustMs?: Array<number | null> }>;
 }
 
-export interface ForecastRecord {
+export interface ForecastRecord extends WindowValues {
   stationId: string;
   source: Source;
   issuedDate: string;
   targetDate: string;
   leadDays: number;
   window: WindowKind;
-  // High temperature for the day window, low temperature for the overnight window.
-  tempC: number | null;
-  precipMm: number | null;
 }
 
 export interface ActualHour {
@@ -43,20 +47,22 @@ export interface ActualHour {
   tempMinC: number | null;
   tempMaxC: number | null;
   precipMm: number | null;
+  windSpeedMs?: number | null;
+  windGustMs?: number | null;
   observations: number;
 }
 
-export interface ActualRecord {
+export interface ActualRecord extends WindowValues {
   stationId: string;
   targetDate: string;
   window: WindowKind;
   startsAt: string;
   endsAt: string;
   obtainedAt: string;
-  tempC: number | null;
-  precipMm: number | null;
   tempCoveragePct: number;
   precipCoveragePct: number | null;
+  windSpeedCoveragePct?: number;
+  windGustCoveragePct?: number;
   observationCount: number;
   hours: ActualHour[];
 }
@@ -66,6 +72,8 @@ export interface ScoreBucket {
   mae: number;
   bias: number;
   withinTolerancePct: number;
+  // Mean per-comparison wind tolerance (m/s), for shading aggregate error cells.
+  windToleranceMs?: number;
   wetDryHitPct?: number;
   // Rain hours (wet = at least the wet threshold), summed over all comparisons. Observed rain hours caught by a
   // forecast within the timing tolerance, and forecast rain hours with no observed rain within it (false alarms).
@@ -87,7 +95,7 @@ export interface SourceScores {
 
 export interface ScoreSummary {
   generatedAt: string;
-  tolerances: { tempC: number; precipMm: number; wetThresholdMm: number; timingToleranceHours: number };
+  tolerances: { tempC: number; precipMm: number; wetThresholdMm: number; timingToleranceHours: number; windRelative: number; windMinMs: number };
   sources: Partial<Record<Source, SourceScores>>;
 }
 
@@ -102,8 +110,8 @@ export interface ForecastDaySummary {
       label: string;
       window: WindowKind;
       leadDays: number;
-      actual: { tempC: number | null; precipMm: number | null };
-      forecasts: Partial<Record<Source, { tempC: number | null; precipMm: number | null }>>;
+      actual: WindowValues;
+      forecasts: Partial<Record<Source, WindowValues>>;
     }>;
   }>;
 }

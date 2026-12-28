@@ -80,6 +80,6 @@ test("NWS grid intervals expand to hourly values and forecasts need full window 
   );
   const start = new Date("2026-12-16T17:00:00Z");
   // The 21:00 point belongs to the next interval (6 °C) and the window end is inclusive for temperature.
-  assert.deepEqual(summarizeForecast(hours, "day", start, new Date("2026-12-16T21:00:00Z")), { tempC: 6, precipMm: 2 });
-  assert.deepEqual(summarizeForecast(hours, "day", start, new Date("2026-12-17T01:00:00Z")), { tempC: null, precipMm: null });
+  assert.deepEqual(summarizeForecast(hours, "day", start, new Date("2026-12-16T21:00:00Z")), { tempC: 6, precipMm: 2, windSpeedMs: null, windGustMs: null });
+  assert.deepEqual(summarizeForecast(hours, "day", start, new Date("2026-12-17T01:00:00Z")), { tempC: null, precipMm: null, windSpeedMs: null, windGustMs: null });
 });

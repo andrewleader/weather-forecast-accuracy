@@ -1,8 +1,8 @@
 import type { ActualHour, Metric, ScoreBucket } from "./types.js";
 import { HOUR_MS } from "./dates.js";
 
-// ±3 °F, ±0.05 in, the 0.01 in wet/dry threshold (all in SI), and how many hours a rain hour may be off in time.
-export const tolerances = { tempC: 3 / 1.8, precipMm: 0.05 * 25.4, wetThresholdMm: 0.01 * 25.4 };
+// In SI: ±3 °F, ±0.05 in, 0.01 in wet/dry threshold; wind allows ±25% or ±2 mph, whichever is larger.
+export const tolerances = { tempC: 3 / 1.8, precipMm: 0.05 * 25.4, wetThresholdMm: 0.01 * 25.4, windRelative: 0.25, windMinMs: 2 * 0.44704 };
 export const timingToleranceHours = 1;
 
 const round = (value: number, digits = 2) => Math.round(value * 10 ** digits) / 10 ** digits;
@@ -52,13 +52,16 @@ export function rainHours(series: { start: string; precipMm: Array<number | null
 
 export function score(metric: Metric, pairs: ScorePair[]): ScoreBucket {
   const errors = pairs.map(({ forecast, actual }) => forecast - actual);
-  const tolerance = metric === "temp" ? tolerances.tempC : tolerances.precipMm;
+  const toleranceFor = (actual: number) => metric === "temp" ? tolerances.tempC : metric === "precip" ? tolerances.precipMm : Math.max(tolerances.windMinMs, Math.abs(actual) * tolerances.windRelative);
   const bucket: ScoreBucket = {
     count: pairs.length,
     mae: round(errors.reduce((sum, error) => sum + Math.abs(error), 0) / pairs.length),
     bias: round(errors.reduce((sum, error) => sum + error, 0) / pairs.length),
-    withinTolerancePct: round(errors.filter((error) => Math.abs(error) <= tolerance + 1e-9).length / pairs.length * 100, 1)
+    withinTolerancePct: round(errors.filter((error, index) => Math.abs(error) <= toleranceFor(pairs[index].actual) + 1e-9).length / pairs.length * 100, 1)
   };
+  if (metric === "windSpeed" || metric === "windGust") {
+    bucket.windToleranceMs = round(pairs.reduce((sum, pair) => sum + toleranceFor(pair.actual), 0) / pairs.length, 3);
+  }
   if (metric === "precip") {
     bucket.wetDryHitPct = round(pairs.filter(({ forecast, actual }) => isWet(forecast) === isWet(actual)).length / pairs.length * 100, 1);
     const sum = (pick: (hourly: RainHours) => number) => pairs.reduce((total, pair) => total + (pair.hourly ? pick(pair.hourly) : 0), 0);

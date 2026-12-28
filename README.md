@@ -8,16 +8,16 @@ For every station in [STATIONS.json](STATIONS.json) it scores forecasts for two 
 
 | Period | Local time | Measures |
 | --- | --- | --- |
-| Day | 9am–5pm | Highest temperature, total liquid precipitation |
-| Overnight | 8pm–8am (attributed to the date it starts) | Lowest temperature, total liquid precipitation |
+| Day | 9am–5pm | Highest temperature, total liquid precipitation, average sustained wind, maximum gust |
+| Overnight | 8pm–8am (attributed to the date it starts) | Lowest temperature, total liquid precipitation, average sustained wind, maximum gust |
 
-Liquid precipitation is the liquid-equivalent of all precipitation (rain plus snow water equivalent). Forecasts and observations are stored in °C and mm; the dashboard displays °F and inches.
+Liquid precipitation is the liquid-equivalent of all precipitation (rain plus snow water equivalent). Forecasts and observations are stored in °C, mm, and m/s; the dashboard displays °F, inches, and mph.
 
 ## How It Works
 
 1. **Collect forecasts** – each run fetches an hourly forecast per station from every source, stores it in `data/forecast-history`, and reduces it to the window values for lead times of 1, 2, 3, 5 and 7 days (plus 0 days for the overnight period, which starts at 8pm the same evening). A window is only recorded when the forecast covers all of its hours.
-2. **Collect actuals** – for every finished window that has forecasts but no (complete) observation, one `api.weather.gov/stations/{id}/observations` request per station retrieves the observations and derives the window's high/low temperature and precipitation. api.weather.gov only keeps about a week of observations, so incomplete windows are retried on later runs within that period.
-3. **Score** – compares each forecast with its observation: average error (MAE), signed bias, the share within tolerance (±3 °F, ±0.05 in), and rain/no rain agreement for the whole period (0.01 in threshold). For precipitation it also scores the hourly timing of rain (see below).
+2. **Collect actuals** – for every finished window that has forecasts but no (complete) observation, one `api.weather.gov/stations/{id}/observations` request per station retrieves the observations and derives the window's high/low temperature, precipitation, mean sustained wind, and peak gust. api.weather.gov only keeps about a week of observations, so incomplete windows are retried on later runs within that period.
+3. **Score** – compares each forecast with its observation: average error (MAE), signed bias, the share within tolerance (±3 °F, ±0.05 in; wind: ±25% of observed or ±2 mph, whichever is larger), and rain/no rain agreement for the whole period (0.01 in threshold). For precipitation it also scores the hourly timing of rain (see below).
 4. GitHub Actions commits the updated data and publishes the dashboard to GitHub Pages.
 
 ### Hourly rain scores
@@ -32,8 +32,12 @@ Matching hour by hour double-penalizes a forecast that is merely early or late (
 ### Observation rules
 
 - A window's temperature needs at least **75% of its hours** to have an observation, otherwise it is left empty.
-- Only ASOS/AWOS airport stations (for example KSEA) are treated as reporting precipitation. They omit the precipitation group when it is dry, so hours with observations but no precipitation value count as 0, and 3- and 6-hour totals fill hours that have no hourly value. Other networks (CWOP, MesoWest, RAWS) are scored on temperature only. Precipitation also needs 75% hourly coverage.
+- Only ASOS/AWOS airport stations (for example KSEA) are treated as reporting precipitation. They omit the precipitation group when it is dry, so hours with observations but no precipitation value count as 0, and 3- and 6-hour totals fill hours that have no hourly value. Other networks (CWOP, MesoWest, RAWS) are scored on temperature and available wind measurements. Precipitation also needs 75% hourly coverage.
 - Forecast windows use hourly points: temperature extremes from the hourly values starting at the window start through its end, precipitation from the hours beginning inside the window.
+- Wind uses hours beginning inside the window, excluding a report exactly at its end. Sustained wind is averaged within each observed hour, then equally across hours; gust is the maximum reported value. Each wind measure independently needs **75% hourly coverage** in observations and complete hourly forecast coverage.
+- Missing wind or gust reports stay unavailable, never zero. In particular, METAR gusts are reported intermittently, so many windows will not have enough gust coverage to score. Other measures still score independently.
+- Wind is collected from all four providers. NWS and Apple wind units are normalized to m/s, Pirate Weather uses SI, and Open-Meteo requests m/s. Open-Meteo's preceding-hour gust maxima are aligned to the previous hour, like precipitation.
+- Wind history starts with the first collection after this feature is deployed; older archives remain readable and are not scored as calm. Recent observations missing wind are retried within the normal retention period.
 
 ## Local Setup
 
@@ -94,8 +98,8 @@ site/                                            Static GitHub Pages dashboard
 ## Dashboard
 
 - **Accuracy summary** (`index.html`) – scores by source, lead time, period and measure.
-- **Forecast day detail** (`details.html`) – each source's window high/low/total against the observation.
-- **Hourly forecast vs observed** (`hourly.html`) – pick a forecast date, target date, station, period and measure (temperature or precipitation) to see every hour: the observed value, each source's forecast, and the difference, shaded by how far off it was. Rows at the bottom give the period high/low/total, the average hourly error, and the hourly tendency. Temperature is compared at the end of each hour; precipitation over the hour. Observed hourly temperature is the midpoint of the hour's lowest and highest readings.
+- **Forecast day detail** (`details.html`) – each source's window high/low/total, average wind, and maximum gust against the observation.
+- **Hourly forecast vs observed** (`hourly.html`) – pick a forecast date, target date, station, period and measure (temperature, precipitation, wind speed, or gust) to see every hour: the observed value, each source's forecast, and the difference, shaded by how far off it was. Rows at the bottom give the period high/low/total/average/maximum gust, the average hourly error, and the hourly tendency. Temperature is compared at the end of each hour; precipitation and wind over the hour (sustained wind forecasts use the start-of-hour value). Observed hourly temperature is the midpoint of the hour's lowest and highest readings.
 
 The hourly page reads `data/forecast-history` and `data/actuals` directly, so it needs no extra generated data.
 

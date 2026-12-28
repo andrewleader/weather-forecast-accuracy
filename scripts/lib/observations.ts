@@ -1,6 +1,7 @@
 import { HOUR_MS } from "./dates.js";
 import { getJson, nwsHeaders } from "./http.js";
 import type { ActualHour, ActualRecord, Station, WindowKind } from "./types.js";
+import { windMs } from "./wind.js";
 
 export interface Observation {
   time: number;
@@ -8,6 +9,8 @@ export interface Observation {
   precip1hMm: number | null;
   precip3hMm: number | null;
   precip6hMm: number | null;
+  windSpeedMs?: number | null;
+  windGustMs?: number | null;
 }
 
 interface ObservationPage {
@@ -17,6 +20,8 @@ interface ObservationPage {
     precipitationLastHour?: { value: number | null };
     precipitationLast3Hours?: { value: number | null };
     precipitationLast6Hours?: { value: number | null };
+    windSpeed?: { value: number | null; unitCode: string };
+    windGust?: { value: number | null; unitCode: string };
   } }>;
   pagination?: { next?: string };
 }
@@ -34,7 +39,9 @@ export async function fetchObservations(stationId: string, start: Date, end: Dat
         tempC: properties.temperature?.value ?? null,
         precip1hMm: properties.precipitationLastHour?.value ?? null,
         precip3hMm: properties.precipitationLast3Hours?.value ?? null,
-        precip6hMm: properties.precipitationLast6Hours?.value ?? null
+        precip6hMm: properties.precipitationLast6Hours?.value ?? null,
+        windSpeedMs: windMs(properties.windSpeed?.value, properties.windSpeed?.unitCode ?? ""),
+        windGustMs: windMs(properties.windGust?.value, properties.windGust?.unitCode ?? "")
       });
     }
     url = body.pagination?.next;
@@ -101,19 +108,37 @@ export function summarizeWindow(
     hourEnding: new Date(startMs + (index + 1) * HOUR_MS).toISOString(),
     tempMinC: null,
     tempMaxC: null,
+    windSpeedMs: null,
+    windGustMs: null,
     precipMm: station.reportsPrecipitation && hourly.has(firstHour + index + 1) ? round(hourly.get(firstHour + index + 1)!, 2) : null,
     observations: 0
   }));
+  const speedSamples = hours.map(() => [] as number[]);
   let observationCount = 0;
   for (const observation of observations) {
     if (observation.time < startMs || observation.time > endMs) continue;
     observationCount++;
     const slot = hours[Math.min(Math.floor((observation.time - startMs) / HOUR_MS), slots - 1)];
     slot.observations++;
+    // Wind describes the hour itself, excluding a report exactly at the next window's start.
+    if (observation.time < endMs) {
+      if (observation.windSpeedMs != null) speedSamples[Math.floor((observation.time - startMs) / HOUR_MS)].push(observation.windSpeedMs);
+      if (observation.windGustMs != null) slot.windGustMs = Math.max(slot.windGustMs ?? -Infinity, observation.windGustMs);
+    }
     if (observation.tempC === null) continue;
     slot.tempMinC = Math.min(slot.tempMinC ?? Infinity, observation.tempC);
     slot.tempMaxC = Math.max(slot.tempMaxC ?? -Infinity, observation.tempC);
   }
+  hours.forEach((hour, index) => {
+    const samples = speedSamples[index];
+    if (samples.length) hour.windSpeedMs = samples.reduce((sum, value) => sum + value, 0) / samples.length;
+  });
+  const windSpeeds = hours.flatMap((hour) => hour.windSpeedMs == null ? [] : [hour.windSpeedMs]);
+  const windGusts = hours.flatMap((hour) => hour.windGustMs == null ? [] : [hour.windGustMs]);
+  const windSpeedCoverage = windSpeeds.length / slots;
+  const windGustCoverage = windGusts.length / slots;
+  const windSpeedMs = windSpeedCoverage >= MIN_COVERAGE ? round(windSpeeds.reduce((sum, value) => sum + value, 0) / windSpeeds.length, 3) : null;
+  const windGustMs = windGustCoverage >= MIN_COVERAGE ? round(Math.max(...windGusts), 3) : null;
   const tempHours = hours.filter((hour) => hour.tempMaxC !== null);
   const tempCoverage = tempHours.length / slots;
   const extremes = tempHours.map((hour) => (window === "day" ? hour.tempMaxC : hour.tempMinC) as number);
@@ -135,6 +160,10 @@ export function summarizeWindow(
     obtainedAt: obtainedAt.toISOString(),
     tempC,
     precipMm,
+    windSpeedMs,
+    windGustMs,
+    windSpeedCoveragePct: round(windSpeedCoverage * 100, 1),
+    windGustCoveragePct: round(windGustCoverage * 100, 1),
     tempCoveragePct: round(tempCoverage * 100, 1),
     precipCoveragePct: precipCoverage === null ? null : round(precipCoverage * 100, 1),
     observationCount,

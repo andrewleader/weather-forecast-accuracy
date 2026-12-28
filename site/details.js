@@ -16,13 +16,20 @@ function describe(window, actual, forecast) {
   else if (forecast.tempC !== null) parts.push(degrees(forecast.tempC));
   if (forecast.precipMm !== null && actual.precipMm !== null) parts.push(`${(forecast.precipMm / 25.4).toFixed(2)} in (${signed((forecast.precipMm - actual.precipMm) / 25.4, 2, " in")})`);
   else if (forecast.precipMm !== null) parts.push(`${(forecast.precipMm / 25.4).toFixed(2)} in`);
+  for (const [key, label] of [["windSpeedMs", "Avg wind"], ["windGustMs", "Max gust"]]) {
+    if (forecast[key] == null) continue;
+    const difference = actual[key] == null ? "" : ` (${signed((forecast[key] - actual[key]) / 0.44704, 1, " mph")})`;
+    parts.push(`${label}: ${(forecast[key] / 0.44704).toFixed(1)} mph${difference}`);
+  }
   return parts.join("<br>") || "Not available";
 }
 
 function observed(row) {
   const temp = row.actual.tempC === null ? "No temperature" : degrees(row.actual.tempC);
   const precip = row.actual.precipMm === null ? "No precipitation data" : `${(row.actual.precipMm / 25.4).toFixed(2)} in`;
-  return `${temp}<br>${precip}`;
+  const wind = row.actual.windSpeedMs == null ? "No wind speed data" : `Avg wind: ${(row.actual.windSpeedMs / 0.44704).toFixed(1)} mph`;
+  const gust = row.actual.windGustMs == null ? "No gust data" : `Max gust: ${(row.actual.windGustMs / 0.44704).toFixed(1)} mph`;
+  return `${temp}<br>${precip}<br>${wind}<br>${gust}`;
 }
 
 function render() {
