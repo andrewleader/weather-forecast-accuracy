@@ -5,17 +5,23 @@
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-25T08:53:46.047Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": 13,
     "precipMm": 20.6,
+    "windSpeedMs": 5.35,
+    "windGustMs": 14.4,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 87.5,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
-    "observationCount": 48,
+    "observationCount": 49,
     "hours": [
       {
         "hourEnding": "2026-12-24T18:00:00.000Z",
         "tempMinC": 12,
         "tempMaxC": 13,
+        "windSpeedMs": 6.4719999999999995,
+        "windGustMs": 14.4,
         "precipMm": 0,
         "observations": 8
       },
@@ -23,6 +29,8 @@
         "hourEnding": "2026-12-24T19:00:00.000Z",
         "tempMinC": 10.6,
         "tempMaxC": 13,
+        "windSpeedMs": 6.687142857142858,
+        "windGustMs": 13.4,
         "precipMm": 1.3,
         "observations": 9
       },
@@ -30,6 +38,8 @@
         "hourEnding": "2026-12-24T20:00:00.000Z",
         "tempMinC": 10.6,
         "tempMaxC": 11,
+        "windSpeedMs": 4.8925,
+        "windGustMs": 9.8,
         "precipMm": 0.8,
         "observations": 8
       },
@@ -37,6 +47,8 @@
         "hourEnding": "2026-12-24T21:00:00.000Z",
         "tempMinC": 10,
         "tempMaxC": 11,
+        "windSpeedMs": 5.836666666666666,
+        "windGustMs": 8.75,
         "precipMm": 3.3,
         "observations": 3
       },
@@ -44,6 +56,8 @@
         "hourEnding": "2026-12-24T22:00:00.000Z",
         "tempMinC": 10,
         "tempMaxC": 10,
+        "windSpeedMs": 6.174285714285714,
+        "windGustMs": 10.8,
         "precipMm": 3,
         "observations": 8
       },
@@ -51,6 +65,8 @@
         "hourEnding": "2026-12-24T23:00:00.000Z",
         "tempMinC": 10,
         "tempMaxC": 10,
+        "windSpeedMs": 6.695,
+        "windGustMs": 10.8,
         "precipMm": 2.5,
         "observations": 2
       },
@@ -58,15 +74,19 @@
         "hourEnding": "2026-12-25T00:00:00.000Z",
         "tempMinC": 10,
         "tempMaxC": 11,
+        "windSpeedMs": 3.1,
+        "windGustMs": 9.77,
         "precipMm": 3.6,
         "observations": 2
       },
       {
         "hourEnding": "2026-12-25T01:00:00.000Z",
-        "tempMinC": 10,
+        "tempMinC": 7.8,
         "tempMaxC": 10,
+        "windSpeedMs": 2.9457142857142857,
+        "windGustMs": null,
         "precipMm": 6.1,
-        "observations": 8
+        "observations": 9
       }
     ]
   },
@@ -76,9 +96,13 @@
     "window": "overnight",
     "startsAt": "2026-12-25T04:00:00.000Z",
     "endsAt": "2026-12-25T16:00:00.000Z",
-    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": 2.8,
     "precipMm": 5.6,
+    "windSpeedMs": 2.386,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 8.3,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
     "observationCount": 41,
@@ -87,6 +111,8 @@
         "hourEnding": "2026-12-25T05:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 6,
+        "windSpeedMs": 4.997142857142856,
+        "windGustMs": 9.77,
         "precipMm": 2.5,
         "observations": 8
       },
@@ -94,6 +120,8 @@
         "hourEnding": "2026-12-25T06:00:00.000Z",
         "tempMinC": 6.7,
         "tempMaxC": 6.7,
+        "windSpeedMs": 3.6,
+        "windGustMs": null,
         "precipMm": 0.3,
         "observations": 1
       },
@@ -101,6 +129,8 @@
         "hourEnding": "2026-12-25T07:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 6.1,
+        "windSpeedMs": 3.103333333333333,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -108,6 +138,8 @@
         "hourEnding": "2026-12-25T08:00:00.000Z",
         "tempMinC": 4.4,
         "tempMaxC": 4.4,
+        "windSpeedMs": 1.5,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -115,6 +147,8 @@
         "hourEnding": "2026-12-25T09:00:00.000Z",
         "tempMinC": 3.3,
         "tempMaxC": 4,
+        "windSpeedMs": 0.43999999999999995,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 7
       },
@@ -122,6 +156,8 @@
         "hourEnding": "2026-12-25T10:00:00.000Z",
         "tempMinC": 2.8,
         "tempMaxC": 3.3,
+        "windSpeedMs": 0.8999999999999999,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -129,6 +165,8 @@
         "hourEnding": "2026-12-25T11:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 4.4,
+        "windSpeedMs": 2.1975000000000002,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -136,6 +174,8 @@
         "hourEnding": "2026-12-25T12:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 2.9166666666666665,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -143,6 +183,8 @@
         "hourEnding": "2026-12-25T13:00:00.000Z",
         "tempMinC": 5.6,
         "tempMaxC": 5.6,
+        "windSpeedMs": 2.0999999999999996,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -150,6 +192,8 @@
         "hourEnding": "2026-12-25T14:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 7,
+        "windSpeedMs": 2.4475000000000002,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -157,6 +201,8 @@
         "hourEnding": "2026-12-25T15:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 6.1,
+        "windSpeedMs": 2.325,
+        "windGustMs": null,
         "precipMm": 1,
         "observations": 4
       },
@@ -164,6 +210,8 @@
         "hourEnding": "2026-12-25T16:00:00.000Z",
         "tempMinC": 6.1,
         "tempMaxC": 6.1,
+        "windSpeedMs": 2.0999999999999996,
+        "windGustMs": null,
         "precipMm": 1.8,
         "observations": 1
       }
@@ -175,17 +223,23 @@
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-25T08:53:46.047Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": -2.8,
     "precipMm": 0,
+    "windSpeedMs": 2.709,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
-    "observationCount": 51,
+    "observationCount": 52,
     "hours": [
       {
         "hourEnding": "2026-12-24T18:00:00.000Z",
         "tempMinC": -4,
         "tempMaxC": -3.9,
+        "windSpeedMs": 2.5783333333333336,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 6
       },
@@ -193,6 +247,8 @@
         "hourEnding": "2026-12-24T19:00:00.000Z",
         "tempMinC": -4,
         "tempMaxC": -3.3,
+        "windSpeedMs": 2.5839999999999996,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 10
       },
@@ -200,6 +256,8 @@
         "hourEnding": "2026-12-24T20:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -3,
+        "windSpeedMs": 2.8066666666666666,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 9
       },
@@ -207,6 +265,8 @@
         "hourEnding": "2026-12-24T21:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 2.6733333333333333,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 6
       },
@@ -214,6 +274,8 @@
         "hourEnding": "2026-12-24T22:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 3.1557142857142857,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 7
       },
@@ -221,6 +283,8 @@
         "hourEnding": "2026-12-24T23:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 2.4575,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -228,6 +292,8 @@
         "hourEnding": "2026-12-25T00:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 2.585,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -235,8 +301,10 @@
         "hourEnding": "2026-12-25T01:00:00.000Z",
         "tempMinC": -4.4,
         "tempMaxC": -3,
+        "windSpeedMs": 2.828333333333333,
+        "windGustMs": null,
         "precipMm": 0,
-        "observations": 6
+        "observations": 7
       }
     ]
   },
@@ -246,9 +314,13 @@
     "window": "overnight",
     "startsAt": "2026-12-25T04:00:00.000Z",
     "endsAt": "2026-12-25T16:00:00.000Z",
-    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": -8,
     "precipMm": 0,
+    "windSpeedMs": 1.646,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
     "observationCount": 56,
@@ -257,6 +329,8 @@
         "hourEnding": "2026-12-25T05:00:00.000Z",
         "tempMinC": -6,
         "tempMaxC": -5,
+        "windSpeedMs": 4.43875,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 8
       },
@@ -264,6 +338,8 @@
         "hourEnding": "2026-12-25T06:00:00.000Z",
         "tempMinC": -6.1,
         "tempMaxC": -6.1,
+        "windSpeedMs": 1.5,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -271,6 +347,8 @@
         "hourEnding": "2026-12-25T07:00:00.000Z",
         "tempMinC": -7,
         "tempMaxC": -6,
+        "windSpeedMs": 1.2,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -278,6 +356,8 @@
         "hourEnding": "2026-12-25T08:00:00.000Z",
         "tempMinC": -6.7,
         "tempMaxC": -6.7,
+        "windSpeedMs": 1.5,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -285,6 +365,8 @@
         "hourEnding": "2026-12-25T09:00:00.000Z",
         "tempMinC": -8,
         "tempMaxC": -6.7,
+        "windSpeedMs": 1.1785714285714286,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 7
       },
@@ -292,6 +374,8 @@
         "hourEnding": "2026-12-25T10:00:00.000Z",
         "tempMinC": -6.7,
         "tempMaxC": -6,
+        "windSpeedMs": 2.7249999999999996,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -299,6 +383,8 @@
         "hourEnding": "2026-12-25T11:00:00.000Z",
         "tempMinC": -6.1,
         "tempMaxC": -5.6,
+        "windSpeedMs": 1.7619999999999998,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 5
       },
@@ -306,6 +392,8 @@
         "hourEnding": "2026-12-25T12:00:00.000Z",
         "tempMinC": -7.2,
         "tempMaxC": -6,
+        "windSpeedMs": 0.44999999999999996,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 8
       },
@@ -313,6 +401,8 @@
         "hourEnding": "2026-12-25T13:00:00.000Z",
         "tempMinC": -6.7,
         "tempMaxC": -6.7,
+        "windSpeedMs": 0.5249999999999999,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -320,6 +410,8 @@
         "hourEnding": "2026-12-25T14:00:00.000Z",
         "tempMinC": -6.1,
         "tempMaxC": -6,
+        "windSpeedMs": 1.66,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -327,6 +419,8 @@
         "hourEnding": "2026-12-25T15:00:00.000Z",
         "tempMinC": -6.1,
         "tempMaxC": -5,
+        "windSpeedMs": 1.6885714285714284,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 7
       },
@@ -334,6 +428,8 @@
         "hourEnding": "2026-12-25T16:00:00.000Z",
         "tempMinC": -5,
         "tempMaxC": -5,
+        "windSpeedMs": 1.125,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       }
@@ -345,17 +441,23 @@
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-25T08:53:46.047Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": -2,
     "precipMm": 1,
+    "windSpeedMs": 1.132,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
-    "observationCount": 62,
+    "observationCount": 63,
     "hours": [
       {
         "hourEnding": "2026-12-24T18:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 2.3533333333333335,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 9
       },
@@ -363,6 +465,8 @@
         "hourEnding": "2026-12-24T19:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 2.4336363636363636,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 11
       },
@@ -370,6 +474,8 @@
         "hourEnding": "2026-12-24T20:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2,
+        "windSpeedMs": 1.7188888888888887,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 9
       },
@@ -377,6 +483,8 @@
         "hourEnding": "2026-12-24T21:00:00.000Z",
         "tempMinC": -2.2,
         "tempMaxC": -2,
+        "windSpeedMs": 0.38499999999999995,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -384,6 +492,8 @@
         "hourEnding": "2026-12-24T22:00:00.000Z",
         "tempMinC": -2.2,
         "tempMaxC": -2,
+        "windSpeedMs": 0,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 9
       },
@@ -391,6 +501,8 @@
         "hourEnding": "2026-12-24T23:00:00.000Z",
         "tempMinC": -2.2,
         "tempMaxC": -2,
+        "windSpeedMs": 0,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 9
       },
@@ -398,15 +510,19 @@
         "hourEnding": "2026-12-25T00:00:00.000Z",
         "tempMinC": -2.2,
         "tempMaxC": -2,
+        "windSpeedMs": 1,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
       {
         "hourEnding": "2026-12-25T01:00:00.000Z",
         "tempMinC": -3,
-        "tempMaxC": -2.2,
+        "tempMaxC": -2,
+        "windSpeedMs": 1.16125,
+        "windGustMs": null,
         "precipMm": 0,
-        "observations": 8
+        "observations": 9
       }
     ]
   },
@@ -416,9 +532,13 @@
     "window": "overnight",
     "startsAt": "2026-12-25T04:00:00.000Z",
     "endsAt": "2026-12-25T16:00:00.000Z",
-    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": -3.3,
     "precipMm": 0,
+    "windSpeedMs": 1.938,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
     "observationCount": 40,
@@ -427,6 +547,8 @@
         "hourEnding": "2026-12-25T05:00:00.000Z",
         "tempMinC": -2,
         "tempMaxC": -2,
+        "windSpeedMs": 0.38499999999999995,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 8
       },
@@ -434,6 +556,8 @@
         "hourEnding": "2026-12-25T06:00:00.000Z",
         "tempMinC": -2.8,
         "tempMaxC": -2.8,
+        "windSpeedMs": 0.75,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 2
       },
@@ -441,6 +565,8 @@
         "hourEnding": "2026-12-25T07:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 1.5266666666666666,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -448,6 +574,8 @@
         "hourEnding": "2026-12-25T08:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -3,
+        "windSpeedMs": 4.109999999999999,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 2
       },
@@ -455,6 +583,8 @@
         "hourEnding": "2026-12-25T09:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -3,
+        "windSpeedMs": 3.0171428571428573,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 7
       },
@@ -462,6 +592,8 @@
         "hourEnding": "2026-12-25T10:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -3.3,
+        "windSpeedMs": 1.5,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -469,6 +601,8 @@
         "hourEnding": "2026-12-25T11:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -3,
+        "windSpeedMs": 1.03,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -476,6 +610,8 @@
         "hourEnding": "2026-12-25T12:00:00.000Z",
         "tempMinC": -3.3,
         "tempMaxC": -3,
+        "windSpeedMs": 1.0133333333333334,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -483,6 +619,8 @@
         "hourEnding": "2026-12-25T13:00:00.000Z",
         "tempMinC": -2.8,
         "tempMaxC": -2.8,
+        "windSpeedMs": 0,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -490,6 +628,8 @@
         "hourEnding": "2026-12-25T14:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 3.22,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -497,6 +637,8 @@
         "hourEnding": "2026-12-25T15:00:00.000Z",
         "tempMinC": -3,
         "tempMaxC": -2.8,
+        "windSpeedMs": 3.5999999999999996,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -504,6 +646,8 @@
         "hourEnding": "2026-12-25T16:00:00.000Z",
         "tempMinC": -2.8,
         "tempMaxC": -2.8,
+        "windSpeedMs": 3.1,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       }
@@ -515,17 +659,23 @@
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-25T08:53:46.047Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": 6,
     "precipMm": 8.6,
+    "windSpeedMs": 2.245,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
-    "observationCount": 52,
+    "observationCount": 53,
     "hours": [
       {
         "hourEnding": "2026-12-24T18:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 6,
+        "windSpeedMs": 3.0885714285714285,
+        "windGustMs": null,
         "precipMm": 3,
         "observations": 7
       },
@@ -533,6 +683,8 @@
         "hourEnding": "2026-12-24T19:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 4.4,
+        "windSpeedMs": 1.603333333333333,
+        "windGustMs": null,
         "precipMm": 2.3,
         "observations": 9
       },
@@ -540,6 +692,8 @@
         "hourEnding": "2026-12-24T20:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 2.352222222222222,
+        "windGustMs": null,
         "precipMm": 1.3,
         "observations": 9
       },
@@ -547,6 +701,8 @@
         "hourEnding": "2026-12-24T21:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 1.7133333333333332,
+        "windGustMs": null,
         "precipMm": 1,
         "observations": 3
       },
@@ -554,6 +710,8 @@
         "hourEnding": "2026-12-24T22:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 2.24125,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 8
       },
@@ -561,6 +719,8 @@
         "hourEnding": "2026-12-24T23:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 2.0516666666666667,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 6
       },
@@ -568,6 +728,8 @@
         "hourEnding": "2026-12-25T00:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 2.08,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 2
       },
@@ -575,8 +737,10 @@
         "hourEnding": "2026-12-25T01:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 2.83125,
+        "windGustMs": null,
         "precipMm": 0,
-        "observations": 8
+        "observations": 9
       }
     ]
   },
@@ -586,9 +750,13 @@
     "window": "overnight",
     "startsAt": "2026-12-25T04:00:00.000Z",
     "endsAt": "2026-12-25T16:00:00.000Z",
-    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": 4,
     "precipMm": 0.6,
+    "windSpeedMs": 6.615,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 83.3,
+    "windGustCoveragePct": 50,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
     "observationCount": 53,
@@ -597,6 +765,8 @@
         "hourEnding": "2026-12-25T05:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 5.974,
+        "windGustMs": 9.26,
         "precipMm": 0,
         "observations": 8
       },
@@ -604,6 +774,8 @@
         "hourEnding": "2026-12-25T06:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 6.2,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -611,6 +783,8 @@
         "hourEnding": "2026-12-25T07:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 4.4,
+        "windSpeedMs": 5.2575,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -618,6 +792,8 @@
         "hourEnding": "2026-12-25T08:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 6.45,
+        "windGustMs": 10.8,
         "precipMm": 0.3,
         "observations": 4
       },
@@ -625,6 +801,8 @@
         "hourEnding": "2026-12-25T09:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 6.523333333333334,
+        "windGustMs": 9.77,
         "precipMm": 0.3,
         "observations": 10
       },
@@ -632,6 +810,8 @@
         "hourEnding": "2026-12-25T10:00:00.000Z",
         "tempMinC": 4.4,
         "tempMaxC": 5,
+        "windSpeedMs": 6.7,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 2
       },
@@ -639,6 +819,8 @@
         "hourEnding": "2026-12-25T11:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": null,
+        "windGustMs": 13.899999999999999,
         "precipMm": 0,
         "observations": 4
       },
@@ -646,6 +828,8 @@
         "hourEnding": "2026-12-25T12:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 6.6899999999999995,
+        "windGustMs": 11.83,
         "precipMm": 0,
         "observations": 3
       },
@@ -653,6 +837,8 @@
         "hourEnding": "2026-12-25T13:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 7.699999999999999,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -660,6 +846,8 @@
         "hourEnding": "2026-12-25T14:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 7.2,
+        "windGustMs": 10.8,
         "precipMm": 0,
         "observations": 8
       },
@@ -667,6 +855,8 @@
         "hourEnding": "2026-12-25T15:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 7.460000000000001,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -674,6 +864,8 @@
         "hourEnding": "2026-12-25T16:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 2
       }
@@ -685,17 +877,23 @@
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-25T08:53:46.047Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": 7.2,
     "precipMm": 10.7,
+    "windSpeedMs": 2.235,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
-    "observationCount": 58,
+    "observationCount": 59,
     "hours": [
       {
         "hourEnding": "2026-12-24T18:00:00.000Z",
         "tempMinC": 6.7,
         "tempMaxC": 7.2,
+        "windSpeedMs": 1.67375,
+        "windGustMs": null,
         "precipMm": 3.3,
         "observations": 8
       },
@@ -703,6 +901,8 @@
         "hourEnding": "2026-12-24T19:00:00.000Z",
         "tempMinC": 6.7,
         "tempMaxC": 7,
+        "windSpeedMs": 2.576363636363636,
+        "windGustMs": null,
         "precipMm": 2.8,
         "observations": 11
       },
@@ -710,6 +910,8 @@
         "hourEnding": "2026-12-24T20:00:00.000Z",
         "tempMinC": 6.7,
         "tempMaxC": 7,
+        "windSpeedMs": 2.45,
+        "windGustMs": null,
         "precipMm": 2.5,
         "observations": 8
       },
@@ -717,6 +919,8 @@
         "hourEnding": "2026-12-24T21:00:00.000Z",
         "tempMinC": 6.7,
         "tempMaxC": 7,
+        "windSpeedMs": 2.0575,
+        "windGustMs": null,
         "precipMm": 1.3,
         "observations": 4
       },
@@ -724,6 +928,8 @@
         "hourEnding": "2026-12-24T22:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 7,
+        "windSpeedMs": 1.6812499999999997,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 8
       },
@@ -731,6 +937,8 @@
         "hourEnding": "2026-12-24T23:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 6.1,
+        "windSpeedMs": 2.065,
+        "windGustMs": null,
         "precipMm": 0.3,
         "observations": 6
       },
@@ -738,6 +946,8 @@
         "hourEnding": "2026-12-25T00:00:00.000Z",
         "tempMinC": 6,
         "tempMaxC": 7,
+        "windSpeedMs": 2.22,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 5
       },
@@ -745,8 +955,10 @@
         "hourEnding": "2026-12-25T01:00:00.000Z",
         "tempMinC": 5.6,
         "tempMaxC": 7,
+        "windSpeedMs": 3.15625,
+        "windGustMs": null,
         "precipMm": 0,
-        "observations": 8
+        "observations": 9
       }
     ]
   },
@@ -756,9 +968,13 @@
     "window": "overnight",
     "startsAt": "2026-12-25T04:00:00.000Z",
     "endsAt": "2026-12-25T16:00:00.000Z",
-    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": 4,
     "precipMm": 3.9,
+    "windSpeedMs": 4.017,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 8.3,
     "tempCoveragePct": 100,
     "precipCoveragePct": 100,
     "observationCount": 44,
@@ -767,6 +983,8 @@
         "hourEnding": "2026-12-25T05:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 4.73888888888889,
+        "windGustMs": 8.23,
         "precipMm": 0,
         "observations": 9
       },
@@ -774,6 +992,8 @@
         "hourEnding": "2026-12-25T06:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 2.5999999999999996,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -781,6 +1001,8 @@
         "hourEnding": "2026-12-25T07:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 3.42,
+        "windGustMs": null,
         "precipMm": 0.8,
         "observations": 3
       },
@@ -788,6 +1010,8 @@
         "hourEnding": "2026-12-25T08:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 4.443333333333333,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 3
       },
@@ -795,6 +1019,8 @@
         "hourEnding": "2026-12-25T09:00:00.000Z",
         "tempMinC": 4,
         "tempMaxC": 5,
+        "windSpeedMs": 4.11375,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 8
       },
@@ -802,6 +1028,8 @@
         "hourEnding": "2026-12-25T10:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 5.7,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 1
       },
@@ -809,6 +1037,8 @@
         "hourEnding": "2026-12-25T11:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 5,
+        "windSpeedMs": 4.62,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 4
       },
@@ -816,6 +1046,8 @@
         "hourEnding": "2026-12-25T12:00:00.000Z",
         "tempMinC": 5,
         "tempMaxC": 6,
+        "windSpeedMs": 3.0933333333333337,
+        "windGustMs": null,
         "precipMm": 0,
         "observations": 3
       },
@@ -823,6 +1055,8 @@
         "hourEnding": "2026-12-25T13:00:00.000Z",
         "tempMinC": 6.1,
         "tempMaxC": 6.1,
+        "windSpeedMs": 4.6,
+        "windGustMs": null,
         "precipMm": 0.3,
         "observations": 1
       },
@@ -830,6 +1064,8 @@
         "hourEnding": "2026-12-25T14:00:00.000Z",
         "tempMinC": 5.6,
         "tempMaxC": 6,
+        "windSpeedMs": 3.1799999999999997,
+        "windGustMs": null,
         "precipMm": 1,
         "observations": 5
       },
@@ -837,6 +1073,8 @@
         "hourEnding": "2026-12-25T15:00:00.000Z",
         "tempMinC": 5.6,
         "tempMaxC": 6,
+        "windSpeedMs": 3.3474999999999997,
+        "windGustMs": null,
         "precipMm": 0.5,
         "observations": 4
       },
@@ -844,6 +1082,8 @@
         "hourEnding": "2026-12-25T16:00:00.000Z",
         "tempMinC": 5.6,
         "tempMaxC": 5.6,
+        "windSpeedMs": 4.35,
+        "windGustMs": null,
         "precipMm": 0.8,
         "observations": 2
       }
@@ -855,9 +1095,13 @@
     "window": "day",
     "startsAt": "2026-12-24T17:00:00.000Z",
     "endsAt": "2026-12-25T01:00:00.000Z",
-    "obtainedAt": "2026-12-28T10:24:09.559Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": null,
     "precipMm": null,
+    "windSpeedMs": null,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 25,
+    "windGustCoveragePct": 25,
     "tempCoveragePct": 25,
     "precipCoveragePct": null,
     "observationCount": 7,
@@ -866,6 +1110,8 @@
         "hourEnding": "2026-12-24T18:00:00.000Z",
         "tempMinC": null,
         "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 0
       },
@@ -873,6 +1119,8 @@
         "hourEnding": "2026-12-24T19:00:00.000Z",
         "tempMinC": null,
         "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 0
       },
@@ -880,6 +1128,8 @@
         "hourEnding": "2026-12-24T20:00:00.000Z",
         "tempMinC": null,
         "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 0
       },
@@ -887,6 +1137,8 @@
         "hourEnding": "2026-12-24T21:00:00.000Z",
         "tempMinC": null,
         "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 0
       },
@@ -894,6 +1146,8 @@
         "hourEnding": "2026-12-24T22:00:00.000Z",
         "tempMinC": null,
         "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 0
       },
@@ -901,6 +1155,8 @@
         "hourEnding": "2026-12-24T23:00:00.000Z",
         "tempMinC": null,
         "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 0
       },
@@ -908,6 +1164,8 @@
         "hourEnding": "2026-12-25T00:00:00.000Z",
         "tempMinC": -3.1,
         "tempMaxC": -3,
+        "windSpeedMs": 0.41999999999999993,
+        "windGustMs": 1.39,
         "precipMm": null,
         "observations": 2
       },
@@ -915,6 +1173,8 @@
         "hourEnding": "2026-12-25T01:00:00.000Z",
         "tempMinC": -2.9,
         "tempMaxC": -2.7,
+        "windSpeedMs": 0.6466666666666666,
+        "windGustMs": 1.67,
         "precipMm": null,
         "observations": 5
       }
@@ -926,9 +1186,13 @@
     "window": "overnight",
     "startsAt": "2026-12-25T04:00:00.000Z",
     "endsAt": "2026-12-25T16:00:00.000Z",
-    "obtainedAt": "2026-12-26T08:30:50.653Z",
+    "obtainedAt": "2026-12-29T03:02:55.621Z",
     "tempC": -2.1,
     "precipMm": null,
+    "windSpeedMs": 1.474,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 91.7,
+    "windGustCoveragePct": 66.7,
     "tempCoveragePct": 100,
     "precipCoveragePct": null,
     "observationCount": 47,
@@ -937,6 +1201,8 @@
         "hourEnding": "2026-12-25T05:00:00.000Z",
         "tempMinC": -2.1,
         "tempMaxC": -2,
+        "windSpeedMs": 4.17,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 3
       },
@@ -944,6 +1210,8 @@
         "hourEnding": "2026-12-25T06:00:00.000Z",
         "tempMinC": -2.1,
         "tempMaxC": -1.6,
+        "windSpeedMs": 3.3299999999999996,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 4
       },
@@ -951,6 +1219,8 @@
         "hourEnding": "2026-12-25T07:00:00.000Z",
         "tempMinC": -1.8,
         "tempMaxC": -1.5,
+        "windSpeedMs": 3.8199999999999994,
+        "windGustMs": 8.61,
         "precipMm": null,
         "observations": 4
       },
@@ -958,6 +1228,8 @@
         "hourEnding": "2026-12-25T08:00:00.000Z",
         "tempMinC": -1.4,
         "tempMaxC": -1.2,
+        "windSpeedMs": 1.9475,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 4
       },
@@ -965,6 +1237,8 @@
         "hourEnding": "2026-12-25T09:00:00.000Z",
         "tempMinC": -1.1,
         "tempMaxC": -0.9,
+        "windSpeedMs": 0.20999999999999996,
+        "windGustMs": 1.39,
         "precipMm": null,
         "observations": 4
       },
@@ -972,6 +1246,8 @@
         "hourEnding": "2026-12-25T10:00:00.000Z",
         "tempMinC": -1,
         "tempMaxC": -0.6,
+        "windSpeedMs": 1.25,
+        "windGustMs": 5.56,
         "precipMm": null,
         "observations": 4
       },
@@ -979,6 +1255,8 @@
         "hourEnding": "2026-12-25T11:00:00.000Z",
         "tempMinC": -0.4,
         "tempMaxC": -0.3,
+        "windSpeedMs": 0.18666666666666665,
+        "windGustMs": 1.39,
         "precipMm": null,
         "observations": 4
       },
@@ -986,6 +1264,8 @@
         "hourEnding": "2026-12-25T12:00:00.000Z",
         "tempMinC": -0.3,
         "tempMaxC": 0,
+        "windSpeedMs": 0.20999999999999996,
+        "windGustMs": 0.83,
         "precipMm": null,
         "observations": 4
       },
@@ -993,6 +1273,8 @@
         "hourEnding": "2026-12-25T13:00:00.000Z",
         "tempMinC": -0.3,
         "tempMaxC": -0.2,
+        "windSpeedMs": 0.09333333333333332,
+        "windGustMs": 0.83,
         "precipMm": null,
         "observations": 3
       },
@@ -1000,6 +1282,8 @@
         "hourEnding": "2026-12-25T14:00:00.000Z",
         "tempMinC": -0.3,
         "tempMaxC": -0.2,
+        "windSpeedMs": 0.35,
+        "windGustMs": 1.1099999999999999,
         "precipMm": null,
         "observations": 4
       },
@@ -1007,6 +1291,8 @@
         "hourEnding": "2026-12-25T15:00:00.000Z",
         "tempMinC": -0.2,
         "tempMaxC": 0,
+        "windSpeedMs": 0.6499999999999999,
+        "windGustMs": 5.83,
         "precipMm": null,
         "observations": 4
       },
@@ -1014,6 +1300,8 @@
         "hourEnding": "2026-12-25T16:00:00.000Z",
         "tempMinC": -0.1,
         "tempMaxC": 0,
+        "windSpeedMs": null,
+        "windGustMs": null,
         "precipMm": null,
         "observations": 5
       }
