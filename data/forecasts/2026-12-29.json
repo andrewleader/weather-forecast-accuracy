@@ -3,18 +3,6 @@
     "stationId": "KSEA",
     "source": "nws",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 3.9,
-    "precipMm": 0.59,
-    "windSpeedMs": 1.801,
-    "windGustMs": 4.63
-  },
-  {
-    "stationId": "KSEA",
-    "source": "nws",
-    "issuedDate": "2026-12-29",
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
@@ -118,18 +106,6 @@
     "precipMm": 2.16,
     "windSpeedMs": 2.058,
     "windGustMs": 4.116
-  },
-  {
-    "stationId": "KPAE",
-    "source": "nws",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 4.4,
-    "precipMm": 2.29,
-    "windSpeedMs": 3.773,
-    "windGustMs": 9.26
   },
   {
     "stationId": "KPAE",
@@ -243,18 +219,6 @@
     "stationId": "TALPE",
     "source": "nws",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": -1.7,
-    "precipMm": 1.19,
-    "windSpeedMs": 1.458,
-    "windGustMs": 11.318
-  },
-  {
-    "stationId": "TALPE",
-    "source": "nws",
-    "issuedDate": "2026-12-29",
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
@@ -363,24 +327,12 @@
     "stationId": "KEAT",
     "source": "nws",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 1.1,
-    "precipMm": 3.64,
-    "windSpeedMs": 1.886,
-    "windGustMs": 4.116
-  },
-  {
-    "stationId": "KEAT",
-    "source": "nws",
-    "issuedDate": "2026-12-29",
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
     "tempC": 2.8,
-    "precipMm": 3.51,
-    "windSpeedMs": 1.672,
+    "precipMm": 2.37,
+    "windSpeedMs": 1.415,
     "windGustMs": 3.601
   },
   {
@@ -390,9 +342,9 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -2.8,
-    "precipMm": 0.34,
-    "windSpeedMs": 1.843,
+    "tempC": -3.3,
+    "precipMm": 0.17,
+    "windSpeedMs": 1.886,
     "windGustMs": 3.601
   },
   {
@@ -403,8 +355,8 @@
     "leadDays": 2,
     "window": "day",
     "tempC": 0.6,
-    "precipMm": 0.25,
-    "windSpeedMs": 1.35,
+    "precipMm": 0,
+    "windSpeedMs": 1.543,
     "windGustMs": 3.087
   },
   {
@@ -414,10 +366,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -3.3,
+    "tempC": -2.8,
     "precipMm": 0,
     "windSpeedMs": 2.058,
-    "windGustMs": 3.087
+    "windGustMs": 2.572
   },
   {
     "stationId": "KEAT",
@@ -427,8 +379,8 @@
     "leadDays": 3,
     "window": "day",
     "tempC": 1.1,
-    "precipMm": 0,
-    "windSpeedMs": 3.151,
+    "precipMm": 0.08,
+    "windSpeedMs": 2.958,
     "windGustMs": 4.63
   },
   {
@@ -438,9 +390,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -1.7,
-    "precipMm": 0,
-    "windSpeedMs": 2.872,
+    "tempC": -2.8,
+    "precipMm": 0.17,
+    "windSpeedMs": 3.558,
     "windGustMs": 5.144
   },
   {
@@ -450,9 +402,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 1.1,
-    "precipMm": 3.18,
-    "windSpeedMs": 1.865,
+    "tempC": 0,
+    "precipMm": 1.1,
+    "windSpeedMs": 2.508,
     "windGustMs": 3.601
   },
   {
@@ -462,10 +414,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -1.7,
-    "precipMm": 2.03,
-    "windSpeedMs": 1.286,
-    "windGustMs": 3.087
+    "tempC": -2.8,
+    "precipMm": 0.93,
+    "windSpeedMs": 2.015,
+    "windGustMs": 3.601
   },
   {
     "stationId": "KEAT",
@@ -474,22 +426,22 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
-    "precipMm": 0.08,
-    "windSpeedMs": 0.579,
+    "tempC": 1.1,
+    "precipMm": 1.4,
+    "windSpeedMs": 1.286,
     "windGustMs": 2.572
   },
   {
-    "stationId": "KOMK",
+    "stationId": "KEAT",
     "source": "nws",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
     "window": "overnight",
-    "tempC": 0,
-    "precipMm": 10.33,
-    "windSpeedMs": 2.358,
-    "windGustMs": 4.63
+    "tempC": 0.6,
+    "precipMm": 4.57,
+    "windSpeedMs": 1.843,
+    "windGustMs": 2.572
   },
   {
     "stationId": "KOMK",
@@ -499,9 +451,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 1.7,
-    "precipMm": 2.79,
-    "windSpeedMs": 0.707,
-    "windGustMs": 4.63
+    "precipMm": 2.75,
+    "windSpeedMs": 0.836,
+    "windGustMs": 3.087
   },
   {
     "stationId": "KOMK",
@@ -510,10 +462,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -0.6,
-    "precipMm": 1.35,
-    "windSpeedMs": 3.044,
-    "windGustMs": 6.688
+    "tempC": -1.7,
+    "precipMm": 0.59,
+    "windSpeedMs": 3.13,
+    "windGustMs": 8.746
   },
   {
     "stationId": "KOMK",
@@ -523,8 +475,8 @@
     "leadDays": 2,
     "window": "day",
     "tempC": 2.2,
-    "precipMm": 0.8,
-    "windSpeedMs": 0.193,
+    "precipMm": 0,
+    "windSpeedMs": 0.064,
     "windGustMs": 2.572
   },
   {
@@ -536,7 +488,7 @@
     "window": "overnight",
     "tempC": -2.2,
     "precipMm": 0,
-    "windSpeedMs": 1.5,
+    "windSpeedMs": 1.629,
     "windGustMs": 2.572
   },
   {
@@ -545,35 +497,35 @@
     "issuedDate": "2026-12-29",
     "targetDate": "2027-01-01",
     "leadDays": 3,
-    "window": "day",
-    "tempC": 2.2,
-    "precipMm": 0,
-    "windSpeedMs": 1.222,
-    "windGustMs": 5.144
-  },
-  {
-    "stationId": "KOMK",
-    "source": "nws",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2027-01-01",
-    "leadDays": 3,
-    "window": "overnight",
-    "tempC": -1.7,
-    "precipMm": 0,
-    "windSpeedMs": 4.416,
-    "windGustMs": 8.746
-  },
-  {
-    "stationId": "KOMK",
-    "source": "nws",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2027-01-03",
-    "leadDays": 5,
     "window": "day",
     "tempC": 1.7,
-    "precipMm": 2.75,
-    "windSpeedMs": 0.772,
-    "windGustMs": 2.572
+    "precipMm": 0,
+    "windSpeedMs": 0.45,
+    "windGustMs": 4.116
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -2.8,
+    "precipMm": 0,
+    "windSpeedMs": 4.201,
+    "windGustMs": 7.202
+  },
+  {
+    "stationId": "KOMK",
+    "source": "nws",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 1.1,
+    "precipMm": 1.78,
+    "windSpeedMs": 0,
+    "windGustMs": 2.058
   },
   {
     "stationId": "KOMK",
@@ -582,10 +534,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -0.6,
-    "precipMm": 3.89,
-    "windSpeedMs": 1.243,
-    "windGustMs": 2.572
+    "tempC": -2.2,
+    "precipMm": 0.76,
+    "windSpeedMs": 1.672,
+    "windGustMs": 3.087
   },
   {
     "stationId": "KOMK",
@@ -594,22 +546,22 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": null,
-    "precipMm": 0.08,
-    "windSpeedMs": 1.158,
-    "windGustMs": 3.087
+    "tempC": 2.8,
+    "precipMm": 2.84,
+    "windSpeedMs": 0.836,
+    "windGustMs": 3.601
   },
   {
-    "stationId": "KACV",
+    "stationId": "KOMK",
     "source": "nws",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
     "window": "overnight",
-    "tempC": 7.2,
-    "precipMm": 12.95,
-    "windSpeedMs": 6.602,
-    "windGustMs": 14.919
+    "tempC": 1.1,
+    "precipMm": 6.35,
+    "windSpeedMs": 2.058,
+    "windGustMs": 3.601
   },
   {
     "stationId": "KACV",
@@ -735,24 +687,12 @@
     "stationId": "KSEA",
     "source": "pirate-weather",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 3.9,
-    "precipMm": 0.76,
-    "windSpeedMs": 3.2,
-    "windGustMs": 5.41
-  },
-  {
-    "stationId": "KSEA",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
     "tempC": 7.4,
-    "precipMm": 0,
-    "windSpeedMs": 4.186,
+    "precipMm": 0.76,
+    "windSpeedMs": 4.354,
     "windGustMs": 8.5
   },
   {
@@ -762,10 +702,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 3.6,
-    "precipMm": 2.29,
-    "windSpeedMs": 3.85,
-    "windGustMs": 7.5
+    "tempC": 3.9,
+    "precipMm": 0.51,
+    "windSpeedMs": 3.879,
+    "windGustMs": 7.81
   },
   {
     "stationId": "KSEA",
@@ -776,8 +716,8 @@
     "window": "day",
     "tempC": 6.6,
     "precipMm": 0,
-    "windSpeedMs": 2.265,
-    "windGustMs": 2.84
+    "windSpeedMs": 2.205,
+    "windGustMs": 2.86
   },
   {
     "stationId": "KSEA",
@@ -786,10 +726,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 3.1,
+    "tempC": 2.9,
     "precipMm": 0,
-    "windSpeedMs": 3.07,
-    "windGustMs": 3.5
+    "windSpeedMs": 2.883,
+    "windGustMs": 3.3
   },
   {
     "stationId": "KSEA",
@@ -798,10 +738,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 6.9,
+    "tempC": 6.6,
     "precipMm": 0,
-    "windSpeedMs": 3.564,
-    "windGustMs": 4.69
+    "windSpeedMs": 3.146,
+    "windGustMs": 4.31
   },
   {
     "stationId": "KSEA",
@@ -810,10 +750,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 3.4,
+    "tempC": 2.9,
     "precipMm": 0,
-    "windSpeedMs": 2.703,
-    "windGustMs": 4.59
+    "windSpeedMs": 2.738,
+    "windGustMs": 4.5
   },
   {
     "stationId": "KSEA",
@@ -822,10 +762,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 6.1,
-    "precipMm": 2.07,
-    "windSpeedMs": 4.568,
-    "windGustMs": 6.22
+    "tempC": 5.9,
+    "precipMm": 1.69,
+    "windSpeedMs": 4.129,
+    "windGustMs": 5.28
   },
   {
     "stationId": "KSEA",
@@ -834,10 +774,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 4.6,
-    "precipMm": 0.42,
-    "windSpeedMs": 4.121,
-    "windGustMs": 4.69
+    "tempC": 3.9,
+    "precipMm": 0.93,
+    "windSpeedMs": 3.725,
+    "windGustMs": 4.41
   },
   {
     "stationId": "KSEA",
@@ -847,21 +787,9 @@
     "leadDays": 7,
     "window": "day",
     "tempC": 7.9,
-    "precipMm": 2.12,
-    "windSpeedMs": 4.493,
-    "windGustMs": 5.19
-  },
-  {
-    "stationId": "KPAE",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 3.6,
-    "precipMm": 4.32,
-    "windSpeedMs": 4.024,
-    "windGustMs": 9.5
+    "precipMm": 3.6,
+    "windSpeedMs": 5.43,
+    "windGustMs": 6.5
   },
   {
     "stationId": "KPAE",
@@ -870,10 +798,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 7.4,
-    "precipMm": 1.52,
-    "windSpeedMs": 4.127,
-    "windGustMs": 11.31
+    "tempC": 7.6,
+    "precipMm": 1.78,
+    "windSpeedMs": 3.991,
+    "windGustMs": 11.19
   },
   {
     "stationId": "KPAE",
@@ -883,8 +811,8 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": 3.6,
-    "precipMm": 2.29,
-    "windSpeedMs": 4.859,
+    "precipMm": 1.52,
+    "windSpeedMs": 4.606,
     "windGustMs": 12.69
   },
   {
@@ -896,8 +824,8 @@
     "window": "day",
     "tempC": 6.4,
     "precipMm": 0,
-    "windSpeedMs": 2.885,
-    "windGustMs": 4.28
+    "windSpeedMs": 2.843,
+    "windGustMs": 4.19
   },
   {
     "stationId": "KPAE",
@@ -906,10 +834,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 2.4,
+    "tempC": 2.1,
     "precipMm": 0,
-    "windSpeedMs": 2.958,
-    "windGustMs": 4.5
+    "windSpeedMs": 2.856,
+    "windGustMs": 4.09
   },
   {
     "stationId": "KPAE",
@@ -918,10 +846,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 6.9,
+    "tempC": 6.6,
     "precipMm": 0,
-    "windSpeedMs": 2.291,
-    "windGustMs": 3.2
+    "windSpeedMs": 2.202,
+    "windGustMs": 2.8
   },
   {
     "stationId": "KPAE",
@@ -930,10 +858,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 2.9,
+    "tempC": 2.4,
     "precipMm": 0,
-    "windSpeedMs": 1.641,
-    "windGustMs": 2.97
+    "windSpeedMs": 1.642,
+    "windGustMs": 2.94
   },
   {
     "stationId": "KPAE",
@@ -943,9 +871,9 @@
     "leadDays": 5,
     "window": "day",
     "tempC": 5.9,
-    "precipMm": 1.95,
-    "windSpeedMs": 4.134,
-    "windGustMs": 7.09
+    "precipMm": 1.31,
+    "windSpeedMs": 4.329,
+    "windGustMs": 7.59
   },
   {
     "stationId": "KPAE",
@@ -954,10 +882,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 4.4,
+    "tempC": 3.6,
     "precipMm": 0.42,
-    "windSpeedMs": 3.933,
-    "windGustMs": 6
+    "windSpeedMs": 3.71,
+    "windGustMs": 5.69
   },
   {
     "stationId": "KPAE",
@@ -967,21 +895,9 @@
     "leadDays": 7,
     "window": "day",
     "tempC": 7.6,
-    "precipMm": 1.69,
-    "windSpeedMs": 4.675,
-    "windGustMs": 7.69
-  },
-  {
-    "stationId": "TALPE",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": -1.6,
-    "precipMm": 1.52,
-    "windSpeedMs": 1.192,
-    "windGustMs": 11
+    "precipMm": 3.77,
+    "windSpeedMs": 5.351,
+    "windGustMs": 8.81
   },
   {
     "stationId": "TALPE",
@@ -991,9 +907,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 0.9,
-    "precipMm": 1.27,
-    "windSpeedMs": 2.125,
-    "windGustMs": 9.81
+    "precipMm": 1.52,
+    "windSpeedMs": 2.176,
+    "windGustMs": 10.31
   },
   {
     "stationId": "TALPE",
@@ -1002,33 +918,33 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -3.6,
-    "precipMm": 0,
-    "windSpeedMs": 0.875,
-    "windGustMs": 4.94
-  },
-  {
-    "stationId": "TALPE",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-31",
-    "leadDays": 2,
-    "window": "day",
-    "tempC": -0.4,
-    "precipMm": 0,
-    "windSpeedMs": 1.4,
-    "windGustMs": 5.91
-  },
-  {
-    "stationId": "TALPE",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-31",
-    "leadDays": 2,
-    "window": "overnight",
     "tempC": -3.4,
     "precipMm": 0,
-    "windSpeedMs": 1.301,
+    "windSpeedMs": 0.892,
+    "windGustMs": 5.34
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -0.1,
+    "precipMm": 0,
+    "windSpeedMs": 1.4,
+    "windGustMs": 6.41
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -3.9,
+    "precipMm": 0,
+    "windSpeedMs": 1.351,
     "windGustMs": 5.91
   },
   {
@@ -1038,10 +954,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 0.4,
+    "tempC": 0.1,
     "precipMm": 0,
-    "windSpeedMs": 1.987,
-    "windGustMs": 7.19
+    "windSpeedMs": 1.582,
+    "windGustMs": 6.5
   },
   {
     "stationId": "TALPE",
@@ -1050,10 +966,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -3.1,
+    "tempC": -3.6,
     "precipMm": 0,
-    "windSpeedMs": 0.291,
-    "windGustMs": 5
+    "windSpeedMs": 0.25,
+    "windGustMs": 4.47
   },
   {
     "stationId": "TALPE",
@@ -1063,9 +979,9 @@
     "leadDays": 5,
     "window": "day",
     "tempC": -1.1,
-    "precipMm": 1.48,
-    "windSpeedMs": 2.48,
-    "windGustMs": 10.12
+    "precipMm": 2.46,
+    "windSpeedMs": 1.729,
+    "windGustMs": 8.44
   },
   {
     "stationId": "TALPE",
@@ -1074,10 +990,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -1.9,
-    "precipMm": 0.59,
-    "windSpeedMs": 0.958,
-    "windGustMs": 6.97
+    "tempC": -2.4,
+    "precipMm": 1.02,
+    "windSpeedMs": 0.817,
+    "windGustMs": 5.88
   },
   {
     "stationId": "TALPE",
@@ -1086,22 +1002,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 0.1,
-    "precipMm": 2.16,
-    "windSpeedMs": 1.93,
-    "windGustMs": 8
-  },
-  {
-    "stationId": "KEAT",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 0.6,
-    "precipMm": 3.81,
-    "windSpeedMs": 1.833,
-    "windGustMs": 3.91
+    "tempC": 0.4,
+    "precipMm": 5.55,
+    "windSpeedMs": 2.219,
+    "windGustMs": 8.19
   },
   {
     "stationId": "KEAT",
@@ -1111,9 +1015,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 2.9,
-    "precipMm": 6.1,
-    "windSpeedMs": 1.5,
-    "windGustMs": 3.2
+    "precipMm": 3.3,
+    "windSpeedMs": 1.475,
+    "windGustMs": 3.41
   },
   {
     "stationId": "KEAT",
@@ -1122,10 +1026,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -2.6,
+    "tempC": -2.9,
     "precipMm": 0,
-    "windSpeedMs": 1.891,
-    "windGustMs": 3.2
+    "windSpeedMs": 2.032,
+    "windGustMs": 3.41
   },
   {
     "stationId": "KEAT",
@@ -1134,10 +1038,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": -0.1,
+    "tempC": 0.1,
     "precipMm": 0,
-    "windSpeedMs": 1.54,
-    "windGustMs": 3
+    "windSpeedMs": 1.651,
+    "windGustMs": 3.2
   },
   {
     "stationId": "KEAT",
@@ -1148,8 +1052,8 @@
     "window": "overnight",
     "tempC": -2.4,
     "precipMm": 0,
-    "windSpeedMs": 2.208,
-    "windGustMs": 2.94
+    "windSpeedMs": 2.183,
+    "windGustMs": 2.73
   },
   {
     "stationId": "KEAT",
@@ -1160,8 +1064,8 @@
     "window": "day",
     "tempC": 0.9,
     "precipMm": 0,
-    "windSpeedMs": 3.147,
-    "windGustMs": 4.69
+    "windSpeedMs": 3.043,
+    "windGustMs": 4.59
   },
   {
     "stationId": "KEAT",
@@ -1170,10 +1074,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -2.1,
-    "precipMm": 0.51,
-    "windSpeedMs": 3.133,
-    "windGustMs": 4.94
+    "tempC": -2.6,
+    "precipMm": 0.34,
+    "windSpeedMs": 3.268,
+    "windGustMs": 4.84
   },
   {
     "stationId": "KEAT",
@@ -1182,10 +1086,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 0.6,
-    "precipMm": 2.16,
-    "windSpeedMs": 2.469,
-    "windGustMs": 3.59
+    "tempC": 0.1,
+    "precipMm": 1.27,
+    "windSpeedMs": 2.41,
+    "windGustMs": 3.7
   },
   {
     "stationId": "KEAT",
@@ -1194,10 +1098,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -2.1,
-    "precipMm": 1.27,
-    "windSpeedMs": 2.081,
-    "windGustMs": 3.3
+    "tempC": -2.4,
+    "precipMm": 1.1,
+    "windSpeedMs": 1.851,
+    "windGustMs": 3.23
   },
   {
     "stationId": "KEAT",
@@ -1206,22 +1110,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 0.9,
-    "precipMm": 0.55,
-    "windSpeedMs": 1,
-    "windGustMs": 2.59
-  },
-  {
-    "stationId": "KOMK",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 2.4,
-    "precipMm": 11.43,
-    "windSpeedMs": 2.459,
-    "windGustMs": 4.59
+    "tempC": 1.4,
+    "precipMm": 1.1,
+    "windSpeedMs": 1.239,
+    "windGustMs": 2.8
   },
   {
     "stationId": "KOMK",
@@ -1231,8 +1123,8 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 3.9,
-    "precipMm": 4.83,
-    "windSpeedMs": 0.725,
+    "precipMm": 3.05,
+    "windSpeedMs": 0.825,
     "windGustMs": 3.3
   },
   {
@@ -1242,10 +1134,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 0.4,
+    "tempC": -0.1,
     "precipMm": 0.25,
-    "windSpeedMs": 3.179,
-    "windGustMs": 8.19
+    "windSpeedMs": 3.341,
+    "windGustMs": 8.5
   },
   {
     "stationId": "KOMK",
@@ -1254,10 +1146,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 1.6,
+    "tempC": 1.4,
     "precipMm": 0,
-    "windSpeedMs": 0.041,
-    "windGustMs": 2.25
+    "windSpeedMs": 0.048,
+    "windGustMs": 2.64
   },
   {
     "stationId": "KOMK",
@@ -1266,10 +1158,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -2.1,
-    "precipMm": 0,
-    "windSpeedMs": 1.643,
-    "windGustMs": 2.73
+    "tempC": -1.6,
+    "precipMm": 0.51,
+    "windSpeedMs": 1.626,
+    "windGustMs": 2.7
   },
   {
     "stationId": "KOMK",
@@ -1280,8 +1172,8 @@
     "window": "day",
     "tempC": 1.4,
     "precipMm": 0,
-    "windSpeedMs": 1.271,
-    "windGustMs": 4.59
+    "windSpeedMs": 0.725,
+    "windGustMs": 4.19
   },
   {
     "stationId": "KOMK",
@@ -1290,10 +1182,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -1.9,
+    "tempC": -2.6,
     "precipMm": 0,
-    "windSpeedMs": 3.966,
-    "windGustMs": 7.69
+    "windSpeedMs": 4.064,
+    "windGustMs": 7.41
   },
   {
     "stationId": "KOMK",
@@ -1303,9 +1195,9 @@
     "leadDays": 5,
     "window": "day",
     "tempC": 0.9,
-    "precipMm": 1.19,
+    "precipMm": 1.78,
     "windSpeedMs": 0,
-    "windGustMs": 2.5
+    "windGustMs": 2.06
   },
   {
     "stationId": "KOMK",
@@ -1314,10 +1206,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -1.1,
-    "precipMm": 2.03,
-    "windSpeedMs": 1.549,
-    "windGustMs": 2.8
+    "tempC": -1.6,
+    "precipMm": 0.76,
+    "windSpeedMs": 1.575,
+    "windGustMs": 3.09
   },
   {
     "stationId": "KOMK",
@@ -1326,22 +1218,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 1.9,
-    "precipMm": 0.68,
-    "windSpeedMs": 0.962,
+    "tempC": 2.1,
+    "precipMm": 2.24,
+    "windSpeedMs": 0.971,
     "windGustMs": 3.41
-  },
-  {
-    "stationId": "KACV",
-    "source": "pirate-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 6.1,
-    "precipMm": 10.92,
-    "windSpeedMs": 5.93,
-    "windGustMs": 15.62
   },
   {
     "stationId": "KACV",
@@ -1350,10 +1230,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 9.4,
-    "precipMm": 3.3,
-    "windSpeedMs": 7.879,
-    "windGustMs": 13.81
+    "tempC": 9.1,
+    "precipMm": 4.32,
+    "windSpeedMs": 7.922,
+    "windGustMs": 14.12
   },
   {
     "stationId": "KACV",
@@ -1363,9 +1243,9 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": 5.1,
-    "precipMm": 8,
-    "windSpeedMs": 5.24,
-    "windGustMs": 11.12
+    "precipMm": 7.45,
+    "windSpeedMs": 5.451,
+    "windGustMs": 11.69
   },
   {
     "stationId": "KACV",
@@ -1374,9 +1254,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 9.6,
-    "precipMm": 2.22,
-    "windSpeedMs": 6.274,
+    "tempC": 9.1,
+    "precipMm": 2.48,
+    "windSpeedMs": 6.43,
     "windGustMs": 10.31
   },
   {
@@ -1386,10 +1266,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 3.9,
-    "precipMm": 0.34,
-    "windSpeedMs": 3.21,
-    "windGustMs": 6.19
+    "tempC": 3.6,
+    "precipMm": 0.76,
+    "windSpeedMs": 3.124,
+    "windGustMs": 6.47
   },
   {
     "stationId": "KACV",
@@ -1398,10 +1278,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 10.4,
-    "precipMm": 1.1,
-    "windSpeedMs": 3.649,
-    "windGustMs": 4.91
+    "tempC": 10.1,
+    "precipMm": 0.25,
+    "windSpeedMs": 3.244,
+    "windGustMs": 4.59
   },
   {
     "stationId": "KACV",
@@ -1410,10 +1290,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 3.6,
-    "precipMm": 0.68,
-    "windSpeedMs": 3.434,
-    "windGustMs": 6
+    "tempC": 3.4,
+    "precipMm": 0.85,
+    "windSpeedMs": 3.291,
+    "windGustMs": 5.31
   },
   {
     "stationId": "KACV",
@@ -1423,9 +1303,9 @@
     "leadDays": 5,
     "window": "day",
     "tempC": 9.9,
-    "precipMm": 16.34,
-    "windSpeedMs": 7.555,
-    "windGustMs": 12.06
+    "precipMm": 14.86,
+    "windSpeedMs": 7.164,
+    "windGustMs": 10.69
   },
   {
     "stationId": "KACV",
@@ -1434,10 +1314,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 4.9,
-    "precipMm": 10.41,
-    "windSpeedMs": 4.891,
-    "windGustMs": 10.19
+    "tempC": 5.1,
+    "precipMm": 10.08,
+    "windSpeedMs": 5.09,
+    "windGustMs": 10.06
   },
   {
     "stationId": "KACV",
@@ -1447,21 +1327,1953 @@
     "leadDays": 7,
     "window": "day",
     "tempC": 12.6,
-    "precipMm": 5.38,
-    "windSpeedMs": 7.706,
-    "windGustMs": 12.81
+    "precipMm": 6.44,
+    "windSpeedMs": 8.384,
+    "windGustMs": 14.38
   },
   {
     "stationId": "KSEA",
-    "source": "open-meteo",
+    "source": "pirate-weather-ai",
     "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 6.1,
+    "precipMm": 1.39,
+    "windSpeedMs": 1.908,
+    "windGustMs": 11.81
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
     "window": "overnight",
-    "tempC": 4,
+    "tempC": 1.9,
+    "precipMm": 1.39,
+    "windSpeedMs": 1.811,
+    "windGustMs": 11.5
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 5.4,
+    "precipMm": 0.27,
+    "windSpeedMs": 0.439,
+    "windGustMs": 1.41
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 2.4,
+    "precipMm": 0.22,
+    "windSpeedMs": 0.785,
+    "windGustMs": 2.61
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 5.9,
+    "precipMm": 0.13,
+    "windSpeedMs": 0.311,
+    "windGustMs": 2.7
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 1.6,
+    "precipMm": 0.16,
+    "windSpeedMs": 0.732,
+    "windGustMs": 1.7
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 4.9,
+    "precipMm": 3.64,
+    "windSpeedMs": 0.813,
+    "windGustMs": 9.5
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 2.71,
+    "windSpeedMs": 3.02,
+    "windGustMs": 7.91
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 5.1,
+    "precipMm": 7.51,
+    "windSpeedMs": 0.789,
+    "windGustMs": 3.2
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 6.4,
+    "precipMm": 1.08,
+    "windSpeedMs": 3.409,
+    "windGustMs": 13.12
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.1,
+    "precipMm": 1.74,
+    "windSpeedMs": 4.368,
+    "windGustMs": 12.62
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 5.6,
+    "precipMm": 0.18,
+    "windSpeedMs": 1.764,
+    "windGustMs": 2.81
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 2.1,
+    "precipMm": 0.14,
+    "windSpeedMs": 1.993,
+    "windGustMs": 4.22
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 5.9,
+    "precipMm": 0.13,
+    "windSpeedMs": 1.322,
+    "windGustMs": 3.61
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 2.1,
+    "precipMm": 0.23,
+    "windSpeedMs": 0.838,
+    "windGustMs": 1.12
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 4.9,
+    "precipMm": 2.97,
+    "windSpeedMs": 1.931,
+    "windGustMs": 13.19
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.9,
+    "precipMm": 2.47,
+    "windSpeedMs": 4.217,
+    "windGustMs": 10.62
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 4.6,
+    "precipMm": 6.11,
+    "windSpeedMs": 2.775,
+    "windGustMs": 5.81
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 1.34,
+    "windSpeedMs": 2.137,
+    "windGustMs": 6.41
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -5.6,
+    "precipMm": 1.99,
+    "windSpeedMs": 1.634,
+    "windGustMs": 1.8
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -1.6,
+    "precipMm": 0.18,
+    "windSpeedMs": 1.84,
+    "windGustMs": 3.02
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 0.2,
+    "windSpeedMs": 2.358,
+    "windGustMs": 3.09
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -1.1,
+    "precipMm": 0.06,
+    "windSpeedMs": 2.156,
+    "windGustMs": 3.81
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 0.17,
+    "windSpeedMs": 1.637,
+    "windGustMs": 3.61
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -2.1,
+    "precipMm": 3.06,
+    "windSpeedMs": 3.727,
+    "windGustMs": 3.41
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -3.4,
+    "precipMm": 2.73,
+    "windSpeedMs": 2.144,
+    "windGustMs": 4.91
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -2.6,
+    "precipMm": 7.12,
+    "windSpeedMs": 3.808,
+    "windGustMs": 3.5
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 1.4,
+    "precipMm": 2.34,
+    "windSpeedMs": 1.788,
+    "windGustMs": 3.61
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 2.53,
+    "windSpeedMs": 0.762,
+    "windGustMs": 2.91
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -1.4,
+    "precipMm": 0.26,
+    "windSpeedMs": 1.211,
+    "windGustMs": 2.7
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -4.4,
+    "precipMm": 0.31,
+    "windSpeedMs": 1.161,
+    "windGustMs": 2.61
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": -1.4,
+    "precipMm": 0.18,
+    "windSpeedMs": 1.115,
+    "windGustMs": 2
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 0.13,
+    "windSpeedMs": 1.624,
+    "windGustMs": 2.22
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -1.9,
+    "precipMm": 2.17,
+    "windSpeedMs": 1.343,
+    "windGustMs": 2.3
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -3.6,
+    "precipMm": 1.71,
+    "windSpeedMs": 0.944,
+    "windGustMs": 2.67
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -2.4,
+    "precipMm": 3.48,
+    "windSpeedMs": 0.981,
+    "windGustMs": 2.53
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 2.4,
+    "precipMm": 1.99,
+    "windSpeedMs": 0.906,
+    "windGustMs": 4.53
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -1.1,
+    "precipMm": 6.07,
+    "windSpeedMs": 1.134,
+    "windGustMs": 7.03
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 0.4,
+    "precipMm": 0.39,
+    "windSpeedMs": 0.426,
+    "windGustMs": 2.22
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -2.4,
+    "precipMm": 0.5,
+    "windSpeedMs": 0.958,
+    "windGustMs": 2.92
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 0.25,
+    "windSpeedMs": 1.275,
+    "windGustMs": 2.7
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -2.6,
+    "precipMm": 0.1,
+    "windSpeedMs": 2.087,
+    "windGustMs": 4.09
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -0.1,
+    "precipMm": 1.65,
+    "windSpeedMs": 0.786,
+    "windGustMs": 3.5
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -1.1,
+    "precipMm": 1.5,
+    "windSpeedMs": 0.424,
+    "windGustMs": 2.8
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -0.6,
+    "precipMm": 2.68,
+    "windSpeedMs": 0.544,
+    "windGustMs": 2.09
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 6.1,
+    "precipMm": 12.34,
+    "windSpeedMs": 3.294,
+    "windGustMs": 13.31
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.9,
+    "precipMm": 8.8,
+    "windSpeedMs": 1.857,
+    "windGustMs": 13.69
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 6.1,
+    "precipMm": 3.5,
+    "windSpeedMs": 1.682,
+    "windGustMs": 9.94
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 1.6,
     "precipMm": 0.8,
-    "windSpeedMs": 2.801,
-    "windGustMs": 16.4
+    "windSpeedMs": 1.816,
+    "windGustMs": 4.41
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 6.9,
+    "precipMm": 0.19,
+    "windSpeedMs": 0.661,
+    "windGustMs": 3.3
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 3.4,
+    "precipMm": 0.42,
+    "windSpeedMs": 0.891,
+    "windGustMs": 2.62
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 6.6,
+    "precipMm": 9.71,
+    "windSpeedMs": 2.72,
+    "windGustMs": 14
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.1,
+    "precipMm": 3.84,
+    "windSpeedMs": 1.556,
+    "windGustMs": 7.84
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 7.9,
+    "precipMm": 3.45,
+    "windSpeedMs": 2.949,
+    "windGustMs": 5.59
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 0.34,
+    "windSpeedMs": 4.143,
+    "windGustMs": 13.5
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 2.08,
+    "windSpeedMs": 3.401,
+    "windGustMs": 11.88
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 0.68,
+    "windSpeedMs": 1.878,
+    "windGustMs": 8.31
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 1.9,
+    "precipMm": 0.36,
+    "windSpeedMs": 1.238,
+    "windGustMs": 4.31
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 0,
+    "windSpeedMs": 2.15,
+    "windGustMs": 6.69
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 2.9,
+    "precipMm": 1.23,
+    "windSpeedMs": 1.687,
+    "windGustMs": 5.09
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 5.9,
+    "precipMm": 1.69,
+    "windSpeedMs": 4.129,
+    "windGustMs": 5.28
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.9,
+    "precipMm": 0.93,
+    "windSpeedMs": 3.725,
+    "windGustMs": 4.41
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 7.9,
+    "precipMm": 3.6,
+    "windSpeedMs": 5.43,
+    "windGustMs": 6.5
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 8.1,
+    "precipMm": 1.59,
+    "windSpeedMs": 6.15,
+    "windGustMs": 16.75
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.4,
+    "precipMm": 1.37,
+    "windSpeedMs": 5.223,
+    "windGustMs": 16.38
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7.1,
+    "precipMm": 0.78,
+    "windSpeedMs": 3.723,
+    "windGustMs": 9.12
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 1.12,
+    "windSpeedMs": 3.89,
+    "windGustMs": 8.38
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 7.9,
+    "precipMm": 0,
+    "windSpeedMs": 2.92,
+    "windGustMs": 8.69
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 2.4,
+    "precipMm": 1.12,
+    "windSpeedMs": 1.843,
+    "windGustMs": 4.5
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 5.9,
+    "precipMm": 1.31,
+    "windSpeedMs": 4.329,
+    "windGustMs": 7.59
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 0.42,
+    "windSpeedMs": 3.71,
+    "windGustMs": 5.69
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 3.77,
+    "windSpeedMs": 5.351,
+    "windGustMs": 8.81
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 1.4,
+    "precipMm": 0.86,
+    "windSpeedMs": 4.26,
+    "windGustMs": 16.12
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -6.6,
+    "precipMm": 0.02,
+    "windSpeedMs": 2.863,
+    "windGustMs": 8.31
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -0.1,
+    "precipMm": 0,
+    "windSpeedMs": 3.69,
+    "windGustMs": 11.12
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -7.1,
+    "precipMm": 0.13,
+    "windSpeedMs": 2.581,
+    "windGustMs": 7.59
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 0,
+    "windSpeedMs": 4.596,
+    "windGustMs": 14.31
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -3.6,
+    "precipMm": 3.65,
+    "windSpeedMs": 1.225,
+    "windGustMs": 6.41
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -1.1,
+    "precipMm": 2.46,
+    "windSpeedMs": 1.729,
+    "windGustMs": 8.44
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -2.4,
+    "precipMm": 1.02,
+    "windSpeedMs": 0.817,
+    "windGustMs": 5.88
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 0.4,
+    "precipMm": 5.55,
+    "windSpeedMs": 2.219,
+    "windGustMs": 8.19
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 2.9,
+    "precipMm": 1.98,
+    "windSpeedMs": 1.478,
+    "windGustMs": 2.8
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 0.1,
+    "precipMm": 0,
+    "windSpeedMs": 3.552,
+    "windGustMs": 5.31
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.6,
+    "precipMm": 0,
+    "windSpeedMs": 1.07,
+    "windGustMs": 1.9
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -0.6,
+    "precipMm": 0.12,
+    "windSpeedMs": 0.744,
+    "windGustMs": 2
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.6,
+    "precipMm": 0,
+    "windSpeedMs": 1.172,
+    "windGustMs": 2.09
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -2.6,
+    "precipMm": 0.6,
+    "windSpeedMs": 2.258,
+    "windGustMs": 4.41
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 1.27,
+    "windSpeedMs": 2.41,
+    "windGustMs": 3.7
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -2.4,
+    "precipMm": 1.1,
+    "windSpeedMs": 1.851,
+    "windGustMs": 3.23
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 1.4,
+    "precipMm": 1.1,
+    "windSpeedMs": 1.239,
+    "windGustMs": 2.8
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 5.4,
+    "precipMm": 5.98,
+    "windSpeedMs": 2.499,
+    "windGustMs": 4
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -0.1,
+    "precipMm": 0,
+    "windSpeedMs": 2.75,
+    "windGustMs": 6.81
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.9,
+    "precipMm": 0,
+    "windSpeedMs": 1.334,
+    "windGustMs": 2.59
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 0.1,
+    "precipMm": 4.96,
+    "windSpeedMs": 1.475,
+    "windGustMs": 2.41
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 4.4,
+    "precipMm": 0,
+    "windSpeedMs": 1.099,
+    "windGustMs": 2.2
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -2.6,
+    "precipMm": 0.26,
+    "windSpeedMs": 2.89,
+    "windGustMs": 5.5
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 0.9,
+    "precipMm": 1.78,
+    "windSpeedMs": 0,
+    "windGustMs": 2.06
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -1.6,
+    "precipMm": 0.76,
+    "windSpeedMs": 1.575,
+    "windGustMs": 3.09
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 2.1,
+    "precipMm": 2.24,
+    "windSpeedMs": 0.971,
+    "windGustMs": 3.41
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 10.9,
+    "precipMm": 11.22,
+    "windSpeedMs": 10.638,
+    "windGustMs": 17.5
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 7.6,
+    "precipMm": 1.88,
+    "windSpeedMs": 6.613,
+    "windGustMs": 15.38
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 11.1,
+    "precipMm": 0.38,
+    "windSpeedMs": 7.405,
+    "windGustMs": 13.81
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 8.1,
+    "precipMm": 0,
+    "windSpeedMs": 5.208,
+    "windGustMs": 11.88
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 11.9,
+    "precipMm": 0.06,
+    "windSpeedMs": 5.041,
+    "windGustMs": 9.19
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 3.4,
+    "precipMm": 0.34,
+    "windSpeedMs": 5.765,
+    "windGustMs": 12.81
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 9.9,
+    "precipMm": 14.86,
+    "windSpeedMs": 7.164,
+    "windGustMs": 10.69
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 5.1,
+    "precipMm": 10.08,
+    "windSpeedMs": 5.09,
+    "windGustMs": 10.06
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 12.6,
+    "precipMm": 6.44,
+    "windSpeedMs": 8.384,
+    "windGustMs": 14.38
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 0.34,
+    "windSpeedMs": 4.143,
+    "windGustMs": 13.5
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 2.08,
+    "windSpeedMs": 3.401,
+    "windGustMs": 11.88
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 0.2,
+    "windSpeedMs": 1.878,
+    "windGustMs": 8.31
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 1.9,
+    "precipMm": 0.31,
+    "windSpeedMs": 1.238,
+    "windGustMs": 4.31
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 7.6,
+    "precipMm": 0,
+    "windSpeedMs": 2.15,
+    "windGustMs": 6.69
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 1.6,
+    "precipMm": 0.99,
+    "windSpeedMs": 1.348,
+    "windGustMs": 5.09
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 4.9,
+    "precipMm": 3.64,
+    "windSpeedMs": 0.813,
+    "windGustMs": 9.5
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 2.71,
+    "windSpeedMs": 3.02,
+    "windGustMs": 7.91
+  },
+  {
+    "stationId": "KSEA",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 5.1,
+    "precipMm": 7.51,
+    "windSpeedMs": 0.789,
+    "windGustMs": 3.2
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 8.1,
+    "precipMm": 1.59,
+    "windSpeedMs": 6.15,
+    "windGustMs": 16.75
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 3.4,
+    "precipMm": 1.46,
+    "windSpeedMs": 5.223,
+    "windGustMs": 16.38
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 7.1,
+    "precipMm": 0.41,
+    "windSpeedMs": 3.723,
+    "windGustMs": 9.12
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 3.6,
+    "precipMm": 0.69,
+    "windSpeedMs": 3.89,
+    "windGustMs": 8.38
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 7.9,
+    "precipMm": 0,
+    "windSpeedMs": 2.92,
+    "windGustMs": 8.69
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 2.1,
+    "precipMm": 1.15,
+    "windSpeedMs": 1.713,
+    "windGustMs": 4.5
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 4.9,
+    "precipMm": 2.97,
+    "windSpeedMs": 1.931,
+    "windGustMs": 13.19
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.9,
+    "precipMm": 2.47,
+    "windSpeedMs": 4.217,
+    "windGustMs": 10.62
+  },
+  {
+    "stationId": "KPAE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 4.6,
+    "precipMm": 6.11,
+    "windSpeedMs": 2.775,
+    "windGustMs": 5.81
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 1.4,
+    "precipMm": 0.86,
+    "windSpeedMs": 4.26,
+    "windGustMs": 16.12
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -6.6,
+    "precipMm": 0.02,
+    "windSpeedMs": 2.863,
+    "windGustMs": 8.31
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": -0.1,
+    "precipMm": 0,
+    "windSpeedMs": 3.69,
+    "windGustMs": 11.12
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -7.1,
+    "precipMm": 0.13,
+    "windSpeedMs": 2.581,
+    "windGustMs": 7.59
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 0.1,
+    "precipMm": 0,
+    "windSpeedMs": 4.596,
+    "windGustMs": 14.31
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 3,
+    "windSpeedMs": 1.552,
+    "windGustMs": 6.41
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -2.1,
+    "precipMm": 3.06,
+    "windSpeedMs": 3.727,
+    "windGustMs": 3.41
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -3.4,
+    "precipMm": 2.73,
+    "windSpeedMs": 2.144,
+    "windGustMs": 4.91
+  },
+  {
+    "stationId": "TALPE",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -2.6,
+    "precipMm": 7.12,
+    "windSpeedMs": 3.808,
+    "windGustMs": 3.5
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 2.9,
+    "precipMm": 1.98,
+    "windSpeedMs": 1.478,
+    "windGustMs": 2.8
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 0.1,
+    "precipMm": 0,
+    "windSpeedMs": 3.552,
+    "windGustMs": 5.31
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.6,
+    "precipMm": 0,
+    "windSpeedMs": 1.07,
+    "windGustMs": 1.9
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": -0.6,
+    "precipMm": 0.06,
+    "windSpeedMs": 0.744,
+    "windGustMs": 2
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 2.6,
+    "precipMm": 0,
+    "windSpeedMs": 1.172,
+    "windGustMs": 2.09
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -4.6,
+    "precipMm": 0.4,
+    "windSpeedMs": 1.937,
+    "windGustMs": 4.41
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -1.9,
+    "precipMm": 2.17,
+    "windSpeedMs": 1.343,
+    "windGustMs": 2.3
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -3.6,
+    "precipMm": 1.71,
+    "windSpeedMs": 0.944,
+    "windGustMs": 2.67
+  },
+  {
+    "stationId": "KEAT",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -2.4,
+    "precipMm": 3.48,
+    "windSpeedMs": 0.981,
+    "windGustMs": 2.53
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 5.4,
+    "precipMm": 5.98,
+    "windSpeedMs": 2.499,
+    "windGustMs": 4
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": -0.1,
+    "precipMm": 0,
+    "windSpeedMs": 2.75,
+    "windGustMs": 6.81
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 3.9,
+    "precipMm": 0,
+    "windSpeedMs": 1.334,
+    "windGustMs": 2.59
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 0.1,
+    "precipMm": 2.85,
+    "windSpeedMs": 1.475,
+    "windGustMs": 2.41
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 4.4,
+    "precipMm": 0,
+    "windSpeedMs": 1.099,
+    "windGustMs": 2.2
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -2.6,
+    "precipMm": 0.06,
+    "windSpeedMs": 2.453,
+    "windGustMs": 4.09
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -0.1,
+    "precipMm": 1.65,
+    "windSpeedMs": 0.786,
+    "windGustMs": 3.5
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": -1.1,
+    "precipMm": 1.5,
+    "windSpeedMs": 0.424,
+    "windGustMs": 2.8
+  },
+  {
+    "stationId": "KOMK",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": -0.6,
+    "precipMm": 2.68,
+    "windSpeedMs": 0.544,
+    "windGustMs": 2.09
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "day",
+    "tempC": 10.9,
+    "precipMm": 11.22,
+    "windSpeedMs": 10.638,
+    "windGustMs": 17.5
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-30",
+    "leadDays": 1,
+    "window": "overnight",
+    "tempC": 7.6,
+    "precipMm": 1.88,
+    "windSpeedMs": 6.613,
+    "windGustMs": 15.38
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "day",
+    "tempC": 11.1,
+    "precipMm": 0.38,
+    "windSpeedMs": 7.405,
+    "windGustMs": 13.81
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2026-12-31",
+    "leadDays": 2,
+    "window": "overnight",
+    "tempC": 8.1,
+    "precipMm": 0,
+    "windSpeedMs": 5.208,
+    "windGustMs": 11.88
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 11.9,
+    "precipMm": 0.06,
+    "windSpeedMs": 5.041,
+    "windGustMs": 9.19
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": 3.4,
+    "precipMm": 0.18,
+    "windSpeedMs": 5.268,
+    "windGustMs": 12.81
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": 6.6,
+    "precipMm": 9.71,
+    "windSpeedMs": 2.72,
+    "windGustMs": 14
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "overnight",
+    "tempC": 3.1,
+    "precipMm": 3.84,
+    "windSpeedMs": 1.556,
+    "windGustMs": 7.84
+  },
+  {
+    "stationId": "KACV",
+    "source": "pirate-weather-rrfs-ai",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-05",
+    "leadDays": 7,
+    "window": "day",
+    "tempC": 7.9,
+    "precipMm": 3.45,
+    "windSpeedMs": 2.949,
+    "windGustMs": 5.59
   },
   {
     "stationId": "KSEA",
@@ -1471,9 +3283,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 7.6,
-    "precipMm": 0.4,
-    "windSpeedMs": 2.768,
-    "windGustMs": 15.6
+    "precipMm": 0,
+    "windSpeedMs": 3.349,
+    "windGustMs": 16.6
   },
   {
     "stationId": "KSEA",
@@ -1494,9 +3306,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 6.4,
+    "tempC": 6.3,
     "precipMm": 0,
-    "windSpeedMs": 1.933,
+    "windSpeedMs": 1.865,
     "windGustMs": 8.5
   },
   {
@@ -1506,9 +3318,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 1.6,
+    "tempC": 1.3,
     "precipMm": 0,
-    "windSpeedMs": 1.011,
+    "windSpeedMs": 1.089,
     "windGustMs": 3.6
   },
   {
@@ -1518,9 +3330,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 6.9,
+    "tempC": 6.4,
     "precipMm": 0,
-    "windSpeedMs": 1.139,
+    "windSpeedMs": 0.912,
     "windGustMs": 3.3
   },
   {
@@ -1530,9 +3342,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 0.6,
-    "precipMm": 0,
-    "windSpeedMs": 1.063,
+    "tempC": 2.4,
+    "precipMm": 0.5,
+    "windSpeedMs": 0.718,
     "windGustMs": 2.6
   },
   {
@@ -1542,9 +3354,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 3.8,
-    "precipMm": 0.5,
-    "windSpeedMs": 1.829,
+    "tempC": 6.9,
+    "precipMm": 1.4,
+    "windSpeedMs": 2.089,
     "windGustMs": 3.6
   },
   {
@@ -1554,9 +3366,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 1.7,
-    "precipMm": 0.4,
-    "windSpeedMs": 1.123,
+    "tempC": 1.9,
+    "precipMm": 1.7,
+    "windSpeedMs": 1.555,
     "windGustMs": 5.2
   },
   {
@@ -1566,9 +3378,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 4.4,
-    "precipMm": 7.5,
-    "windSpeedMs": 1.205,
+    "tempC": 7.4,
+    "precipMm": 0.1,
+    "windSpeedMs": 1.331,
     "windGustMs": 3.7
   },
   {
@@ -1578,22 +3390,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 4.7,
-    "precipMm": 18.1,
-    "windSpeedMs": 2.508,
+    "tempC": 5.1,
+    "precipMm": 11.3,
+    "windSpeedMs": 2.044,
     "windGustMs": 11.3
-  },
-  {
-    "stationId": "KPAE",
-    "source": "open-meteo",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 4,
-    "precipMm": 5,
-    "windSpeedMs": 5.29,
-    "windGustMs": 14.9
   },
   {
     "stationId": "KPAE",
@@ -1602,9 +3402,9 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 7.7,
-    "precipMm": 1.8,
-    "windSpeedMs": 4.476,
+    "tempC": 8.5,
+    "precipMm": 0,
+    "windSpeedMs": 4.41,
     "windGustMs": 16.1
   },
   {
@@ -1628,7 +3428,7 @@
     "window": "day",
     "tempC": 5.8,
     "precipMm": 0,
-    "windSpeedMs": 3.193,
+    "windSpeedMs": 3.133,
     "windGustMs": 9.2
   },
   {
@@ -1638,9 +3438,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -0.5,
+    "tempC": -0.8,
     "precipMm": 0,
-    "windSpeedMs": 1.293,
+    "windSpeedMs": 1.206,
     "windGustMs": 7.6
   },
   {
@@ -1650,9 +3450,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 6.3,
+    "tempC": 5.5,
     "precipMm": 0,
-    "windSpeedMs": 1.024,
+    "windSpeedMs": 0.979,
     "windGustMs": 3.1
   },
   {
@@ -1662,9 +3462,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -0.9,
+    "tempC": 1.4,
     "precipMm": 0,
-    "windSpeedMs": 1.611,
+    "windSpeedMs": 0.8,
     "windGustMs": 2.7
   },
   {
@@ -1674,9 +3474,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 3.2,
-    "precipMm": 1.1,
-    "windSpeedMs": 0.821,
+    "tempC": 4.4,
+    "precipMm": 1.6,
+    "windSpeedMs": 3.25,
     "windGustMs": 2.7
   },
   {
@@ -1686,9 +3486,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -0.9,
-    "precipMm": 0.6,
-    "windSpeedMs": 1.935,
+    "tempC": 0.6,
+    "precipMm": 0,
+    "windSpeedMs": 2.15,
     "windGustMs": 11.1
   },
   {
@@ -1698,9 +3498,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 3.7,
-    "precipMm": 8.4,
-    "windSpeedMs": 2.215,
+    "tempC": 8.3,
+    "precipMm": 0,
+    "windSpeedMs": 1.829,
     "windGustMs": 8.8
   },
   {
@@ -1710,22 +3510,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 3.9,
-    "precipMm": 18.7,
-    "windSpeedMs": 2.505,
+    "tempC": 3.5,
+    "precipMm": 8.3,
+    "windSpeedMs": 2.187,
     "windGustMs": 13.4
-  },
-  {
-    "stationId": "TALPE",
-    "source": "open-meteo",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": -2.7,
-    "precipMm": 2.5,
-    "windSpeedMs": 1.89,
-    "windGustMs": 10.2
   },
   {
     "stationId": "TALPE",
@@ -1734,10 +3522,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 2.9,
-    "precipMm": 0.7,
-    "windSpeedMs": 3.276,
-    "windGustMs": 15.4
+    "tempC": 3.2,
+    "precipMm": 0,
+    "windSpeedMs": 3.883,
+    "windGustMs": 17.1
   },
   {
     "stationId": "TALPE",
@@ -1760,7 +3548,7 @@
     "window": "day",
     "tempC": 1.2,
     "precipMm": 0,
-    "windSpeedMs": 2.026,
+    "windSpeedMs": 2.041,
     "windGustMs": 7.4
   },
   {
@@ -1770,9 +3558,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -7.8,
+    "tempC": -8.5,
     "precipMm": 0,
-    "windSpeedMs": 2.555,
+    "windSpeedMs": 2.538,
     "windGustMs": 3.6
   },
   {
@@ -1782,9 +3570,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 0.5,
+    "tempC": -0.1,
     "precipMm": 0,
-    "windSpeedMs": 2.579,
+    "windSpeedMs": 2.774,
     "windGustMs": 3.6
   },
   {
@@ -1794,9 +3582,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -9.6,
+    "tempC": -5.5,
     "precipMm": 0,
-    "windSpeedMs": 2.192,
+    "windSpeedMs": 2.433,
     "windGustMs": 3
   },
   {
@@ -1806,9 +3594,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": -0.5,
-    "precipMm": 0.1,
-    "windSpeedMs": 3.531,
+    "tempC": 0.3,
+    "precipMm": 2.3,
+    "windSpeedMs": 1.5,
     "windGustMs": 6.3
   },
   {
@@ -1818,9 +3606,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -5.4,
-    "precipMm": 0,
-    "windSpeedMs": 2.511,
+    "tempC": -5.9,
+    "precipMm": 0.6,
+    "windSpeedMs": 2.304,
     "windGustMs": 4
   },
   {
@@ -1830,9 +3618,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": -0.3,
-    "precipMm": 7.8,
-    "windSpeedMs": 2.819,
+    "tempC": 1.5,
+    "precipMm": 0,
+    "windSpeedMs": 1.245,
     "windGustMs": 4.4
   },
   {
@@ -1842,22 +3630,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": -1.6,
-    "precipMm": 28.6,
-    "windSpeedMs": 3.378,
+    "tempC": -1.2,
+    "precipMm": 25.7,
+    "windSpeedMs": 3.152,
     "windGustMs": 5.7
-  },
-  {
-    "stationId": "KEAT",
-    "source": "open-meteo",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": -1,
-    "precipMm": 1.5,
-    "windSpeedMs": 2.246,
-    "windGustMs": 6.7
   },
   {
     "stationId": "KEAT",
@@ -1866,9 +3642,9 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 2.3,
-    "precipMm": 3.9,
-    "windSpeedMs": 2.396,
+    "tempC": 1.6,
+    "precipMm": 1.5,
+    "windSpeedMs": 2.415,
     "windGustMs": 7.5
   },
   {
@@ -1892,7 +3668,7 @@
     "window": "day",
     "tempC": 0.7,
     "precipMm": 0,
-    "windSpeedMs": 1.891,
+    "windSpeedMs": 1.911,
     "windGustMs": 4.67
   },
   {
@@ -1903,8 +3679,8 @@
     "leadDays": 2,
     "window": "overnight",
     "tempC": -6.5,
-    "precipMm": 2.2,
-    "windSpeedMs": 2.028,
+    "precipMm": 0,
+    "windSpeedMs": 2.352,
     "windGustMs": 2.4
   },
   {
@@ -1914,9 +3690,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 0.4,
-    "precipMm": 0.1,
-    "windSpeedMs": 1.673,
+    "tempC": 0.2,
+    "precipMm": 0,
+    "windSpeedMs": 1.285,
     "windGustMs": 2.1
   },
   {
@@ -1926,9 +3702,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -5.8,
-    "precipMm": 0,
-    "windSpeedMs": 2.206,
+    "tempC": -3.1,
+    "precipMm": 0.9,
+    "windSpeedMs": 2.032,
     "windGustMs": 2.8
   },
   {
@@ -1938,9 +3714,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 0.6,
-    "precipMm": 5.5,
-    "windSpeedMs": 1.048,
+    "tempC": 0.3,
+    "precipMm": 0,
+    "windSpeedMs": 1.338,
     "windGustMs": 3.6
   },
   {
@@ -1950,9 +3726,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -3.8,
-    "precipMm": 2.2,
-    "windSpeedMs": 1.876,
+    "tempC": -4.7,
+    "precipMm": 1.5,
+    "windSpeedMs": 1.703,
     "windGustMs": 2.7
   },
   {
@@ -1962,9 +3738,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 1,
-    "precipMm": 7.5,
-    "windSpeedMs": 1.204,
+    "tempC": 0.5,
+    "precipMm": 0,
+    "windSpeedMs": 1.456,
     "windGustMs": 1.2
   },
   {
@@ -1974,22 +3750,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": -1.7,
-    "precipMm": 17.2,
-    "windSpeedMs": 1.206,
+    "tempC": -3.1,
+    "precipMm": 14.4,
+    "windSpeedMs": 1.584,
     "windGustMs": 2.3
-  },
-  {
-    "stationId": "KOMK",
-    "source": "open-meteo",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 0.1,
-    "precipMm": 15.5,
-    "windSpeedMs": 2.296,
-    "windGustMs": 3.5
   },
   {
     "stationId": "KOMK",
@@ -1998,10 +3762,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 3.2,
-    "precipMm": 7.6,
-    "windSpeedMs": 2.003,
-    "windGustMs": 3.5
+    "tempC": 2.4,
+    "precipMm": 7.2,
+    "windSpeedMs": 1.82,
+    "windGustMs": 3.7
   },
   {
     "stationId": "KOMK",
@@ -2024,7 +3788,7 @@
     "window": "day",
     "tempC": 0.9,
     "precipMm": 0,
-    "windSpeedMs": 1.624,
+    "windSpeedMs": 1.665,
     "windGustMs": 5.4
   },
   {
@@ -2034,9 +3798,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -3.6,
-    "precipMm": 0.5,
-    "windSpeedMs": 2.215,
+    "tempC": -3.7,
+    "precipMm": 0.2,
+    "windSpeedMs": 2.012,
     "windGustMs": 3.2
   },
   {
@@ -2046,9 +3810,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 0.2,
-    "precipMm": 0.9,
-    "windSpeedMs": 2.251,
+    "tempC": 0.1,
+    "precipMm": 0.1,
+    "windSpeedMs": 1.445,
     "windGustMs": 3
   },
   {
@@ -2058,9 +3822,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -5.9,
+    "tempC": -4.9,
     "precipMm": 0,
-    "windSpeedMs": 3.274,
+    "windSpeedMs": 2.653,
     "windGustMs": 3.6
   },
   {
@@ -2070,9 +3834,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 0.1,
-    "precipMm": 4.8,
-    "windSpeedMs": 1.527,
+    "tempC": 0.3,
+    "precipMm": 0.3,
+    "windSpeedMs": 1.188,
     "windGustMs": 1.8
   },
   {
@@ -2082,9 +3846,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -0.7,
-    "precipMm": 4.6,
-    "windSpeedMs": 1.704,
+    "tempC": -3.6,
+    "precipMm": 1.4,
+    "windSpeedMs": 1.653,
     "windGustMs": 2.6
   },
   {
@@ -2094,9 +3858,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 1.4,
-    "precipMm": 6.7,
-    "windSpeedMs": 0.862,
+    "tempC": 0.7,
+    "precipMm": 0,
+    "windSpeedMs": 1.193,
     "windGustMs": 1.7
   },
   {
@@ -2106,22 +3870,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 1.1,
-    "precipMm": 13.4,
-    "windSpeedMs": 1.079,
+    "tempC": -0.9,
+    "precipMm": 8.1,
+    "windSpeedMs": 0.807,
     "windGustMs": 2.6
-  },
-  {
-    "stationId": "KACV",
-    "source": "open-meteo",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 7.4,
-    "precipMm": 11.3,
-    "windSpeedMs": 6.537,
-    "windGustMs": 17
   },
   {
     "stationId": "KACV",
@@ -2130,10 +3882,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 9.1,
-    "precipMm": 1.4,
-    "windSpeedMs": 9.124,
-    "windGustMs": 19.1
+    "tempC": 9.4,
+    "precipMm": 5.7,
+    "windSpeedMs": 9.493,
+    "windGustMs": 21.3
   },
   {
     "stationId": "KACV",
@@ -2154,9 +3906,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 8.1,
-    "precipMm": 5.03,
-    "windSpeedMs": 5.223,
+    "tempC": 8.2,
+    "precipMm": 5.08,
+    "windSpeedMs": 5.27,
     "windGustMs": 14.5
   },
   {
@@ -2166,9 +3918,9 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 1,
+    "tempC": 1.5,
     "precipMm": 0,
-    "windSpeedMs": 3.002,
+    "windSpeedMs": 3.095,
     "windGustMs": 3.9
   },
   {
@@ -2178,9 +3930,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 10.8,
+    "tempC": 10.1,
     "precipMm": 0,
-    "windSpeedMs": 1.215,
+    "windSpeedMs": 1.513,
     "windGustMs": 3.3
   },
   {
@@ -2190,9 +3942,9 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 0.1,
+    "tempC": 0.7,
     "precipMm": 0,
-    "windSpeedMs": 2.259,
+    "windSpeedMs": 1.453,
     "windGustMs": 2.6
   },
   {
@@ -2202,9 +3954,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 8.5,
-    "precipMm": 35.2,
-    "windSpeedMs": 4.058,
+    "tempC": 10.2,
+    "precipMm": 5.6,
+    "windSpeedMs": 3.534,
     "windGustMs": 12.9
   },
   {
@@ -2214,9 +3966,9 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 5.1,
-    "precipMm": 17.4,
-    "windSpeedMs": 3.452,
+    "tempC": 6.6,
+    "precipMm": 2,
+    "windSpeedMs": 2.591,
     "windGustMs": 11.3
   },
   {
@@ -2226,9 +3978,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 6.7,
-    "precipMm": 6.7,
-    "windSpeedMs": 4.33,
+    "tempC": 10.2,
+    "precipMm": 7.1,
+    "windSpeedMs": 3.478,
     "windGustMs": 13.2
   },
   {
@@ -2238,22 +3990,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 6.9,
-    "precipMm": 14.6,
-    "windSpeedMs": 3.848,
+    "tempC": 9.1,
+    "precipMm": 13.2,
+    "windSpeedMs": 4.064,
     "windGustMs": 12.9
-  },
-  {
-    "stationId": "KSEA",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 3,
-    "precipMm": 3.03,
-    "windSpeedMs": 2.409,
-    "windGustMs": 11.969
   },
   {
     "stationId": "KSEA",
@@ -2263,9 +4003,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 7.6,
-    "precipMm": 2.08,
-    "windSpeedMs": 2.49,
-    "windGustMs": 9.772
+    "precipMm": 2.51,
+    "windSpeedMs": 2.731,
+    "windGustMs": 11.269
   },
   {
     "stationId": "KSEA",
@@ -2274,10 +4014,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 2.4,
-    "precipMm": 0.71,
-    "windSpeedMs": 2.226,
-    "windGustMs": 10.261
+    "tempC": 2.3,
+    "precipMm": 1.12,
+    "windSpeedMs": 2.169,
+    "windGustMs": 10.761
   },
   {
     "stationId": "KSEA",
@@ -2288,8 +4028,8 @@
     "window": "day",
     "tempC": 6.8,
     "precipMm": 0.17,
-    "windSpeedMs": 1.54,
-    "windGustMs": 4.433
+    "windSpeedMs": 1.43,
+    "windGustMs": 4.283
   },
   {
     "stationId": "KSEA",
@@ -2298,10 +4038,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 1.6,
+    "tempC": 1.1,
     "precipMm": 1.17,
     "windSpeedMs": 1.703,
-    "windGustMs": 3.917
+    "windGustMs": 3.778
   },
   {
     "stationId": "KSEA",
@@ -2310,10 +4050,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 7.2,
+    "tempC": 7.1,
     "precipMm": 0,
-    "windSpeedMs": 1.483,
-    "windGustMs": 4.764
+    "windSpeedMs": 1.432,
+    "windGustMs": 4.544
   },
   {
     "stationId": "KSEA",
@@ -2322,10 +4062,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 0.5,
-    "precipMm": 0,
-    "windSpeedMs": 1.416,
-    "windGustMs": 4.853
+    "tempC": 1.8,
+    "precipMm": 0.04,
+    "windSpeedMs": 1.49,
+    "windGustMs": 4.008
   },
   {
     "stationId": "KSEA",
@@ -2334,10 +4074,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 6.4,
-    "precipMm": 3.19,
-    "windSpeedMs": 2.594,
-    "windGustMs": 7.233
+    "tempC": 6.6,
+    "precipMm": 3.58,
+    "windSpeedMs": 2.682,
+    "windGustMs": 8.811
   },
   {
     "stationId": "KSEA",
@@ -2346,10 +4086,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 1.9,
-    "precipMm": 0.7,
-    "windSpeedMs": 1.894,
-    "windGustMs": 3.456
+    "tempC": 2.5,
+    "precipMm": 0.9,
+    "windSpeedMs": 2.267,
+    "windGustMs": 4.95
   },
   {
     "stationId": "KSEA",
@@ -2358,10 +4098,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 7.9,
-    "precipMm": 7.31,
-    "windSpeedMs": 3.243,
-    "windGustMs": 7.347
+    "tempC": 8.3,
+    "precipMm": 5.91,
+    "windSpeedMs": 2.804,
+    "windGustMs": 7.589
   },
   {
     "stationId": "KSEA",
@@ -2370,22 +4110,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 7,
-    "precipMm": 26.02,
-    "windSpeedMs": 3.997,
-    "windGustMs": 10.869
-  },
-  {
-    "stationId": "KPAE",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 3.2,
-    "precipMm": 7.13,
-    "windSpeedMs": 3.491,
-    "windGustMs": 12.839
+    "tempC": 5.5,
+    "precipMm": 23.79,
+    "windSpeedMs": 3.42,
+    "windGustMs": 8.528
   },
   {
     "stationId": "KPAE",
@@ -2394,10 +4122,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 7.7,
-    "precipMm": 1.56,
-    "windSpeedMs": 2.936,
-    "windGustMs": 10.289
+    "tempC": 7.6,
+    "precipMm": 2.56,
+    "windSpeedMs": 2.992,
+    "windGustMs": 11.611
   },
   {
     "stationId": "KPAE",
@@ -2406,10 +4134,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 2.2,
-    "precipMm": 1.37,
-    "windSpeedMs": 3.399,
-    "windGustMs": 11.139
+    "tempC": 2.1,
+    "precipMm": 1.55,
+    "windSpeedMs": 3.341,
+    "windGustMs": 11.381
   },
   {
     "stationId": "KPAE",
@@ -2420,8 +4148,8 @@
     "window": "day",
     "tempC": 6.5,
     "precipMm": 0.05,
-    "windSpeedMs": 1.844,
-    "windGustMs": 4.428
+    "windSpeedMs": 1.899,
+    "windGustMs": 4.369
   },
   {
     "stationId": "KPAE",
@@ -2430,10 +4158,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 1.7,
-    "precipMm": 0.77,
-    "windSpeedMs": 2.166,
-    "windGustMs": 5.558
+    "tempC": 1.3,
+    "precipMm": 0.76,
+    "windSpeedMs": 2.12,
+    "windGustMs": 4.578
   },
   {
     "stationId": "KPAE",
@@ -2442,10 +4170,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 6.8,
+    "tempC": 6.7,
     "precipMm": 0,
-    "windSpeedMs": 1.273,
-    "windGustMs": 3.281
+    "windSpeedMs": 1.239,
+    "windGustMs": 3.308
   },
   {
     "stationId": "KPAE",
@@ -2454,10 +4182,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 1.1,
+    "tempC": 2.1,
     "precipMm": 0,
     "windSpeedMs": 1.275,
-    "windGustMs": 3.825
+    "windGustMs": 3.267
   },
   {
     "stationId": "KPAE",
@@ -2466,10 +4194,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 5.6,
-    "precipMm": 0.96,
-    "windSpeedMs": 3.099,
-    "windGustMs": 6.522
+    "tempC": 5.4,
+    "precipMm": 1.13,
+    "windSpeedMs": 3.413,
+    "windGustMs": 8.728
   },
   {
     "stationId": "KPAE",
@@ -2478,10 +4206,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 1.8,
-    "precipMm": 0.25,
-    "windSpeedMs": 2.521,
-    "windGustMs": 6.133
+    "tempC": 2.3,
+    "precipMm": 0.33,
+    "windSpeedMs": 2.91,
+    "windGustMs": 6.094
   },
   {
     "stationId": "KPAE",
@@ -2490,10 +4218,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 6.9,
-    "precipMm": 15.62,
-    "windSpeedMs": 3.742,
-    "windGustMs": 9.975
+    "tempC": 7.6,
+    "precipMm": 13.93,
+    "windSpeedMs": 2.791,
+    "windGustMs": 7.953
   },
   {
     "stationId": "KPAE",
@@ -2502,22 +4230,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 6.1,
-    "precipMm": 22.28,
-    "windSpeedMs": 5.719,
-    "windGustMs": 14.069
-  },
-  {
-    "stationId": "TALPE",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": -2.1,
-    "precipMm": 5.55,
-    "windSpeedMs": 2.345,
-    "windGustMs": 12.936
+    "tempC": 4.5,
+    "precipMm": 20.15,
+    "windSpeedMs": 4.57,
+    "windGustMs": 11.931
   },
   {
     "stationId": "TALPE",
@@ -2527,9 +4243,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 1.6,
-    "precipMm": 4.42,
-    "windSpeedMs": 3.675,
-    "windGustMs": 13.086
+    "precipMm": 4.07,
+    "windSpeedMs": 3.828,
+    "windGustMs": 13.55
   },
   {
     "stationId": "TALPE",
@@ -2539,9 +4255,9 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": -4.2,
-    "precipMm": 1.04,
-    "windSpeedMs": 2.103,
-    "windGustMs": 5.092
+    "precipMm": 0.86,
+    "windSpeedMs": 1.969,
+    "windGustMs": 5.111
   },
   {
     "stationId": "TALPE",
@@ -2550,10 +4266,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 0.3,
+    "tempC": 0.2,
     "precipMm": 0,
-    "windSpeedMs": 2.558,
-    "windGustMs": 7.197
+    "windSpeedMs": 2.574,
+    "windGustMs": 7.233
   },
   {
     "stationId": "TALPE",
@@ -2561,59 +4277,59 @@
     "issuedDate": "2026-12-29",
     "targetDate": "2026-12-31",
     "leadDays": 2,
+    "window": "overnight",
+    "tempC": -3.9,
+    "precipMm": 0.17,
+    "windSpeedMs": 2.608,
+    "windGustMs": 5.397
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "day",
+    "tempC": 0.7,
+    "precipMm": 0,
+    "windSpeedMs": 2.54,
+    "windGustMs": 5.869
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-01",
+    "leadDays": 3,
+    "window": "overnight",
+    "tempC": -5.5,
+    "precipMm": 0,
+    "windSpeedMs": 1.822,
+    "windGustMs": 3.786
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
+    "window": "day",
+    "tempC": -0.9,
+    "precipMm": 1.96,
+    "windSpeedMs": 2.617,
+    "windGustMs": 9.169
+  },
+  {
+    "stationId": "TALPE",
+    "source": "apple-weather",
+    "issuedDate": "2026-12-29",
+    "targetDate": "2027-01-03",
+    "leadDays": 5,
     "window": "overnight",
     "tempC": -3.5,
-    "precipMm": 0.19,
-    "windSpeedMs": 2.63,
-    "windGustMs": 5.692
-  },
-  {
-    "stationId": "TALPE",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2027-01-01",
-    "leadDays": 3,
-    "window": "day",
-    "tempC": 0.8,
-    "precipMm": 0,
-    "windSpeedMs": 2.361,
-    "windGustMs": 5.964
-  },
-  {
-    "stationId": "TALPE",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2027-01-01",
-    "leadDays": 3,
-    "window": "overnight",
-    "tempC": -6.7,
-    "precipMm": 0,
-    "windSpeedMs": 1.529,
-    "windGustMs": 3.478
-  },
-  {
-    "stationId": "TALPE",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2027-01-03",
-    "leadDays": 5,
-    "window": "day",
-    "tempC": -0.7,
-    "precipMm": 1.57,
-    "windSpeedMs": 2.859,
-    "windGustMs": 9.633
-  },
-  {
-    "stationId": "TALPE",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2027-01-03",
-    "leadDays": 5,
-    "window": "overnight",
-    "tempC": -3.7,
-    "precipMm": 1.73,
-    "windSpeedMs": 2.007,
-    "windGustMs": 5.636
+    "precipMm": 2.17,
+    "windSpeedMs": 1.868,
+    "windGustMs": 6.036
   },
   {
     "stationId": "TALPE",
@@ -2622,10 +4338,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 1.9,
-    "precipMm": 14.39,
-    "windSpeedMs": 3.431,
-    "windGustMs": 9.236
+    "tempC": 1.2,
+    "precipMm": 11.68,
+    "windSpeedMs": 2.735,
+    "windGustMs": 7.622
   },
   {
     "stationId": "TALPE",
@@ -2634,22 +4350,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 1.3,
-    "precipMm": 23.95,
-    "windSpeedMs": 3.117,
-    "windGustMs": 8.439
-  },
-  {
-    "stationId": "KEAT",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": -0.3,
-    "precipMm": 4.24,
-    "windSpeedMs": 1.453,
-    "windGustMs": 4.967
+    "tempC": 0,
+    "precipMm": 25.7,
+    "windSpeedMs": 3.505,
+    "windGustMs": 8.303
   },
   {
     "stationId": "KEAT",
@@ -2659,9 +4363,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 2.3,
-    "precipMm": 6.87,
-    "windSpeedMs": 1.254,
-    "windGustMs": 3.964
+    "precipMm": 6.41,
+    "windSpeedMs": 1.209,
+    "windGustMs": 3.981
   },
   {
     "stationId": "KEAT",
@@ -2670,10 +4374,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": -3.7,
-    "precipMm": 0,
-    "windSpeedMs": 1.204,
-    "windGustMs": 3.164
+    "tempC": -3.9,
+    "precipMm": 0.07,
+    "windSpeedMs": 1.28,
+    "windGustMs": 3.339
   },
   {
     "stationId": "KEAT",
@@ -2682,10 +4386,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 1.4,
-    "precipMm": 0.08,
-    "windSpeedMs": 0.956,
-    "windGustMs": 2.483
+    "tempC": 1.5,
+    "precipMm": 0.12,
+    "windSpeedMs": 1.106,
+    "windGustMs": 2.506
   },
   {
     "stationId": "KEAT",
@@ -2694,10 +4398,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -3.1,
-    "precipMm": 2.4,
-    "windSpeedMs": 1.353,
-    "windGustMs": 2.794
+    "tempC": -2.9,
+    "precipMm": 2.11,
+    "windSpeedMs": 1.386,
+    "windGustMs": 2.656
   },
   {
     "stationId": "KEAT",
@@ -2707,9 +4411,9 @@
     "leadDays": 3,
     "window": "day",
     "tempC": 0.8,
-    "precipMm": 0.03,
-    "windSpeedMs": 1.683,
-    "windGustMs": 3.678
+    "precipMm": 0,
+    "windSpeedMs": 1.447,
+    "windGustMs": 3.375
   },
   {
     "stationId": "KEAT",
@@ -2718,10 +4422,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -3.1,
+    "tempC": -3.4,
     "precipMm": 0,
-    "windSpeedMs": 1.974,
-    "windGustMs": 3.994
+    "windSpeedMs": 1.931,
+    "windGustMs": 3.906
   },
   {
     "stationId": "KEAT",
@@ -2730,10 +4434,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": -0.4,
-    "precipMm": 4.08,
-    "windSpeedMs": 1.088,
-    "windGustMs": 2.617
+    "tempC": -0.7,
+    "precipMm": 2.93,
+    "windSpeedMs": 1.03,
+    "windGustMs": 2.45
   },
   {
     "stationId": "KEAT",
@@ -2742,10 +4446,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -2.9,
-    "precipMm": 1.41,
-    "windSpeedMs": 1.096,
-    "windGustMs": 2.622
+    "tempC": -3.2,
+    "precipMm": 1.2,
+    "windSpeedMs": 1.005,
+    "windGustMs": 2.181
   },
   {
     "stationId": "KEAT",
@@ -2754,10 +4458,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 2.7,
-    "precipMm": 8.99,
-    "windSpeedMs": 1.081,
-    "windGustMs": 3.003
+    "tempC": 1,
+    "precipMm": 5.9,
+    "windSpeedMs": 1.073,
+    "windGustMs": 3.442
   },
   {
     "stationId": "KEAT",
@@ -2766,22 +4470,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 2.8,
-    "precipMm": 9.86,
-    "windSpeedMs": 0.82,
-    "windGustMs": 3.392
-  },
-  {
-    "stationId": "KOMK",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 1.2,
-    "precipMm": 11.58,
-    "windSpeedMs": 1.078,
-    "windGustMs": 2.786
+    "tempC": 0.1,
+    "precipMm": 6.93,
+    "windSpeedMs": 0.942,
+    "windGustMs": 3.475
   },
   {
     "stationId": "KOMK",
@@ -2791,9 +4483,9 @@
     "leadDays": 1,
     "window": "day",
     "tempC": 2.8,
-    "precipMm": 3.28,
-    "windSpeedMs": 1.225,
-    "windGustMs": 2.903
+    "precipMm": 3.55,
+    "windSpeedMs": 1.206,
+    "windGustMs": 2.914
   },
   {
     "stationId": "KOMK",
@@ -2803,9 +4495,9 @@
     "leadDays": 1,
     "window": "overnight",
     "tempC": -1.1,
-    "precipMm": 0.68,
-    "windSpeedMs": 2.163,
-    "windGustMs": 6.456
+    "precipMm": 0.95,
+    "windSpeedMs": 2.107,
+    "windGustMs": 6.297
   },
   {
     "stationId": "KOMK",
@@ -2814,10 +4506,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "day",
-    "tempC": 2.1,
+    "tempC": 2,
     "precipMm": 0,
-    "windSpeedMs": 0.757,
-    "windGustMs": 2.561
+    "windSpeedMs": 0.748,
+    "windGustMs": 2.406
   },
   {
     "stationId": "KOMK",
@@ -2826,10 +4518,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": -2.5,
-    "precipMm": 0.37,
-    "windSpeedMs": 0.692,
-    "windGustMs": 2.267
+    "tempC": -3,
+    "precipMm": 0.36,
+    "windSpeedMs": 0.645,
+    "windGustMs": 2.039
   },
   {
     "stationId": "KOMK",
@@ -2839,9 +4531,9 @@
     "leadDays": 3,
     "window": "day",
     "tempC": 1.6,
-    "precipMm": 0.28,
-    "windSpeedMs": 1.144,
-    "windGustMs": 3.897
+    "precipMm": 0.08,
+    "windSpeedMs": 0.865,
+    "windGustMs": 3.506
   },
   {
     "stationId": "KOMK",
@@ -2850,10 +4542,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": -3.2,
+    "tempC": -3.7,
     "precipMm": 0,
-    "windSpeedMs": 1.755,
-    "windGustMs": 4.922
+    "windSpeedMs": 1.553,
+    "windGustMs": 4.569
   },
   {
     "stationId": "KOMK",
@@ -2862,10 +4554,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 0.4,
-    "precipMm": 3.68,
-    "windSpeedMs": 0.85,
-    "windGustMs": 2.361
+    "tempC": -0.1,
+    "precipMm": 2.77,
+    "windSpeedMs": 0.397,
+    "windGustMs": 2.131
   },
   {
     "stationId": "KOMK",
@@ -2874,10 +4566,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": -1.1,
-    "precipMm": 3.43,
-    "windSpeedMs": 0.731,
-    "windGustMs": 2.078
+    "tempC": -2.3,
+    "precipMm": 1.91,
+    "windSpeedMs": 0.592,
+    "windGustMs": 2.017
   },
   {
     "stationId": "KOMK",
@@ -2886,10 +4578,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "day",
-    "tempC": 3,
-    "precipMm": 8.96,
-    "windSpeedMs": 0.989,
-    "windGustMs": 3.336
+    "tempC": 0.9,
+    "precipMm": 7.56,
+    "windSpeedMs": 1.004,
+    "windGustMs": 3.436
   },
   {
     "stationId": "KOMK",
@@ -2898,22 +4590,10 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 2.6,
-    "precipMm": 9.24,
-    "windSpeedMs": 1.324,
-    "windGustMs": 4.925
-  },
-  {
-    "stationId": "KACV",
-    "source": "apple-weather",
-    "issuedDate": "2026-12-29",
-    "targetDate": "2026-12-29",
-    "leadDays": 0,
-    "window": "overnight",
-    "tempC": 9.1,
-    "precipMm": 20.17,
-    "windSpeedMs": 6.839,
-    "windGustMs": 16.992
+    "tempC": -0.1,
+    "precipMm": 6.76,
+    "windSpeedMs": 0.985,
+    "windGustMs": 4.35
   },
   {
     "stationId": "KACV",
@@ -2922,10 +4602,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "day",
-    "tempC": 9.4,
-    "precipMm": 13.47,
-    "windSpeedMs": 8.696,
-    "windGustMs": 14.267
+    "tempC": 9.3,
+    "precipMm": 13.6,
+    "windSpeedMs": 8.781,
+    "windGustMs": 14.892
   },
   {
     "stationId": "KACV",
@@ -2934,10 +4614,10 @@
     "targetDate": "2026-12-30",
     "leadDays": 1,
     "window": "overnight",
-    "tempC": 6.6,
-    "precipMm": 13.7,
-    "windSpeedMs": 6.269,
-    "windGustMs": 12.781
+    "tempC": 6.5,
+    "precipMm": 14.45,
+    "windSpeedMs": 6.283,
+    "windGustMs": 12.989
   },
   {
     "stationId": "KACV",
@@ -2947,9 +4627,9 @@
     "leadDays": 2,
     "window": "day",
     "tempC": 9.8,
-    "precipMm": 5.4,
-    "windSpeedMs": 6.586,
-    "windGustMs": 12.731
+    "precipMm": 5.79,
+    "windSpeedMs": 6.617,
+    "windGustMs": 12.364
   },
   {
     "stationId": "KACV",
@@ -2958,10 +4638,10 @@
     "targetDate": "2026-12-31",
     "leadDays": 2,
     "window": "overnight",
-    "tempC": 5.3,
-    "precipMm": 0.5,
-    "windSpeedMs": 2.976,
-    "windGustMs": 6.561
+    "tempC": 5.7,
+    "precipMm": 0.53,
+    "windSpeedMs": 3.092,
+    "windGustMs": 6.842
   },
   {
     "stationId": "KACV",
@@ -2970,10 +4650,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "day",
-    "tempC": 10.1,
-    "precipMm": 0.26,
-    "windSpeedMs": 2.812,
-    "windGustMs": 6.589
+    "tempC": 10.3,
+    "precipMm": 0.35,
+    "windSpeedMs": 3.203,
+    "windGustMs": 7.711
   },
   {
     "stationId": "KACV",
@@ -2982,10 +4662,10 @@
     "targetDate": "2027-01-01",
     "leadDays": 3,
     "window": "overnight",
-    "tempC": 6.5,
-    "precipMm": 4.09,
-    "windSpeedMs": 3.231,
-    "windGustMs": 7.217
+    "tempC": 5.7,
+    "precipMm": 4.03,
+    "windSpeedMs": 3.707,
+    "windGustMs": 8.086
   },
   {
     "stationId": "KACV",
@@ -2994,10 +4674,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "day",
-    "tempC": 10.1,
-    "precipMm": 14.36,
-    "windSpeedMs": 6.403,
-    "windGustMs": 11.928
+    "tempC": 10.6,
+    "precipMm": 10.09,
+    "windSpeedMs": 6.321,
+    "windGustMs": 12.769
   },
   {
     "stationId": "KACV",
@@ -3006,10 +4686,10 @@
     "targetDate": "2027-01-03",
     "leadDays": 5,
     "window": "overnight",
-    "tempC": 7.4,
-    "precipMm": 5.75,
-    "windSpeedMs": 5.091,
-    "windGustMs": 9.347
+    "tempC": 7.1,
+    "precipMm": 3.07,
+    "windSpeedMs": 3.707,
+    "windGustMs": 8.792
   },
   {
     "stationId": "KACV",
@@ -3019,9 +4699,9 @@
     "leadDays": 7,
     "window": "day",
     "tempC": 12.3,
-    "precipMm": 7.11,
-    "windSpeedMs": 8.435,
-    "windGustMs": 16.114
+    "precipMm": 5.6,
+    "windSpeedMs": 6.616,
+    "windGustMs": 13.531
   },
   {
     "stationId": "KACV",
@@ -3030,9 +4710,9 @@
     "targetDate": "2027-01-05",
     "leadDays": 7,
     "window": "overnight",
-    "tempC": 11.6,
-    "precipMm": 27.35,
-    "windSpeedMs": 8.649,
-    "windGustMs": 15.85
+    "tempC": 11.3,
+    "precipMm": 25.62,
+    "windSpeedMs": 8.004,
+    "windGustMs": 14.581
   }
 ]
