@@ -2,12 +2,50 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { windowBounds } from "./dates.js";
 import { hourlyPrecipitation, summarizeWindow, type Observation } from "./observations.js";
-import { nwsHourly } from "./providers.js";
+import { fetchers, nwsHourly, sources } from "./providers.js";
 import { rainHours } from "./scoring.js";
 import { summarizeForecast } from "./windows.js";
 
 const obs = (time: string, tempC: number | null, extra: Partial<Observation> = {}): Observation =>
   ({ time: Date.parse(time), tempC, precip1hMm: null, precip3hMm: null, precip6hMm: null, ...extra });
+
+test("Pirate Weather variants request their own model selection with the same hourly parsing", async (t) => {
+  const previousKey = process.env.PIRATE_WEATHER_API_KEY;
+  process.env.PIRATE_WEATHER_API_KEY = "test-key";
+  t.after(() => {
+    if (previousKey === undefined) delete process.env.PIRATE_WEATHER_API_KEY;
+    else process.env.PIRATE_WEATHER_API_KEY = previousKey;
+  });
+  const variants = [
+    ["pirate-weather", null],
+    ["pirate-weather-ai", "aimodels"],
+    ["pirate-weather-rrfs", "rrfs"],
+    ["pirate-weather-rrfs-ai", "rrfs,aimodels"]
+  ] as const;
+  let requestIndex = 0;
+  t.mock.method(globalThis, "fetch", async (input: string | URL | Request) => {
+    const url = new URL(String(input));
+    assert.equal(url.pathname, "/forecast/test-key/47,-122");
+    assert.equal(url.searchParams.get("include"), variants[requestIndex][1]);
+    assert.equal(url.searchParams.get("units"), "si");
+    assert.equal(url.searchParams.get("extend"), "hourly");
+    assert.equal(url.searchParams.get("exclude"), "currently,minutely,daily,alerts");
+    requestIndex++;
+    return Response.json({ hourly: { data: [
+      { time: 1_800_000_000, temperature: requestIndex, precipIntensity: 0.5, windSpeed: 3, windGust: 7 },
+      { time: 1_800_003_600 }
+    ] } });
+  });
+  for (const [source] of variants) {
+    assert.ok(sources.includes(source));
+    const hours = await fetchers[source]({ id: "TEST", label: "Test", lat: 47, lng: -122, timeZone: "UTC", reportsPrecipitation: false });
+    assert.deepEqual(hours, [
+      { time: new Date(Math.floor(1_800_000_000 / 3600) * 3_600_000).toISOString(), tempC: requestIndex, precipMm: 0.5, windSpeedMs: 3, windGustMs: 7 },
+      { time: new Date(Math.floor(1_800_003_600 / 3600) * 3_600_000).toISOString(), tempC: null, precipMm: null, windSpeedMs: null, windGustMs: null }
+    ]);
+  }
+  assert.equal(requestIndex, 4);
+});
 
 test("windows follow local wall-clock time across DST", () => {
   const winter = windowBounds("2026-12-16", "day", "America/Los_Angeles");

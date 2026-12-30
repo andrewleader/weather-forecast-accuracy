@@ -1,5 +1,5 @@
 const HOUR = 3_600_000;
-const SOURCES = [["nws", "NOAA / NWS"], ["pirate-weather", "Pirate Weather"], ["open-meteo", "Open-Meteo"], ["apple-weather", "Apple Weather"]];
+const SOURCES = [["nws", "NOAA / NWS"], ["pirate-weather", "Pirate Weather"], ["pirate-weather-ai", "Pirate Weather AI"], ["pirate-weather-rrfs", "Pirate Weather RRFS"], ["pirate-weather-rrfs-ai", "Pirate Weather RRFS + AI"], ["open-meteo", "Open-Meteo"], ["apple-weather", "Apple Weather"]];
 const WINDOWS = { day: "Daytime 9am-5pm", overnight: "Overnight 8pm-8am" };
 
 // Differences are shown in the display units; `scale` is the difference at which the color is fully saturated.

@@ -4,8 +4,8 @@ import { getJson, nwsHeaders } from "./http.js";
 import type { HourlyForecast, Source, Station } from "./types.js";
 import { windMs } from "./wind.js";
 
-export const sources: Source[] = ["nws", "pirate-weather", "open-meteo", "apple-weather"];
-export const sourceLabels: Record<Source, string> = { nws: "NOAA / NWS", "pirate-weather": "Pirate Weather", "open-meteo": "Open-Meteo", "apple-weather": "Apple Weather" };
+export const sources: Source[] = ["nws", "pirate-weather", "pirate-weather-ai", "pirate-weather-rrfs", "pirate-weather-rrfs-ai", "open-meteo", "apple-weather"];
+export const sourceLabels: Record<Source, string> = { nws: "NOAA / NWS", "pirate-weather": "Pirate Weather", "pirate-weather-ai": "Pirate Weather AI", "pirate-weather-rrfs": "Pirate Weather RRFS", "pirate-weather-rrfs-ai": "Pirate Weather RRFS + AI", "open-meteo": "Open-Meteo", "apple-weather": "Apple Weather" };
 
 const hourStart = (ms: number) => new Date(Math.floor(ms / HOUR_MS) * HOUR_MS).toISOString();
 
@@ -51,11 +51,11 @@ async function nws(station: Station): Promise<HourlyForecast[]> {
   return nwsHourly(grid.properties.temperature, grid.properties.quantitativePrecipitation, grid.properties.windSpeed, grid.properties.windGust);
 }
 
-async function pirateWeather(station: Station): Promise<HourlyForecast[]> {
+async function pirateWeather(station: Station, include?: "aimodels" | "rrfs" | "rrfs,aimodels"): Promise<HourlyForecast[]> {
   const key = process.env.PIRATE_WEATHER_API_KEY;
   if (!key) throw new Error("PIRATE_WEATHER_API_KEY is not set");
   // extend=hourly returns 168 hours instead of 48 so that longer lead times can be compared hourly.
-  const url = `https://api.pirateweather.net/forecast/${key}/${station.lat},${station.lng}?units=si&extend=hourly&exclude=currently,minutely,daily,alerts`;
+  const url = `https://api.pirateweather.net/forecast/${key}/${station.lat},${station.lng}?units=si&extend=hourly&exclude=currently,minutely,daily,alerts${include ? `&include=${include}` : ""}`;
   const body = await getJson<{ hourly: { data: Array<{ time: number; temperature?: number; precipIntensity?: number; windSpeed?: number; windGust?: number }> } }>(url);
   const hours = new Map<number, HourValues>();
   for (const hour of body.hourly.data) {
@@ -100,6 +100,9 @@ async function appleWeather(station: Station): Promise<HourlyForecast[]> {
 export const fetchers: Record<Source, (station: Station) => Promise<HourlyForecast[]>> = {
   nws,
   "pirate-weather": pirateWeather,
+  "pirate-weather-ai": (station) => pirateWeather(station, "aimodels"),
+  "pirate-weather-rrfs": (station) => pirateWeather(station, "rrfs"),
+  "pirate-weather-rrfs-ai": (station) => pirateWeather(station, "rrfs,aimodels"),
   "open-meteo": openMeteo,
   "apple-weather": appleWeather
 };

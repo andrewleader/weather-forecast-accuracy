@@ -1,4 +1,4 @@
-const sources = ["nws", "pirate-weather", "open-meteo", "apple-weather"];
+const sources = ["nws", "pirate-weather", "pirate-weather-ai", "pirate-weather-rrfs", "pirate-weather-rrfs-ai", "open-meteo", "apple-weather"];
 const issuedSelect = document.querySelector("#issued-date");
 const targetSelect = document.querySelector("#target-date");
 const status = document.querySelector("#detail-status");

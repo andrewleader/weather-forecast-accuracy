@@ -1,8 +1,19 @@
 # Weather Forecast Accuracy
 
-A static, daily tracker that compares weather forecasts from **NOAA/NWS**, **Pirate Weather**, **Open-Meteo**, and **Apple Weather** (WeatherKit) against observations from NOAA weather stations. It is modeled on `smoke-forecast-accuracy`.
+A static, daily tracker that compares weather forecasts from **NOAA/NWS**, **Pirate Weather** (default, AI, RRFS, and RRFS + AI), **Open-Meteo**, and **Apple Weather** (WeatherKit) against observations from NOAA weather stations. It is modeled on `smoke-forecast-accuracy`.
 
 Live site at https://andrewleader.github.io/weather-forecast-accuracy/
+
+Pirate Weather variants are collected and scored independently using the same `PIRATE_WEATHER_API_KEY`:
+
+| Source | `include` query parameter |
+| --- | --- |
+| Pirate Weather | Omitted (default) |
+| Pirate Weather AI | `aimodels` |
+| Pirate Weather RRFS | `rrfs` |
+| Pirate Weather RRFS + AI | `rrfs,aimodels` |
+
+This makes four Pirate Weather requests per station per collection run. Each variant has its own forecast history and scores in all dashboard views; comparisons start as newly collected periods finish, without relabeling historical default forecasts.
 
 For every station in [STATIONS.json](STATIONS.json) it scores forecasts for two local-time periods:
 
@@ -36,7 +47,7 @@ Matching hour by hour double-penalizes a forecast that is merely early or late (
 - Forecast windows use hourly points: temperature extremes from the hourly values starting at the window start through its end, precipitation from the hours beginning inside the window.
 - Wind uses hours beginning inside the window, excluding a report exactly at its end. Sustained wind is averaged within each observed hour, then equally across hours; gust is the maximum reported value. Each wind measure independently needs **75% hourly coverage** in observations and complete hourly forecast coverage.
 - Missing wind or gust reports stay unavailable, never zero. In particular, METAR gusts are reported intermittently, so many windows will not have enough gust coverage to score. Other measures still score independently.
-- Wind is collected from all four providers. NWS and Apple wind units are normalized to m/s, Pirate Weather uses SI, and Open-Meteo requests m/s. Open-Meteo's preceding-hour gust maxima are aligned to the previous hour, like precipitation.
+- Wind is collected from all sources, including the Pirate Weather variants. NWS and Apple wind units are normalized to m/s, Pirate Weather uses SI, and Open-Meteo requests m/s. Open-Meteo's preceding-hour gust maxima are aligned to the previous hour, like precipitation.
 - Wind history starts with the first collection after this feature is deployed; older archives remain readable and are not scored as calm. Recent observations missing wind are retried within the normal retention period.
 
 ## Local Setup
