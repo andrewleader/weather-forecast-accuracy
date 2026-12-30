@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:54:08.352Z",
+  "generatedAt": "2026-12-30T16:32:48.022Z",
   "tolerances": {
     "tempC": 1.6666666666666665,
     "precipMm": 1.27,
@@ -152,28 +152,28 @@
               "withinTolerancePct": 65.7
             },
             "1": {
-              "count": 59,
-              "mae": 1.45,
-              "bias": 0.35,
-              "withinTolerancePct": 71.2
+              "count": 65,
+              "mae": 1.4,
+              "bias": 0.38,
+              "withinTolerancePct": 72.3
             },
             "2": {
-              "count": 53,
-              "mae": 1.35,
-              "bias": 0.39,
-              "withinTolerancePct": 69.8
+              "count": 59,
+              "mae": 1.29,
+              "bias": 0.34,
+              "withinTolerancePct": 72.9
             },
             "3": {
-              "count": 48,
-              "mae": 1.75,
-              "bias": 0.32,
-              "withinTolerancePct": 54.2
+              "count": 54,
+              "mae": 1.69,
+              "bias": 0.41,
+              "withinTolerancePct": 55.6
             },
             "5": {
-              "count": 37,
-              "mae": 2.31,
-              "bias": -0.01,
-              "withinTolerancePct": 45.9
+              "count": 43,
+              "mae": 2.18,
+              "bias": 0.17,
+              "withinTolerancePct": 46.5
             },
             "7": {
               "count": 13,
@@ -196,52 +196,52 @@
               "cumulativeErrorMm": 0.673
             },
             "1": {
-              "count": 50,
-              "mae": 1.23,
-              "bias": 0.32,
-              "withinTolerancePct": 62,
-              "wetDryHitPct": 86,
-              "rainHoursObserved": 107,
-              "rainHoursDetected": 86,
-              "rainHoursForecast": 176,
-              "rainHoursFalseAlarm": 66,
-              "cumulativeErrorMm": 0.852
+              "count": 55,
+              "mae": 1.73,
+              "bias": 0.07,
+              "withinTolerancePct": 56.4,
+              "wetDryHitPct": 87.3,
+              "rainHoursObserved": 135,
+              "rainHoursDetected": 109,
+              "rainHoursForecast": 204,
+              "rainHoursFalseAlarm": 70,
+              "cumulativeErrorMm": 1.253
             },
             "2": {
-              "count": 45,
-              "mae": 1.41,
-              "bias": 0.43,
-              "withinTolerancePct": 55.6,
-              "wetDryHitPct": 84.4,
-              "rainHoursObserved": 105,
-              "rainHoursDetected": 71,
-              "rainHoursForecast": 160,
-              "rainHoursFalseAlarm": 72,
-              "cumulativeErrorMm": 1.007
+              "count": 50,
+              "mae": 1.97,
+              "bias": 0.09,
+              "withinTolerancePct": 50,
+              "wetDryHitPct": 86,
+              "rainHoursObserved": 133,
+              "rainHoursDetected": 91,
+              "rainHoursForecast": 186,
+              "rainHoursFalseAlarm": 76,
+              "cumulativeErrorMm": 1.465
             },
             "3": {
-              "count": 41,
-              "mae": 1.9,
-              "bias": -0.09,
-              "withinTolerancePct": 61,
-              "wetDryHitPct": 85.4,
-              "rainHoursObserved": 71,
-              "rainHoursDetected": 29,
-              "rainHoursForecast": 72,
-              "rainHoursFalseAlarm": 35,
-              "cumulativeErrorMm": 1.196
+              "count": 46,
+              "mae": 2.54,
+              "bias": -0.3,
+              "withinTolerancePct": 54.3,
+              "wetDryHitPct": 87,
+              "rainHoursObserved": 99,
+              "rainHoursDetected": 48,
+              "rainHoursForecast": 102,
+              "rainHoursFalseAlarm": 41,
+              "cumulativeErrorMm": 1.778
             },
             "5": {
-              "count": 31,
-              "mae": 1.63,
-              "bias": -0.19,
-              "withinTolerancePct": 71,
-              "wetDryHitPct": 77.4,
-              "rainHoursObserved": 64,
-              "rainHoursDetected": 35,
-              "rainHoursForecast": 64,
-              "rainHoursFalseAlarm": 27,
-              "cumulativeErrorMm": 1.005
+              "count": 36,
+              "mae": 2.48,
+              "bias": -0.43,
+              "withinTolerancePct": 61.1,
+              "wetDryHitPct": 80.6,
+              "rainHoursObserved": 92,
+              "rainHoursDetected": 55,
+              "rainHoursForecast": 100,
+              "rainHoursFalseAlarm": 37,
+              "cumulativeErrorMm": 1.78
             },
             "7": {
               "count": 10,
@@ -263,6 +263,13 @@
               "bias": 0.3,
               "withinTolerancePct": 50,
               "windToleranceMs": 0.929
+            },
+            "1": {
+              "count": 6,
+              "mae": 0.91,
+              "bias": 0.4,
+              "withinTolerancePct": 50,
+              "windToleranceMs": 0.996
             }
           },
           "windGust": {
@@ -272,6 +279,13 @@
               "bias": 4.98,
               "withinTolerancePct": 0,
               "windToleranceMs": 0.894
+            },
+            "1": {
+              "count": 2,
+              "mae": 5.01,
+              "bias": 3.97,
+              "withinTolerancePct": 50,
+              "windToleranceMs": 2.224
             }
           }
         }
@@ -412,28 +426,28 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.18,
-                  "bias": -0.4,
-                  "withinTolerancePct": 72.7
+                  "count": 12,
+                  "mae": 1.17,
+                  "bias": -0.28,
+                  "withinTolerancePct": 75
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 0.83,
+                  "count": 11,
+                  "mae": 0.76,
                   "bias": -0.09,
-                  "withinTolerancePct": 80
+                  "withinTolerancePct": 81.8
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 1.09,
-                  "bias": -0.71,
-                  "withinTolerancePct": 66.7
+                  "count": 10,
+                  "mae": 1.19,
+                  "bias": -0.43,
+                  "withinTolerancePct": 60
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 1.64,
-                  "bias": -1.19,
-                  "withinTolerancePct": 71.4
+                  "count": 8,
+                  "mae": 1.7,
+                  "bias": -0.78,
+                  "withinTolerancePct": 62.5
                 },
                 "7": {
                   "count": 2,
@@ -456,52 +470,52 @@
                   "cumulativeErrorMm": 0.875
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.57,
-                  "bias": -0.65,
-                  "withinTolerancePct": 54.5,
-                  "wetDryHitPct": 90.9,
-                  "rainHoursObserved": 39,
-                  "rainHoursDetected": 34,
-                  "rainHoursForecast": 48,
+                  "count": 12,
+                  "mae": 1.56,
+                  "bias": -0.71,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 91.7,
+                  "rainHoursObserved": 42,
+                  "rainHoursDetected": 37,
+                  "rainHoursForecast": 50,
                   "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 1.025
+                  "cumulativeErrorMm": 1.073
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 1.2,
-                  "bias": -0.19,
-                  "withinTolerancePct": 60,
-                  "wetDryHitPct": 90,
-                  "rainHoursObserved": 34,
+                  "count": 11,
+                  "mae": 1.33,
+                  "bias": -0.41,
+                  "withinTolerancePct": 54.5,
+                  "wetDryHitPct": 90.9,
+                  "rainHoursObserved": 37,
                   "rainHoursDetected": 24,
                   "rainHoursForecast": 50,
                   "rainHoursFalseAlarm": 22,
-                  "cumulativeErrorMm": 0.97
+                  "cumulativeErrorMm": 1.115
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 2.63,
-                  "bias": 0.21,
-                  "withinTolerancePct": 44.4,
-                  "wetDryHitPct": 77.8,
-                  "rainHoursObserved": 18,
+                  "count": 10,
+                  "mae": 2.62,
+                  "bias": -0.06,
+                  "withinTolerancePct": 40,
+                  "wetDryHitPct": 80,
+                  "rainHoursObserved": 21,
                   "rainHoursDetected": 2,
                   "rainHoursForecast": 14,
                   "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 1.594
+                  "cumulativeErrorMm": 1.691
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 1.63,
-                  "bias": -1.63,
-                  "withinTolerancePct": 71.4,
-                  "wetDryHitPct": 85.7,
-                  "rainHoursObserved": 27,
+                  "count": 8,
+                  "mae": 1.69,
+                  "bias": -1.69,
+                  "withinTolerancePct": 62.5,
+                  "wetDryHitPct": 87.5,
+                  "rainHoursObserved": 30,
                   "rainHoursDetected": 14,
                   "rainHoursForecast": 18,
                   "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 1.224
+                  "cumulativeErrorMm": 1.357
                 },
                 "7": {
                   "count": 2,
@@ -521,6 +535,13 @@
                   "count": 1,
                   "mae": 1.81,
                   "bias": -1.81,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.51,
+                  "bias": -1.51,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
@@ -604,28 +625,28 @@
                   "withinTolerancePct": 60
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 1.21,
-                  "bias": -0.1,
-                  "withinTolerancePct": 77.8
+                  "count": 10,
+                  "mae": 1.11,
+                  "bias": -0.11,
+                  "withinTolerancePct": 80
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 0.6,
-                  "bias": -0.17,
+                  "count": 9,
+                  "mae": 0.62,
+                  "bias": -0.24,
                   "withinTolerancePct": 100
                 },
                 "3": {
-                  "count": 7,
-                  "mae": 0.77,
-                  "bias": -0.34,
-                  "withinTolerancePct": 85.7
+                  "count": 8,
+                  "mae": 0.7,
+                  "bias": -0.33,
+                  "withinTolerancePct": 87.5
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.3,
-                  "bias": -0.63,
-                  "withinTolerancePct": 83.3
+                  "count": 7,
+                  "mae": 1.16,
+                  "bias": -0.5,
+                  "withinTolerancePct": 85.7
                 }
               },
               "windSpeed": {
@@ -633,6 +654,13 @@
                   "count": 1,
                   "mae": 0.91,
                   "bias": 0.91,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.33,
+                  "bias": 1.33,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
@@ -644,6 +672,13 @@
                   "bias": 4.98,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 8.97,
+                  "bias": 8.97,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.973
                 }
               }
             }
@@ -799,28 +834,28 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 10,
+                  "count": 11,
                   "mae": 1.07,
-                  "bias": 0.61,
-                  "withinTolerancePct": 90
+                  "bias": 0.65,
+                  "withinTolerancePct": 90.9
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 0.98,
-                  "bias": 0.98,
+                  "count": 10,
+                  "mae": 0.93,
+                  "bias": 0.93,
                   "withinTolerancePct": 100
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.6,
-                  "bias": 1.45,
-                  "withinTolerancePct": 50
+                  "count": 9,
+                  "mae": 1.79,
+                  "bias": 1.66,
+                  "withinTolerancePct": 44.4
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.92,
-                  "bias": 1.25,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.11,
+                  "bias": 1.54,
+                  "withinTolerancePct": 28.6
                 },
                 "7": {
                   "count": 2,
@@ -843,52 +878,52 @@
                   "cumulativeErrorMm": 0.498
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 0.95,
-                  "bias": -0.31,
-                  "withinTolerancePct": 70,
+                  "count": 11,
+                  "mae": 2.05,
+                  "bias": -1.46,
+                  "withinTolerancePct": 63.6,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 32,
-                  "rainHoursDetected": 24,
-                  "rainHoursForecast": 40,
+                  "rainHoursObserved": 37,
+                  "rainHoursDetected": 27,
+                  "rainHoursForecast": 42,
                   "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 0.538
+                  "cumulativeErrorMm": 1.479
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.33,
-                  "bias": -0.19,
-                  "withinTolerancePct": 55.6,
+                  "count": 10,
+                  "mae": 2.61,
+                  "bias": -1.59,
+                  "withinTolerancePct": 50,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 27,
-                  "rainHoursDetected": 17,
-                  "rainHoursForecast": 28,
+                  "rainHoursObserved": 32,
+                  "rainHoursDetected": 20,
+                  "rainHoursForecast": 30,
                   "rainHoursFalseAlarm": 9,
-                  "cumulativeErrorMm": 0.607
+                  "cumulativeErrorMm": 1.732
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.01,
-                  "bias": -0.63,
-                  "withinTolerancePct": 62.5,
-                  "wetDryHitPct": 87.5,
-                  "rainHoursObserved": 14,
+                  "count": 9,
+                  "mae": 2.47,
+                  "bias": -2.14,
+                  "withinTolerancePct": 55.6,
+                  "wetDryHitPct": 88.9,
+                  "rainHoursObserved": 19,
                   "rainHoursDetected": 3,
                   "rainHoursForecast": 4,
                   "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 0.532
+                  "cumulativeErrorMm": 1.799
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.83,
-                  "bias": -1.41,
-                  "withinTolerancePct": 66.7,
-                  "wetDryHitPct": 83.3,
-                  "rainHoursObserved": 20,
+                  "count": 7,
+                  "mae": 3.51,
+                  "bias": -3.15,
+                  "withinTolerancePct": 57.1,
+                  "wetDryHitPct": 85.7,
+                  "rainHoursObserved": 25,
                   "rainHoursDetected": 11,
                   "rainHoursForecast": 12,
                   "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 1.185
+                  "cumulativeErrorMm": 2.688
                 },
                 "7": {
                   "count": 2,
@@ -910,6 +945,13 @@
                   "bias": 0.88,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.11,
+                  "bias": 0.11,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.959
                 }
               }
             }
@@ -1050,28 +1092,28 @@
                   "withinTolerancePct": 50
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.26,
-                  "bias": 0.56,
-                  "withinTolerancePct": 90
+                  "count": 11,
+                  "mae": 1.3,
+                  "bias": 0.66,
+                  "withinTolerancePct": 81.8
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.77,
-                  "bias": 0.72,
-                  "withinTolerancePct": 44.4
+                  "count": 10,
+                  "mae": 1.64,
+                  "bias": 0.7,
+                  "withinTolerancePct": 50
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.16,
-                  "bias": 1.61,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 2.04,
+                  "bias": 1.56,
+                  "withinTolerancePct": 44.4
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 2.55,
-                  "bias": 1.05,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.43,
+                  "bias": 1.14,
+                  "withinTolerancePct": 28.6
                 },
                 "7": {
                   "count": 3,
@@ -1094,52 +1136,52 @@
                   "cumulativeErrorMm": 0.083
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.28,
-                  "bias": 0.86,
-                  "withinTolerancePct": 70,
+                  "count": 11,
+                  "mae": 1.6,
+                  "bias": 0.34,
+                  "withinTolerancePct": 63.6,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 10,
-                  "rainHoursDetected": 8,
-                  "rainHoursForecast": 22,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 11,
+                  "rainHoursForecast": 24,
                   "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 0.588
+                  "cumulativeErrorMm": 0.938
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 0.94,
-                  "bias": 0.32,
-                  "withinTolerancePct": 77.8,
+                  "count": 10,
+                  "mae": 1.25,
+                  "bias": -0.11,
+                  "withinTolerancePct": 70,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 10,
-                  "rainHoursDetected": 6,
-                  "rainHoursForecast": 18,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 9,
+                  "rainHoursForecast": 20,
                   "rainHoursFalseAlarm": 10,
-                  "cumulativeErrorMm": 0.489
+                  "cumulativeErrorMm": 0.832
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.7,
-                  "bias": -0.61,
-                  "withinTolerancePct": 75,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 5,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 0,
-                  "rainHoursFalseAlarm": 0,
-                  "cumulativeErrorMm": 0.281
+                  "count": 9,
+                  "mae": 0.99,
+                  "bias": -0.92,
+                  "withinTolerancePct": 66.7,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 8,
+                  "rainHoursFalseAlarm": 2,
+                  "cumulativeErrorMm": 0.646
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.16,
-                  "bias": 0.16,
-                  "withinTolerancePct": 100,
-                  "wetDryHitPct": 83.3,
-                  "rainHoursObserved": 3,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 0,
-                  "rainHoursFalseAlarm": 0,
-                  "cumulativeErrorMm": 0.118
+                  "count": 7,
+                  "mae": 0.49,
+                  "bias": -0.22,
+                  "withinTolerancePct": 85.7,
+                  "wetDryHitPct": 85.7,
+                  "rainHoursObserved": 8,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 12,
+                  "rainHoursFalseAlarm": 6,
+                  "cumulativeErrorMm": 0.579
                 },
                 "7": {
                   "count": 3,
@@ -1159,6 +1201,13 @@
                   "count": 1,
                   "mae": 0.35,
                   "bias": 0.35,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.62,
+                  "bias": 0.62,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
@@ -1301,28 +1350,28 @@
                   "withinTolerancePct": 50
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 2.28,
-                  "bias": 1.88,
-                  "withinTolerancePct": 33.3
+                  "count": 10,
+                  "mae": 2.16,
+                  "bias": 1.8,
+                  "withinTolerancePct": 40
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 2.3,
-                  "bias": 1.7,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 2.17,
+                  "bias": 1.63,
+                  "withinTolerancePct": 44.4
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.43,
-                  "bias": 1.93,
-                  "withinTolerancePct": 50
+                  "count": 9,
+                  "mae": 2.22,
+                  "bias": 1.78,
+                  "withinTolerancePct": 55.6
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.12,
-                  "bias": 2.15,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.76,
+                  "bias": 1.93,
+                  "withinTolerancePct": 42.9
                 },
                 "7": {
                   "count": 3,
@@ -1345,52 +1394,52 @@
                   "cumulativeErrorMm": 0.342
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 0.68,
-                  "bias": 0.68,
-                  "withinTolerancePct": 77.8,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 16,
-                  "rainHoursFalseAlarm": 16,
-                  "cumulativeErrorMm": 0.329
+                  "count": 10,
+                  "mae": 0.96,
+                  "bias": 0.26,
+                  "withinTolerancePct": 70,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 9,
+                  "rainHoursForecast": 26,
+                  "rainHoursFalseAlarm": 17,
+                  "cumulativeErrorMm": 0.573
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 0.58,
-                  "bias": 0.58,
-                  "withinTolerancePct": 75,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 2,
-                  "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 0.304
+                  "count": 9,
+                  "mae": 0.99,
+                  "bias": 0.04,
+                  "withinTolerancePct": 66.7,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 9,
+                  "rainHoursForecast": 12,
+                  "rainHoursFalseAlarm": 3,
+                  "cumulativeErrorMm": 0.663
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.05,
-                  "bias": 0.05,
-                  "withinTolerancePct": 100,
+                  "count": 9,
+                  "mae": 0.55,
+                  "bias": -0.46,
+                  "withinTolerancePct": 88.9,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 0,
-                  "rainHoursFalseAlarm": 0,
-                  "cumulativeErrorMm": 0.051
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 9,
+                  "rainHoursForecast": 10,
+                  "rainHoursFalseAlarm": 1,
+                  "cumulativeErrorMm": 0.474
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.34,
-                  "bias": 0.34,
-                  "withinTolerancePct": 83.3,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 0,
-                  "rainHoursFalseAlarm": 0,
-                  "cumulativeErrorMm": 0.176
+                  "count": 7,
+                  "mae": 1.17,
+                  "bias": -0.59,
+                  "withinTolerancePct": 71.4,
+                  "wetDryHitPct": 71.4,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 12,
+                  "rainHoursFalseAlarm": 1,
+                  "cumulativeErrorMm": 0.844
                 },
                 "7": {
                   "count": 3,
@@ -1411,6 +1460,13 @@
                   "mae": 0.31,
                   "bias": 0.31,
                   "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.98,
+                  "bias": 0.98,
+                  "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
               }
@@ -1561,28 +1617,28 @@
                   "withinTolerancePct": 66.7
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.81,
+                  "count": 11,
+                  "mae": 1.67,
                   "bias": -0.29,
-                  "withinTolerancePct": 60
+                  "withinTolerancePct": 63.6
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.72,
-                  "bias": -0.68,
-                  "withinTolerancePct": 55.6
+                  "count": 10,
+                  "mae": 1.69,
+                  "bias": -0.75,
+                  "withinTolerancePct": 60
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.39,
-                  "bias": -1.99,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 2.14,
+                  "bias": -1.74,
+                  "withinTolerancePct": 44.4
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.42,
-                  "bias": -2.48,
-                  "withinTolerancePct": 16.7
+                  "count": 7,
+                  "mae": 2.97,
+                  "bias": -2.17,
+                  "withinTolerancePct": 28.6
                 },
                 "7": {
                   "count": 3,
@@ -1605,52 +1661,52 @@
                   "cumulativeErrorMm": 1.566
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.58,
-                  "bias": 1.15,
-                  "withinTolerancePct": 40,
-                  "wetDryHitPct": 70,
-                  "rainHoursObserved": 26,
-                  "rainHoursDetected": 20,
-                  "rainHoursForecast": 50,
-                  "rainHoursFalseAlarm": 22,
-                  "cumulativeErrorMm": 1.709
+                  "count": 11,
+                  "mae": 2.42,
+                  "bias": 2.03,
+                  "withinTolerancePct": 36.4,
+                  "wetDryHitPct": 72.7,
+                  "rainHoursObserved": 31,
+                  "rainHoursDetected": 25,
+                  "rainHoursForecast": 62,
+                  "rainHoursFalseAlarm": 25,
+                  "cumulativeErrorMm": 2.16
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 2.94,
-                  "bias": 1.73,
-                  "withinTolerancePct": 11.1,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 24,
-                  "rainHoursForecast": 62,
-                  "rainHoursFalseAlarm": 29,
-                  "cumulativeErrorMm": 2.594
+                  "count": 10,
+                  "mae": 3.65,
+                  "bias": 2.56,
+                  "withinTolerancePct": 10,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 29,
+                  "rainHoursForecast": 74,
+                  "rainHoursFalseAlarm": 32,
+                  "cumulativeErrorMm": 2.938
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 5.02,
-                  "bias": 0.48,
-                  "withinTolerancePct": 25,
-                  "wetDryHitPct": 87.5,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 24,
-                  "rainHoursForecast": 54,
-                  "rainHoursFalseAlarm": 21,
-                  "cumulativeErrorMm": 3.474
+                  "count": 9,
+                  "mae": 6.06,
+                  "bias": 2.03,
+                  "withinTolerancePct": 22.2,
+                  "wetDryHitPct": 88.9,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 29,
+                  "rainHoursForecast": 66,
+                  "rainHoursFalseAlarm": 24,
+                  "cumulativeErrorMm": 4.288
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 4.18,
-                  "bias": 1.86,
-                  "withinTolerancePct": 33.3,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 10,
-                  "rainHoursForecast": 34,
-                  "rainHoursFalseAlarm": 22,
-                  "cumulativeErrorMm": 2.287
+                  "count": 7,
+                  "mae": 5.66,
+                  "bias": 3.68,
+                  "withinTolerancePct": 28.6,
+                  "wetDryHitPct": 71.4,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 15,
+                  "rainHoursForecast": 46,
+                  "rainHoursFalseAlarm": 25,
+                  "cumulativeErrorMm": 3.49
                 }
               },
               "windSpeed": {
@@ -1660,6 +1716,22 @@
                   "bias": 1.16,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 1.103
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.89,
+                  "bias": 0.89,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 1.439
+                }
+              },
+              "windGust": {
+                "1": {
+                  "count": 1,
+                  "mae": 1.04,
+                  "bias": -1.04,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 3.475
                 }
               }
             }
@@ -1810,28 +1882,28 @@
               "withinTolerancePct": 68.6
             },
             "1": {
-              "count": 59,
-              "mae": 1.51,
-              "bias": 0.78,
-              "withinTolerancePct": 71.2
+              "count": 65,
+              "mae": 1.5,
+              "bias": 0.84,
+              "withinTolerancePct": 70.8
             },
             "2": {
-              "count": 53,
-              "mae": 1.35,
-              "bias": 0.53,
-              "withinTolerancePct": 67.9
+              "count": 59,
+              "mae": 1.31,
+              "bias": 0.56,
+              "withinTolerancePct": 67.8
             },
             "3": {
-              "count": 48,
-              "mae": 1.56,
-              "bias": 0.21,
-              "withinTolerancePct": 64.6
+              "count": 54,
+              "mae": 1.5,
+              "bias": 0.28,
+              "withinTolerancePct": 66.7
             },
             "5": {
-              "count": 37,
-              "mae": 2.08,
-              "bias": -0.13,
-              "withinTolerancePct": 62.2
+              "count": 43,
+              "mae": 1.95,
+              "bias": 0.04,
+              "withinTolerancePct": 62.8
             }
           },
           "precip": {
@@ -1848,52 +1920,52 @@
               "cumulativeErrorMm": 0.517
             },
             "1": {
-              "count": 50,
-              "mae": 1.41,
-              "bias": 0,
-              "withinTolerancePct": 60,
-              "wetDryHitPct": 84,
-              "rainHoursObserved": 107,
-              "rainHoursDetected": 81,
-              "rainHoursForecast": 156,
-              "rainHoursFalseAlarm": 51,
-              "cumulativeErrorMm": 0.844
+              "count": 55,
+              "mae": 1.7,
+              "bias": -0.29,
+              "withinTolerancePct": 54.5,
+              "wetDryHitPct": 85.5,
+              "rainHoursObserved": 135,
+              "rainHoursDetected": 108,
+              "rainHoursForecast": 192,
+              "rainHoursFalseAlarm": 54,
+              "cumulativeErrorMm": 1.135
             },
             "2": {
-              "count": 45,
-              "mae": 1.67,
-              "bias": -0.01,
-              "withinTolerancePct": 55.6,
-              "wetDryHitPct": 80,
-              "rainHoursObserved": 105,
-              "rainHoursDetected": 68,
-              "rainHoursForecast": 125,
-              "rainHoursFalseAlarm": 45,
-              "cumulativeErrorMm": 1.075
+              "count": 50,
+              "mae": 2.09,
+              "bias": -0.38,
+              "withinTolerancePct": 50,
+              "wetDryHitPct": 82,
+              "rainHoursObserved": 133,
+              "rainHoursDetected": 89,
+              "rainHoursForecast": 153,
+              "rainHoursFalseAlarm": 49,
+              "cumulativeErrorMm": 1.479
             },
             "3": {
-              "count": 41,
-              "mae": 1.97,
-              "bias": 0.21,
-              "withinTolerancePct": 53.7,
-              "wetDryHitPct": 68.3,
-              "rainHoursObserved": 71,
-              "rainHoursDetected": 40,
-              "rainHoursForecast": 103,
-              "rainHoursFalseAlarm": 51,
-              "cumulativeErrorMm": 1.249
+              "count": 46,
+              "mae": 2.48,
+              "bias": -0.18,
+              "withinTolerancePct": 47.8,
+              "wetDryHitPct": 71.7,
+              "rainHoursObserved": 99,
+              "rainHoursDetected": 61,
+              "rainHoursForecast": 136,
+              "rainHoursFalseAlarm": 58,
+              "cumulativeErrorMm": 1.74
             },
             "5": {
-              "count": 31,
-              "mae": 2.44,
-              "bias": 0.36,
-              "withinTolerancePct": 54.8,
-              "wetDryHitPct": 61.3,
-              "rainHoursObserved": 64,
-              "rainHoursDetected": 43,
-              "rainHoursForecast": 98,
-              "rainHoursFalseAlarm": 46,
-              "cumulativeErrorMm": 1.477
+              "count": 36,
+              "mae": 3.44,
+              "bias": 0.27,
+              "withinTolerancePct": 47.2,
+              "wetDryHitPct": 66.7,
+              "rainHoursObserved": 92,
+              "rainHoursDetected": 61,
+              "rainHoursForecast": 131,
+              "rainHoursFalseAlarm": 56,
+              "cumulativeErrorMm": 2.307
             }
           },
           "windSpeed": {
@@ -1903,6 +1975,13 @@
               "bias": 0.39,
               "withinTolerancePct": 100,
               "windToleranceMs": 0.929
+            },
+            "1": {
+              "count": 6,
+              "mae": 0.48,
+              "bias": 0.41,
+              "withinTolerancePct": 83.3,
+              "windToleranceMs": 0.996
             }
           },
           "windGust": {
@@ -1912,6 +1991,13 @@
               "bias": 4.19,
               "withinTolerancePct": 0,
               "windToleranceMs": 0.894
+            },
+            "1": {
+              "count": 2,
+              "mae": 3.51,
+              "bias": 3.51,
+              "withinTolerancePct": 50,
+              "windToleranceMs": 2.224
             }
           }
         }
@@ -2052,28 +2138,28 @@
                   "withinTolerancePct": 100
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.08,
-                  "bias": 0.12,
-                  "withinTolerancePct": 72.7
+                  "count": 12,
+                  "mae": 1.11,
+                  "bias": 0.23,
+                  "withinTolerancePct": 75
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 0.94,
-                  "bias": 0,
-                  "withinTolerancePct": 80
+                  "count": 11,
+                  "mae": 0.91,
+                  "bias": 0.05,
+                  "withinTolerancePct": 81.8
                 },
                 "3": {
-                  "count": 9,
+                  "count": 10,
                   "mae": 1.12,
-                  "bias": -0.59,
-                  "withinTolerancePct": 88.9
+                  "bias": -0.42,
+                  "withinTolerancePct": 90
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 1.53,
-                  "bias": -0.93,
-                  "withinTolerancePct": 71.4
+                  "count": 8,
+                  "mae": 1.6,
+                  "bias": -0.55,
+                  "withinTolerancePct": 62.5
                 }
               },
               "precip": {
@@ -2090,52 +2176,52 @@
                   "cumulativeErrorMm": 0.755
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.51,
-                  "bias": -0.61,
-                  "withinTolerancePct": 45.5,
-                  "wetDryHitPct": 72.7,
-                  "rainHoursObserved": 39,
-                  "rainHoursDetected": 26,
-                  "rainHoursForecast": 49,
+                  "count": 12,
+                  "mae": 1.55,
+                  "bias": -0.73,
+                  "withinTolerancePct": 41.7,
+                  "wetDryHitPct": 75,
+                  "rainHoursObserved": 42,
+                  "rainHoursDetected": 29,
+                  "rainHoursForecast": 53,
                   "rainHoursFalseAlarm": 16,
-                  "cumulativeErrorMm": 1.176
+                  "cumulativeErrorMm": 1.233
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 1.48,
-                  "bias": -0.2,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 80,
-                  "rainHoursObserved": 34,
+                  "count": 11,
+                  "mae": 1.59,
+                  "bias": -0.43,
+                  "withinTolerancePct": 45.5,
+                  "wetDryHitPct": 81.8,
+                  "rainHoursObserved": 37,
                   "rainHoursDetected": 23,
                   "rainHoursForecast": 33,
                   "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 0.834
+                  "cumulativeErrorMm": 0.994
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 2.4,
-                  "bias": 0.89,
-                  "withinTolerancePct": 55.6,
-                  "wetDryHitPct": 55.6,
-                  "rainHoursObserved": 18,
+                  "count": 10,
+                  "mae": 2.44,
+                  "bias": 0.52,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 21,
                   "rainHoursDetected": 8,
                   "rainHoursForecast": 29,
                   "rainHoursFalseAlarm": 17,
-                  "cumulativeErrorMm": 1.516
+                  "cumulativeErrorMm": 1.637
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 2.09,
-                  "bias": -0.42,
-                  "withinTolerancePct": 42.9,
-                  "wetDryHitPct": 57.1,
-                  "rainHoursObserved": 27,
+                  "count": 8,
+                  "mae": 2.1,
+                  "bias": -0.64,
+                  "withinTolerancePct": 37.5,
+                  "wetDryHitPct": 62.5,
+                  "rainHoursObserved": 30,
                   "rainHoursDetected": 23,
                   "rainHoursForecast": 34,
                   "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 1.602
+                  "cumulativeErrorMm": 1.686
                 }
               },
               "windSpeed": {
@@ -2143,6 +2229,13 @@
                   "count": 1,
                   "mae": 0.33,
                   "bias": -0.33,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.22,
+                  "bias": -0.22,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
@@ -2226,28 +2319,28 @@
                   "withinTolerancePct": 60
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 1.21,
-                  "bias": 0.03,
-                  "withinTolerancePct": 77.8
+                  "count": 10,
+                  "mae": 1.12,
+                  "bias": 0.06,
+                  "withinTolerancePct": 80
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 0.54,
-                  "bias": 0.11,
-                  "withinTolerancePct": 87.5
+                  "count": 9,
+                  "mae": 0.5,
+                  "bias": 0.08,
+                  "withinTolerancePct": 88.9
                 },
                 "3": {
-                  "count": 7,
-                  "mae": 0.83,
-                  "bias": -0.6,
-                  "withinTolerancePct": 85.7
+                  "count": 8,
+                  "mae": 0.81,
+                  "bias": -0.61,
+                  "withinTolerancePct": 87.5
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.3,
-                  "bias": -0.53,
-                  "withinTolerancePct": 83.3
+                  "count": 7,
+                  "mae": 1.16,
+                  "bias": -0.41,
+                  "withinTolerancePct": 85.7
                 }
               },
               "windSpeed": {
@@ -2255,6 +2348,13 @@
                   "count": 1,
                   "mae": 0.7,
                   "bias": 0.7,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.84,
+                  "bias": 0.84,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
@@ -2266,6 +2366,13 @@
                   "bias": 4.19,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 6.61,
+                  "bias": 6.61,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.973
                 }
               }
             }
@@ -2421,28 +2528,28 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.02,
-                  "bias": 0.6,
-                  "withinTolerancePct": 90
+                  "count": 11,
+                  "mae": 1.04,
+                  "bias": 0.65,
+                  "withinTolerancePct": 90.9
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 0.69,
-                  "bias": 0.36,
+                  "count": 10,
+                  "mae": 0.67,
+                  "bias": 0.37,
                   "withinTolerancePct": 100
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.79,
-                  "bias": 0.06,
+                  "count": 9,
+                  "mae": 0.81,
+                  "bias": 0.17,
                   "withinTolerancePct": 100
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.2,
-                  "bias": -0.3,
-                  "withinTolerancePct": 83.3
+                  "count": 7,
+                  "mae": 1.27,
+                  "bias": -0.01,
+                  "withinTolerancePct": 71.4
                 }
               },
               "precip": {
@@ -2459,52 +2566,52 @@
                   "cumulativeErrorMm": 0.666
                 },
                 "1": {
+                  "count": 11,
+                  "mae": 2.95,
+                  "bias": -0.77,
+                  "withinTolerancePct": 45.5,
+                  "wetDryHitPct": 100,
+                  "rainHoursObserved": 37,
+                  "rainHoursDetected": 28,
+                  "rainHoursForecast": 50,
+                  "rainHoursFalseAlarm": 14,
+                  "cumulativeErrorMm": 1.92
+                },
+                "2": {
                   "count": 10,
-                  "mae": 2.06,
-                  "bias": 0.33,
+                  "mae": 3.45,
+                  "bias": -2.75,
                   "withinTolerancePct": 50,
                   "wetDryHitPct": 100,
                   "rainHoursObserved": 32,
-                  "rainHoursDetected": 24,
-                  "rainHoursForecast": 46,
-                  "rainHoursFalseAlarm": 14,
-                  "cumulativeErrorMm": 1.154
-                },
-                "2": {
-                  "count": 9,
-                  "mae": 2.39,
-                  "bias": -1.61,
-                  "withinTolerancePct": 55.6,
-                  "wetDryHitPct": 100,
-                  "rainHoursObserved": 27,
-                  "rainHoursDetected": 13,
-                  "rainHoursForecast": 15,
+                  "rainHoursDetected": 17,
+                  "rainHoursForecast": 19,
                   "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 1.25
+                  "cumulativeErrorMm": 2.212
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.62,
-                  "bias": -0.08,
-                  "withinTolerancePct": 37.5,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 5,
-                  "rainHoursForecast": 18,
+                  "count": 9,
+                  "mae": 2.96,
+                  "bias": -1.59,
+                  "withinTolerancePct": 33.3,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 8,
+                  "rainHoursForecast": 21,
                   "rainHoursFalseAlarm": 10,
-                  "cumulativeErrorMm": 0.83
+                  "cumulativeErrorMm": 2.012
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.06,
-                  "bias": -2.11,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 20,
+                  "count": 7,
+                  "mae": 4.61,
+                  "bias": -3.8,
+                  "withinTolerancePct": 42.9,
+                  "wetDryHitPct": 71.4,
+                  "rainHoursObserved": 25,
                   "rainHoursDetected": 8,
                   "rainHoursForecast": 11,
                   "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 1.716
+                  "cumulativeErrorMm": 3.172
                 }
               },
               "windSpeed": {
@@ -2514,6 +2621,13 @@
                   "bias": 0.78,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.23,
+                  "bias": 0.23,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.959
                 }
               }
             }
@@ -2654,28 +2768,28 @@
                   "withinTolerancePct": 50
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.58,
-                  "bias": 1.38,
-                  "withinTolerancePct": 70
+                  "count": 11,
+                  "mae": 1.68,
+                  "bias": 1.5,
+                  "withinTolerancePct": 63.6
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 2.04,
-                  "bias": 1.38,
-                  "withinTolerancePct": 44.4
+                  "count": 10,
+                  "mae": 2.06,
+                  "bias": 1.46,
+                  "withinTolerancePct": 40
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.33,
-                  "bias": 1.75,
-                  "withinTolerancePct": 12.5
+                  "count": 9,
+                  "mae": 2.26,
+                  "bias": 1.74,
+                  "withinTolerancePct": 11.1
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 2.47,
-                  "bias": 1.23,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.33,
+                  "bias": 1.27,
+                  "withinTolerancePct": 42.9
                 }
               },
               "precip": {
@@ -2692,52 +2806,52 @@
                   "cumulativeErrorMm": 0.101
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 0.45,
-                  "bias": -0.11,
-                  "withinTolerancePct": 90,
+                  "count": 11,
+                  "mae": 0.65,
+                  "bias": -0.34,
+                  "withinTolerancePct": 81.8,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 10,
-                  "rainHoursDetected": 5,
-                  "rainHoursForecast": 8,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 14,
                   "rainHoursFalseAlarm": 1,
-                  "cumulativeErrorMm": 0.13
+                  "cumulativeErrorMm": 0.352
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 0.76,
-                  "bias": -0.06,
-                  "withinTolerancePct": 77.8,
-                  "wetDryHitPct": 88.9,
-                  "rainHoursObserved": 10,
-                  "rainHoursDetected": 6,
-                  "rainHoursForecast": 11,
+                  "count": 10,
+                  "mae": 1.06,
+                  "bias": -0.43,
+                  "withinTolerancePct": 70,
+                  "wetDryHitPct": 90,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 14,
                   "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 0.311
+                  "cumulativeErrorMm": 0.673
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.8,
-                  "bias": -0.31,
-                  "withinTolerancePct": 62.5,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 5,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 0,
-                  "rainHoursFalseAlarm": 0,
-                  "cumulativeErrorMm": 0.322
+                  "count": 9,
+                  "mae": 1.04,
+                  "bias": -0.6,
+                  "withinTolerancePct": 55.6,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 9,
+                  "rainHoursFalseAlarm": 3,
+                  "cumulativeErrorMm": 0.665
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.65,
-                  "bias": 0.65,
-                  "withinTolerancePct": 66.7,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 3,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 4,
-                  "rainHoursFalseAlarm": 4,
-                  "cumulativeErrorMm": 0.445
+                  "count": 7,
+                  "mae": 0.86,
+                  "bias": 0.25,
+                  "withinTolerancePct": 57.1,
+                  "wetDryHitPct": 71.4,
+                  "rainHoursObserved": 8,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 16,
+                  "rainHoursFalseAlarm": 10,
+                  "cumulativeErrorMm": 0.848
                 }
               },
               "windSpeed": {
@@ -2745,6 +2859,13 @@
                   "count": 1,
                   "mae": 0.28,
                   "bias": 0.28,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.52,
+                  "bias": 0.52,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
@@ -2887,28 +3008,28 @@
                   "withinTolerancePct": 33.3
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 2.71,
+                  "count": 10,
+                  "mae": 2.7,
                   "bias": 2.64,
-                  "withinTolerancePct": 44.4
+                  "withinTolerancePct": 40
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 2.28,
-                  "bias": 1.95,
-                  "withinTolerancePct": 50
+                  "count": 9,
+                  "mae": 2.26,
+                  "bias": 1.97,
+                  "withinTolerancePct": 44.4
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.4,
-                  "bias": 2.05,
-                  "withinTolerancePct": 50
+                  "count": 9,
+                  "mae": 2.29,
+                  "bias": 1.98,
+                  "withinTolerancePct": 55.6
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.08,
-                  "bias": 2.38,
-                  "withinTolerancePct": 50
+                  "count": 7,
+                  "mae": 2.77,
+                  "bias": 2.17,
+                  "withinTolerancePct": 57.1
                 }
               },
               "precip": {
@@ -2925,52 +3046,52 @@
                   "cumulativeErrorMm": 0.169
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 0.85,
-                  "bias": 0.85,
-                  "withinTolerancePct": 77.8,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 8,
-                  "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 0.534
+                  "count": 10,
+                  "mae": 1.06,
+                  "bias": 0.47,
+                  "withinTolerancePct": 70,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 19,
+                  "rainHoursFalseAlarm": 9,
+                  "cumulativeErrorMm": 0.748
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 0.78,
-                  "bias": 0.78,
-                  "withinTolerancePct": 75,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 10,
-                  "rainHoursFalseAlarm": 10,
-                  "cumulativeErrorMm": 0.449
+                  "count": 9,
+                  "mae": 1.17,
+                  "bias": 0.22,
+                  "withinTolerancePct": 66.7,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 8,
+                  "rainHoursForecast": 19,
+                  "rainHoursFalseAlarm": 11,
+                  "cumulativeErrorMm": 0.878
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.52,
-                  "bias": 0.52,
-                  "withinTolerancePct": 87.5,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 6,
-                  "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 0.336
+                  "count": 9,
+                  "mae": 1.07,
+                  "bias": -0.15,
+                  "withinTolerancePct": 77.8,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 8,
+                  "rainHoursForecast": 15,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 0.832
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.23,
-                  "bias": 1.23,
-                  "withinTolerancePct": 66.7,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 13,
-                  "rainHoursFalseAlarm": 13,
-                  "cumulativeErrorMm": 0.728
+                  "count": 7,
+                  "mae": 2,
+                  "bias": 0.12,
+                  "withinTolerancePct": 57.1,
+                  "wetDryHitPct": 57.1,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 8,
+                  "rainHoursForecast": 22,
+                  "rainHoursFalseAlarm": 14,
+                  "cumulativeErrorMm": 1.366
                 }
               },
               "windSpeed": {
@@ -2979,6 +3100,13 @@
                   "mae": 0.15,
                   "bias": 0.15,
                   "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.9,
+                  "bias": 0.9,
+                  "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
               }
@@ -3129,28 +3257,28 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.57,
-                  "bias": 0.07,
-                  "withinTolerancePct": 70
+                  "count": 11,
+                  "mae": 1.46,
+                  "bias": 0.1,
+                  "withinTolerancePct": 72.7
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.68,
-                  "bias": -0.43,
-                  "withinTolerancePct": 44.4
+                  "count": 10,
+                  "mae": 1.52,
+                  "bias": -0.4,
+                  "withinTolerancePct": 50
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.84,
-                  "bias": -1.41,
-                  "withinTolerancePct": 50
+                  "count": 9,
+                  "mae": 1.7,
+                  "bias": -1.19,
+                  "withinTolerancePct": 55.6
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.02,
-                  "bias": -2.48,
-                  "withinTolerancePct": 50
+                  "count": 7,
+                  "mae": 2.6,
+                  "bias": -2.11,
+                  "withinTolerancePct": 57.1
                 }
               },
               "precip": {
@@ -3167,52 +3295,52 @@
                   "cumulativeErrorMm": 0.896
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 2.11,
-                  "bias": -0.34,
-                  "withinTolerancePct": 40,
-                  "wetDryHitPct": 80,
-                  "rainHoursObserved": 26,
-                  "rainHoursDetected": 26,
-                  "rainHoursForecast": 45,
-                  "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 1.163
+                  "count": 11,
+                  "mae": 2.25,
+                  "bias": 0.03,
+                  "withinTolerancePct": 36.4,
+                  "wetDryHitPct": 81.8,
+                  "rainHoursObserved": 31,
+                  "rainHoursDetected": 31,
+                  "rainHoursForecast": 56,
+                  "rainHoursFalseAlarm": 14,
+                  "cumulativeErrorMm": 1.376
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 2.86,
-                  "bias": 1.15,
-                  "withinTolerancePct": 22.2,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 26,
-                  "rainHoursForecast": 56,
-                  "rainHoursFalseAlarm": 21,
-                  "cumulativeErrorMm": 2.487
+                  "count": 10,
+                  "mae": 3.11,
+                  "bias": 1.57,
+                  "withinTolerancePct": 20,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 31,
+                  "rainHoursForecast": 68,
+                  "rainHoursFalseAlarm": 24,
+                  "cumulativeErrorMm": 2.627
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 4.45,
-                  "bias": -0.05,
-                  "withinTolerancePct": 25,
-                  "wetDryHitPct": 87.5,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 27,
-                  "rainHoursForecast": 50,
-                  "rainHoursFalseAlarm": 18,
-                  "cumulativeErrorMm": 3.207
+                  "count": 9,
+                  "mae": 4.87,
+                  "bias": 0.87,
+                  "withinTolerancePct": 22.2,
+                  "wetDryHitPct": 88.9,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 32,
+                  "rainHoursForecast": 62,
+                  "rainHoursFalseAlarm": 21,
+                  "cumulativeErrorMm": 3.565
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 5.22,
-                  "bias": 2.58,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 12,
-                  "rainHoursForecast": 36,
-                  "rainHoursFalseAlarm": 21,
-                  "cumulativeErrorMm": 2.872
+                  "count": 7,
+                  "mae": 7.79,
+                  "bias": 5.53,
+                  "withinTolerancePct": 42.9,
+                  "wetDryHitPct": 71.4,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 17,
+                  "rainHoursForecast": 48,
+                  "rainHoursFalseAlarm": 24,
+                  "cumulativeErrorMm": 4.551
                 }
               },
               "windSpeed": {
@@ -3222,6 +3350,22 @@
                   "bias": 0.75,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 1.103
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.18,
+                  "bias": 0.18,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 1.439
+                }
+              },
+              "windGust": {
+                "1": {
+                  "count": 1,
+                  "mae": 0.41,
+                  "bias": 0.41,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 3.475
                 }
               }
             }
@@ -3372,34 +3516,34 @@
               "withinTolerancePct": 54.3
             },
             "1": {
-              "count": 59,
-              "mae": 2.04,
-              "bias": -0.69,
-              "withinTolerancePct": 47.5
+              "count": 65,
+              "mae": 1.95,
+              "bias": -0.66,
+              "withinTolerancePct": 50.8
             },
             "2": {
-              "count": 53,
-              "mae": 2.34,
-              "bias": -1.42,
-              "withinTolerancePct": 49.1
+              "count": 59,
+              "mae": 2.22,
+              "bias": -1.34,
+              "withinTolerancePct": 50.8
             },
             "3": {
-              "count": 48,
-              "mae": 2.96,
-              "bias": -2.12,
-              "withinTolerancePct": 39.6
+              "count": 54,
+              "mae": 2.83,
+              "bias": -2.09,
+              "withinTolerancePct": 42.6
             },
             "5": {
-              "count": 37,
-              "mae": 3.75,
-              "bias": -2.8,
-              "withinTolerancePct": 27
+              "count": 43,
+              "mae": 3.6,
+              "bias": -2.75,
+              "withinTolerancePct": 30.2
             },
             "7": {
-              "count": 24,
-              "mae": 3.42,
-              "bias": -2.79,
-              "withinTolerancePct": 20.8
+              "count": 30,
+              "mae": 3.54,
+              "bias": -3.04,
+              "withinTolerancePct": 20
             }
           },
           "precip": {
@@ -3416,64 +3560,64 @@
               "cumulativeErrorMm": 0.887
             },
             "1": {
-              "count": 50,
-              "mae": 2.17,
-              "bias": 0.53,
-              "withinTolerancePct": 56,
-              "wetDryHitPct": 78,
-              "rainHoursObserved": 107,
-              "rainHoursDetected": 76,
-              "rainHoursForecast": 121,
-              "rainHoursFalseAlarm": 43,
-              "cumulativeErrorMm": 0.997
+              "count": 55,
+              "mae": 2.6,
+              "bias": 0.17,
+              "withinTolerancePct": 50.9,
+              "wetDryHitPct": 78.2,
+              "rainHoursObserved": 135,
+              "rainHoursDetected": 89,
+              "rainHoursForecast": 136,
+              "rainHoursFalseAlarm": 48,
+              "cumulativeErrorMm": 1.381
             },
             "2": {
-              "count": 45,
-              "mae": 1.97,
-              "bias": 0.42,
-              "withinTolerancePct": 55.6,
-              "wetDryHitPct": 68.9,
-              "rainHoursObserved": 105,
-              "rainHoursDetected": 64,
-              "rainHoursForecast": 90,
-              "rainHoursFalseAlarm": 18,
-              "cumulativeErrorMm": 1.116
+              "count": 50,
+              "mae": 2.29,
+              "bias": 0.23,
+              "withinTolerancePct": 52,
+              "wetDryHitPct": 72,
+              "rainHoursObserved": 133,
+              "rainHoursDetected": 87,
+              "rainHoursForecast": 125,
+              "rainHoursFalseAlarm": 27,
+              "cumulativeErrorMm": 1.384
             },
             "3": {
-              "count": 41,
-              "mae": 2.23,
-              "bias": -0.25,
-              "withinTolerancePct": 53.7,
-              "wetDryHitPct": 68.3,
-              "rainHoursObserved": 71,
-              "rainHoursDetected": 29,
-              "rainHoursForecast": 61,
-              "rainHoursFalseAlarm": 27,
-              "cumulativeErrorMm": 1.321
+              "count": 46,
+              "mae": 2.43,
+              "bias": -0.38,
+              "withinTolerancePct": 50,
+              "wetDryHitPct": 71.7,
+              "rainHoursObserved": 99,
+              "rainHoursDetected": 53,
+              "rainHoursForecast": 95,
+              "rainHoursFalseAlarm": 35,
+              "cumulativeErrorMm": 1.498
             },
             "5": {
-              "count": 31,
-              "mae": 1.77,
-              "bias": 0.16,
-              "withinTolerancePct": 64.5,
-              "wetDryHitPct": 67.7,
-              "rainHoursObserved": 64,
-              "rainHoursDetected": 31,
-              "rainHoursForecast": 56,
-              "rainHoursFalseAlarm": 23,
-              "cumulativeErrorMm": 1.117
+              "count": 36,
+              "mae": 2.2,
+              "bias": -0.26,
+              "withinTolerancePct": 61.1,
+              "wetDryHitPct": 72.2,
+              "rainHoursObserved": 92,
+              "rainHoursDetected": 48,
+              "rainHoursForecast": 98,
+              "rainHoursFalseAlarm": 44,
+              "cumulativeErrorMm": 1.705
             },
             "7": {
-              "count": 21,
-              "mae": 3.49,
-              "bias": -1.54,
-              "withinTolerancePct": 38.1,
-              "wetDryHitPct": 42.9,
-              "rainHoursObserved": 57,
-              "rainHoursDetected": 11,
-              "rainHoursForecast": 45,
-              "rainHoursFalseAlarm": 32,
-              "cumulativeErrorMm": 1.941
+              "count": 26,
+              "mae": 3.95,
+              "bias": -1.88,
+              "withinTolerancePct": 38.5,
+              "wetDryHitPct": 53.8,
+              "rainHoursObserved": 85,
+              "rainHoursDetected": 25,
+              "rainHoursForecast": 82,
+              "rainHoursFalseAlarm": 51,
+              "cumulativeErrorMm": 2.675
             }
           },
           "windSpeed": {
@@ -3483,6 +3627,13 @@
               "bias": 0.36,
               "withinTolerancePct": 0,
               "windToleranceMs": 0.929
+            },
+            "1": {
+              "count": 6,
+              "mae": 1.01,
+              "bias": 0.75,
+              "withinTolerancePct": 50,
+              "windToleranceMs": 0.996
             }
           },
           "windGust": {
@@ -3492,6 +3643,13 @@
               "bias": 2.88,
               "withinTolerancePct": 0,
               "windToleranceMs": 0.894
+            },
+            "1": {
+              "count": 2,
+              "mae": 2.01,
+              "bias": 2.01,
+              "withinTolerancePct": 100,
+              "windToleranceMs": 2.224
             }
           }
         }
@@ -3632,34 +3790,34 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.95,
-                  "bias": -1.93,
-                  "withinTolerancePct": 36.4
+                  "count": 12,
+                  "mae": 1.82,
+                  "bias": -1.8,
+                  "withinTolerancePct": 41.7
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 2.1,
-                  "bias": -1.06,
-                  "withinTolerancePct": 60
+                  "count": 11,
+                  "mae": 1.92,
+                  "bias": -0.97,
+                  "withinTolerancePct": 63.6
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 2.36,
-                  "bias": -2.29,
-                  "withinTolerancePct": 66.7
+                  "count": 10,
+                  "mae": 2.19,
+                  "bias": -2.13,
+                  "withinTolerancePct": 70
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 2.46,
-                  "bias": -2.4,
-                  "withinTolerancePct": 57.1
+                  "count": 8,
+                  "mae": 2.24,
+                  "bias": -2.19,
+                  "withinTolerancePct": 62.5
                 },
                 "7": {
-                  "count": 5,
-                  "mae": 3.28,
-                  "bias": -3.28,
-                  "withinTolerancePct": 20
+                  "count": 6,
+                  "mae": 3.27,
+                  "bias": -3.27,
+                  "withinTolerancePct": 16.7
                 }
               },
               "precip": {
@@ -3676,64 +3834,64 @@
                   "cumulativeErrorMm": 0.696
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 2.25,
-                  "bias": 0.23,
-                  "withinTolerancePct": 54.5,
-                  "wetDryHitPct": 72.7,
-                  "rainHoursObserved": 39,
+                  "count": 12,
+                  "mae": 2.21,
+                  "bias": 0.06,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 75,
+                  "rainHoursObserved": 42,
                   "rainHoursDetected": 35,
-                  "rainHoursForecast": 43,
-                  "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 1.421
+                  "rainHoursForecast": 46,
+                  "rainHoursFalseAlarm": 15,
+                  "cumulativeErrorMm": 1.511
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 2,
-                  "bias": 0.58,
-                  "withinTolerancePct": 60,
-                  "wetDryHitPct": 70,
-                  "rainHoursObserved": 34,
+                  "count": 11,
+                  "mae": 2.05,
+                  "bias": 0.29,
+                  "withinTolerancePct": 54.5,
+                  "wetDryHitPct": 72.7,
+                  "rainHoursObserved": 37,
                   "rainHoursDetected": 23,
-                  "rainHoursForecast": 25,
-                  "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 1.715
+                  "rainHoursForecast": 26,
+                  "rainHoursFalseAlarm": 3,
+                  "cumulativeErrorMm": 1.793
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 2.3,
-                  "bias": 1.21,
-                  "withinTolerancePct": 44.4,
-                  "wetDryHitPct": 55.6,
-                  "rainHoursObserved": 18,
-                  "rainHoursDetected": 11,
-                  "rainHoursForecast": 24,
-                  "rainHoursFalseAlarm": 13,
-                  "cumulativeErrorMm": 1.721
+                  "count": 10,
+                  "mae": 2.2,
+                  "bias": 1.22,
+                  "withinTolerancePct": 40,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 21,
+                  "rainHoursDetected": 14,
+                  "rainHoursForecast": 28,
+                  "rainHoursFalseAlarm": 14,
+                  "cumulativeErrorMm": 1.649
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 2.47,
-                  "bias": 1.33,
-                  "withinTolerancePct": 57.1,
-                  "wetDryHitPct": 85.7,
-                  "rainHoursObserved": 27,
+                  "count": 8,
+                  "mae": 2.23,
+                  "bias": 1.24,
+                  "withinTolerancePct": 62.5,
+                  "wetDryHitPct": 87.5,
+                  "rainHoursObserved": 30,
                   "rainHoursDetected": 14,
-                  "rainHoursForecast": 18,
-                  "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 1.716
+                  "rainHoursForecast": 25,
+                  "rainHoursFalseAlarm": 10,
+                  "cumulativeErrorMm": 1.686
                 },
                 "7": {
-                  "count": 5,
-                  "mae": 4.14,
-                  "bias": -3.78,
-                  "withinTolerancePct": 40,
-                  "wetDryHitPct": 20,
-                  "rainHoursObserved": 28,
+                  "count": 6,
+                  "mae": 3.58,
+                  "bias": -3.28,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 33.3,
+                  "rainHoursObserved": 31,
                   "rainHoursDetected": 2,
-                  "rainHoursForecast": 4,
-                  "rainHoursFalseAlarm": 1,
-                  "cumulativeErrorMm": 2.445
+                  "rainHoursForecast": 10,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 2.373
                 }
               },
               "windSpeed": {
@@ -3742,6 +3900,13 @@
                   "mae": 1.76,
                   "bias": -1.75,
                   "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.79,
+                  "bias": -0.79,
+                  "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
               }
@@ -3824,33 +3989,33 @@
                   "withinTolerancePct": 40
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 2.2,
-                  "bias": -1.96,
-                  "withinTolerancePct": 44.4
+                  "count": 10,
+                  "mae": 2.29,
+                  "bias": -2.07,
+                  "withinTolerancePct": 40
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 2.85,
-                  "bias": -2.72,
-                  "withinTolerancePct": 25
+                  "count": 9,
+                  "mae": 2.84,
+                  "bias": -2.73,
+                  "withinTolerancePct": 22.2
                 },
                 "3": {
-                  "count": 7,
-                  "mae": 3.81,
-                  "bias": -3.24,
+                  "count": 8,
+                  "mae": 3.91,
+                  "bias": -3.41,
                   "withinTolerancePct": 0
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 5.48,
-                  "bias": -5.48,
+                  "count": 7,
+                  "mae": 5.14,
+                  "bias": -5.14,
                   "withinTolerancePct": 0
                 },
                 "7": {
-                  "count": 3,
-                  "mae": 5.27,
-                  "bias": -5.27,
+                  "count": 4,
+                  "mae": 5.4,
+                  "bias": -5.4,
                   "withinTolerancePct": 0
                 }
               },
@@ -3861,6 +4026,13 @@
                   "bias": 1.21,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.56,
+                  "bias": 0.56,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
                 }
               },
               "windGust": {
@@ -3870,6 +4042,13 @@
                   "bias": 2.88,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.91,
+                  "bias": 0.91,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.973
                 }
               }
             }
@@ -4025,33 +4204,33 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.28,
-                  "bias": -1.04,
-                  "withinTolerancePct": 80
+                  "count": 11,
+                  "mae": 1.21,
+                  "bias": -0.99,
+                  "withinTolerancePct": 81.8
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.77,
-                  "bias": -1.59,
-                  "withinTolerancePct": 55.6
+                  "count": 10,
+                  "mae": 1.67,
+                  "bias": -1.51,
+                  "withinTolerancePct": 60
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 3.16,
-                  "bias": -3.04,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 2.94,
+                  "bias": -2.83,
+                  "withinTolerancePct": 44.4
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.32,
-                  "bias": -3.32,
-                  "withinTolerancePct": 50
+                  "count": 7,
+                  "mae": 3.07,
+                  "bias": -3.07,
+                  "withinTolerancePct": 57.1
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 4.35,
-                  "bias": -4.35,
+                  "count": 5,
+                  "mae": 4.5,
+                  "bias": -4.5,
                   "withinTolerancePct": 0
                 }
               },
@@ -4069,64 +4248,64 @@
                   "cumulativeErrorMm": 0.768
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.9,
-                  "bias": -0.24,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 90,
-                  "rainHoursObserved": 32,
-                  "rainHoursDetected": 20,
-                  "rainHoursForecast": 30,
-                  "rainHoursFalseAlarm": 7,
-                  "cumulativeErrorMm": 0.805
+                  "count": 11,
+                  "mae": 2.82,
+                  "bias": -1.31,
+                  "withinTolerancePct": 45.5,
+                  "wetDryHitPct": 90.9,
+                  "rainHoursObserved": 37,
+                  "rainHoursDetected": 23,
+                  "rainHoursForecast": 33,
+                  "rainHoursFalseAlarm": 9,
+                  "cumulativeErrorMm": 1.699
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.21,
-                  "bias": -0.14,
-                  "withinTolerancePct": 55.6,
-                  "wetDryHitPct": 77.8,
-                  "rainHoursObserved": 27,
-                  "rainHoursDetected": 16,
-                  "rainHoursForecast": 20,
-                  "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 0.842
+                  "count": 10,
+                  "mae": 2.5,
+                  "bias": -1.54,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 80,
+                  "rainHoursObserved": 32,
+                  "rainHoursDetected": 19,
+                  "rainHoursForecast": 22,
+                  "rainHoursFalseAlarm": 3,
+                  "cumulativeErrorMm": 1.943
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.49,
-                  "bias": 0.59,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 5,
-                  "rainHoursForecast": 13,
-                  "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 0.807
+                  "count": 9,
+                  "mae": 2.36,
+                  "bias": -0.51,
+                  "withinTolerancePct": 44.4,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 9,
+                  "rainHoursForecast": 18,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 1.642
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.12,
-                  "bias": 1.05,
-                  "withinTolerancePct": 83.3,
+                  "count": 7,
+                  "mae": 2.67,
+                  "bias": -0.81,
+                  "withinTolerancePct": 71.4,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 20,
-                  "rainHoursDetected": 15,
-                  "rainHoursForecast": 23,
-                  "rainHoursFalseAlarm": 7,
-                  "cumulativeErrorMm": 1.298
+                  "rainHoursObserved": 25,
+                  "rainHoursDetected": 17,
+                  "rainHoursForecast": 29,
+                  "rainHoursFalseAlarm": 11,
+                  "cumulativeErrorMm": 2.741
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 1.95,
-                  "bias": -1,
-                  "withinTolerancePct": 25,
-                  "wetDryHitPct": 25,
-                  "rainHoursObserved": 11,
-                  "rainHoursDetected": 2,
-                  "rainHoursForecast": 7,
-                  "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 0.883
+                  "count": 5,
+                  "mae": 4.18,
+                  "bias": -3.42,
+                  "withinTolerancePct": 20,
+                  "wetDryHitPct": 40,
+                  "rainHoursObserved": 16,
+                  "rainHoursDetected": 4,
+                  "rainHoursForecast": 13,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 3.08
                 }
               },
               "windSpeed": {
@@ -4136,6 +4315,13 @@
                   "bias": 1.27,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.5,
+                  "bias": 1.5,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.959
                 }
               }
             }
@@ -4276,34 +4462,34 @@
                   "withinTolerancePct": 16.7
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.87,
-                  "bias": 0.21,
-                  "withinTolerancePct": 70
+                  "count": 11,
+                  "mae": 1.72,
+                  "bias": 0.17,
+                  "withinTolerancePct": 72.7
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.33,
-                  "bias": -0.91,
-                  "withinTolerancePct": 77.8
+                  "count": 10,
+                  "mae": 1.34,
+                  "bias": -0.68,
+                  "withinTolerancePct": 80
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.04,
-                  "bias": -1.34,
-                  "withinTolerancePct": 62.5
+                  "count": 9,
+                  "mae": 1.87,
+                  "bias": -1.24,
+                  "withinTolerancePct": 66.7
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 2.22,
-                  "bias": -1.48,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.39,
+                  "bias": -1.76,
+                  "withinTolerancePct": 28.6
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 2.22,
-                  "bias": -1.07,
-                  "withinTolerancePct": 50
+                  "count": 5,
+                  "mae": 2.6,
+                  "bias": -1.68,
+                  "withinTolerancePct": 40
                 }
               },
               "precip": {
@@ -4320,64 +4506,64 @@
                   "cumulativeErrorMm": 0.079
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.95,
-                  "bias": 1.03,
-                  "withinTolerancePct": 60,
-                  "wetDryHitPct": 90,
-                  "rainHoursObserved": 10,
+                  "count": 11,
+                  "mae": 2.35,
+                  "bias": 0.37,
+                  "withinTolerancePct": 54.5,
+                  "wetDryHitPct": 81.8,
+                  "rainHoursObserved": 15,
                   "rainHoursDetected": 7,
                   "rainHoursForecast": 16,
                   "rainHoursFalseAlarm": 7,
-                  "cumulativeErrorMm": 0.733
+                  "cumulativeErrorMm": 1.16
                 },
                 "2": {
+                  "count": 10,
+                  "mae": 1.74,
+                  "bias": 0.54,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 8,
+                  "rainHoursForecast": 20,
+                  "rainHoursFalseAlarm": 11,
+                  "cumulativeErrorMm": 0.578
+                },
+                "3": {
                   "count": 9,
-                  "mae": 1.29,
-                  "bias": -0.04,
+                  "mae": 1.24,
+                  "bias": 0.07,
                   "withinTolerancePct": 55.6,
                   "wetDryHitPct": 66.7,
                   "rainHoursObserved": 10,
-                  "rainHoursDetected": 3,
-                  "rainHoursForecast": 8,
-                  "rainHoursFalseAlarm": 5,
-                  "cumulativeErrorMm": 0.405
-                },
-                "3": {
-                  "count": 8,
-                  "mae": 0.85,
-                  "bias": -0.47,
-                  "withinTolerancePct": 62.5,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 5,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 1,
-                  "rainHoursFalseAlarm": 1,
-                  "cumulativeErrorMm": 0.423
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 12,
+                  "rainHoursFalseAlarm": 6,
+                  "cumulativeErrorMm": 0.636
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.75,
-                  "bias": 0.75,
-                  "withinTolerancePct": 66.7,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 3,
-                  "rainHoursDetected": 2,
-                  "rainHoursForecast": 6,
-                  "rainHoursFalseAlarm": 4,
-                  "cumulativeErrorMm": 0.338
+                  "count": 7,
+                  "mae": 0.73,
+                  "bias": 0.56,
+                  "withinTolerancePct": 71.4,
+                  "wetDryHitPct": 71.4,
+                  "rainHoursObserved": 8,
+                  "rainHoursDetected": 6,
+                  "rainHoursForecast": 16,
+                  "rainHoursFalseAlarm": 10,
+                  "cumulativeErrorMm": 0.708
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 2.3,
-                  "bias": 0.95,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 2,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 8,
-                  "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 1.365
+                  "count": 5,
+                  "mae": 2,
+                  "bias": 0.6,
+                  "withinTolerancePct": 60,
+                  "wetDryHitPct": 80,
+                  "rainHoursObserved": 7,
+                  "rainHoursDetected": 4,
+                  "rainHoursForecast": 17,
+                  "rainHoursFalseAlarm": 13,
+                  "cumulativeErrorMm": 1.627
                 }
               },
               "windSpeed": {
@@ -4385,6 +4571,13 @@
                   "count": 1,
                   "mae": 1.04,
                   "bias": -1.04,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.21,
+                  "bias": 1.21,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
@@ -4527,34 +4720,34 @@
                   "withinTolerancePct": 66.7
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 2.67,
-                  "bias": 1.16,
-                  "withinTolerancePct": 33.3
+                  "count": 10,
+                  "mae": 2.47,
+                  "bias": 1.11,
+                  "withinTolerancePct": 40
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 3.15,
-                  "bias": -0.4,
-                  "withinTolerancePct": 25
+                  "count": 9,
+                  "mae": 2.83,
+                  "bias": -0.32,
+                  "withinTolerancePct": 33.3
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 3.15,
-                  "bias": 0.35,
-                  "withinTolerancePct": 25
+                  "count": 9,
+                  "mae": 2.82,
+                  "bias": 0.29,
+                  "withinTolerancePct": 33.3
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 4.37,
-                  "bias": 0.7,
-                  "withinTolerancePct": 16.7
+                  "count": 7,
+                  "mae": 4.69,
+                  "bias": -0.34,
+                  "withinTolerancePct": 14.3
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 2.95,
-                  "bias": -0.8,
-                  "withinTolerancePct": 25
+                  "count": 5,
+                  "mae": 3.48,
+                  "bias": -1.76,
+                  "withinTolerancePct": 20
                 }
               },
               "precip": {
@@ -4571,64 +4764,64 @@
                   "cumulativeErrorMm": 0.261
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 0.62,
-                  "bias": 0.62,
-                  "withinTolerancePct": 77.8,
-                  "wetDryHitPct": 55.6,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 10,
+                  "count": 10,
+                  "mae": 1.14,
+                  "bias": -0.02,
+                  "withinTolerancePct": 70,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 6,
+                  "rainHoursForecast": 15,
                   "rainHoursFalseAlarm": 10,
-                  "cumulativeErrorMm": 0.423
+                  "cumulativeErrorMm": 0.764
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 0.33,
-                  "bias": 0.33,
-                  "withinTolerancePct": 87.5,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 3,
-                  "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 0.135
+                  "count": 9,
+                  "mae": 0.6,
+                  "bias": 0.6,
+                  "withinTolerancePct": 77.8,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 15,
+                  "rainHoursFalseAlarm": 4,
+                  "cumulativeErrorMm": 0.254
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.49,
-                  "bias": 0.49,
-                  "withinTolerancePct": 87.5,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 4,
-                  "rainHoursFalseAlarm": 4,
-                  "cumulativeErrorMm": 0.344
+                  "count": 9,
+                  "mae": 0.52,
+                  "bias": 0.52,
+                  "withinTolerancePct": 88.9,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 15,
+                  "rainHoursFalseAlarm": 5,
+                  "cumulativeErrorMm": 0.462
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.7,
-                  "bias": 0.7,
-                  "withinTolerancePct": 66.7,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 6,
-                  "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 0.442
+                  "count": 7,
+                  "mae": 1.54,
+                  "bias": -0.34,
+                  "withinTolerancePct": 57.1,
+                  "wetDryHitPct": 57.1,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 6,
+                  "rainHoursForecast": 13,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 1.245
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 1.35,
-                  "bias": 1.35,
-                  "withinTolerancePct": 75,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 8,
-                  "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 0.844
+                  "count": 5,
+                  "mae": 2.74,
+                  "bias": -0.58,
+                  "withinTolerancePct": 60,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 3,
+                  "rainHoursForecast": 12,
+                  "rainHoursFalseAlarm": 9,
+                  "cumulativeErrorMm": 1.957
                 }
               },
               "windSpeed": {
@@ -4637,6 +4830,13 @@
                   "mae": 1.26,
                   "bias": 1.26,
                   "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.54,
+                  "bias": 0.54,
+                  "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
               }
@@ -4787,34 +4987,34 @@
                   "withinTolerancePct": 33.3
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 2.39,
-                  "bias": -0.43,
-                  "withinTolerancePct": 20
+                  "count": 11,
+                  "mae": 2.31,
+                  "bias": -0.25,
+                  "withinTolerancePct": 27.3
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 2.99,
-                  "bias": -1.9,
-                  "withinTolerancePct": 44.4
+                  "count": 10,
+                  "mae": 2.89,
+                  "bias": -1.91,
+                  "withinTolerancePct": 40
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 3.4,
-                  "bias": -3.28,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 3.46,
+                  "bias": -3.34,
+                  "withinTolerancePct": 33.3
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 4.88,
-                  "bias": -4.88,
-                  "withinTolerancePct": 0
+                  "count": 7,
+                  "mae": 4.3,
+                  "bias": -4.07,
+                  "withinTolerancePct": 14.3
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 2.93,
-                  "bias": -2.47,
-                  "withinTolerancePct": 25
+                  "count": 5,
+                  "mae": 2.42,
+                  "bias": -2.06,
+                  "withinTolerancePct": 40
                 }
               },
               "precip": {
@@ -4831,64 +5031,64 @@
                   "cumulativeErrorMm": 2.63
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 3.96,
-                  "bias": 1.04,
-                  "withinTolerancePct": 40,
-                  "wetDryHitPct": 80,
-                  "rainHoursObserved": 26,
-                  "rainHoursDetected": 14,
-                  "rainHoursForecast": 22,
+                  "count": 11,
+                  "mae": 4.42,
+                  "bias": 1.76,
+                  "withinTolerancePct": 36.4,
+                  "wetDryHitPct": 81.8,
+                  "rainHoursObserved": 31,
+                  "rainHoursDetected": 18,
+                  "rainHoursForecast": 26,
                   "rainHoursFalseAlarm": 7,
-                  "cumulativeErrorMm": 1.503
+                  "cumulativeErrorMm": 1.704
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 4.82,
-                  "bias": 1.33,
-                  "withinTolerancePct": 22.2,
-                  "wetDryHitPct": 55.6,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 22,
-                  "rainHoursForecast": 34,
+                  "count": 10,
+                  "mae": 4.41,
+                  "bias": 1.27,
+                  "withinTolerancePct": 30,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 27,
+                  "rainHoursForecast": 42,
                   "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 2.307
+                  "cumulativeErrorMm": 2.201
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 6.04,
-                  "bias": -3.26,
-                  "withinTolerancePct": 25,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 13,
-                  "rainHoursForecast": 19,
+                  "count": 9,
+                  "mae": 5.83,
+                  "bias": -3.37,
+                  "withinTolerancePct": 22.2,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 15,
+                  "rainHoursForecast": 22,
                   "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 3.263
+                  "cumulativeErrorMm": 3.086
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.72,
-                  "bias": -3.21,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 33.3,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 3,
-                  "rainHoursFalseAlarm": 3,
-                  "cumulativeErrorMm": 1.691
+                  "count": 7,
+                  "mae": 3.8,
+                  "bias": -2.14,
+                  "withinTolerancePct": 42.9,
+                  "wetDryHitPct": 42.9,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 15,
+                  "rainHoursFalseAlarm": 6,
+                  "cumulativeErrorMm": 2.146
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 7.52,
-                  "bias": -4.67,
+                  "count": 5,
+                  "mae": 7.32,
+                  "bias": -2.44,
                   "withinTolerancePct": 0,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 16,
-                  "rainHoursDetected": 7,
-                  "rainHoursForecast": 18,
-                  "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 4.044
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 21,
+                  "rainHoursDetected": 12,
+                  "rainHoursForecast": 30,
+                  "rainHoursFalseAlarm": 15,
+                  "cumulativeErrorMm": 4.397
                 }
               },
               "windSpeed": {
@@ -4898,6 +5098,22 @@
                   "bias": 1.21,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 1.103
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.47,
+                  "bias": 1.47,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 1.439
+                }
+              },
+              "windGust": {
+                "1": {
+                  "count": 1,
+                  "mae": 3.1,
+                  "bias": 3.1,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 3.475
                 }
               }
             }
@@ -5048,34 +5264,34 @@
               "withinTolerancePct": 62.9
             },
             "1": {
-              "count": 59,
-              "mae": 1.61,
-              "bias": 0.75,
-              "withinTolerancePct": 62.7
+              "count": 65,
+              "mae": 1.59,
+              "bias": 0.69,
+              "withinTolerancePct": 64.6
             },
             "2": {
-              "count": 53,
-              "mae": 1.62,
+              "count": 59,
+              "mae": 1.58,
               "bias": 0.68,
-              "withinTolerancePct": 66
+              "withinTolerancePct": 66.1
             },
             "3": {
-              "count": 48,
-              "mae": 1.71,
-              "bias": 0.32,
-              "withinTolerancePct": 56.3
+              "count": 54,
+              "mae": 1.62,
+              "bias": 0.31,
+              "withinTolerancePct": 61.1
             },
             "5": {
-              "count": 37,
-              "mae": 2.43,
-              "bias": 0.78,
-              "withinTolerancePct": 40.5
+              "count": 43,
+              "mae": 2.33,
+              "bias": 0.91,
+              "withinTolerancePct": 41.9
             },
             "7": {
-              "count": 24,
-              "mae": 2.4,
-              "bias": 0.95,
-              "withinTolerancePct": 45.8
+              "count": 30,
+              "mae": 2.21,
+              "bias": 0.7,
+              "withinTolerancePct": 50
             }
           },
           "precip": {
@@ -5092,64 +5308,64 @@
               "cumulativeErrorMm": 0.621
             },
             "1": {
-              "count": 50,
-              "mae": 1.55,
-              "bias": 0.97,
-              "withinTolerancePct": 54,
-              "wetDryHitPct": 80,
-              "rainHoursObserved": 107,
-              "rainHoursDetected": 98,
-              "rainHoursForecast": 176,
-              "rainHoursFalseAlarm": 57,
-              "cumulativeErrorMm": 0.94
+              "count": 55,
+              "mae": 1.81,
+              "bias": 0.93,
+              "withinTolerancePct": 52.7,
+              "wetDryHitPct": 81.8,
+              "rainHoursObserved": 135,
+              "rainHoursDetected": 126,
+              "rainHoursForecast": 217,
+              "rainHoursFalseAlarm": 63,
+              "cumulativeErrorMm": 1.127
             },
             "2": {
-              "count": 45,
-              "mae": 1.95,
-              "bias": 1.47,
-              "withinTolerancePct": 55.6,
-              "wetDryHitPct": 82.2,
-              "rainHoursObserved": 105,
-              "rainHoursDetected": 92,
-              "rainHoursForecast": 188,
-              "rainHoursFalseAlarm": 75,
-              "cumulativeErrorMm": 1.172
+              "count": 50,
+              "mae": 2.35,
+              "bias": 1.52,
+              "withinTolerancePct": 50,
+              "wetDryHitPct": 84,
+              "rainHoursObserved": 133,
+              "rainHoursDetected": 120,
+              "rainHoursForecast": 246,
+              "rainHoursFalseAlarm": 97,
+              "cumulativeErrorMm": 1.424
             },
             "3": {
-              "count": 41,
-              "mae": 1.32,
-              "bias": 0.08,
-              "withinTolerancePct": 68.3,
-              "wetDryHitPct": 73.2,
-              "rainHoursObserved": 71,
-              "rainHoursDetected": 52,
-              "rainHoursForecast": 90,
-              "rainHoursFalseAlarm": 29,
-              "cumulativeErrorMm": 0.843
+              "count": 46,
+              "mae": 1.71,
+              "bias": 0.11,
+              "withinTolerancePct": 65.2,
+              "wetDryHitPct": 76.1,
+              "rainHoursObserved": 99,
+              "rainHoursDetected": 79,
+              "rainHoursForecast": 139,
+              "rainHoursFalseAlarm": 43,
+              "cumulativeErrorMm": 1.247
             },
             "5": {
-              "count": 31,
-              "mae": 2.73,
-              "bias": 1.84,
-              "withinTolerancePct": 67.7,
-              "wetDryHitPct": 64.5,
-              "rainHoursObserved": 64,
-              "rainHoursDetected": 47,
-              "rainHoursForecast": 89,
-              "rainHoursFalseAlarm": 32,
-              "cumulativeErrorMm": 1.685
+              "count": 36,
+              "mae": 3.29,
+              "bias": 1.71,
+              "withinTolerancePct": 61.1,
+              "wetDryHitPct": 69.4,
+              "rainHoursObserved": 92,
+              "rainHoursDetected": 74,
+              "rainHoursForecast": 137,
+              "rainHoursFalseAlarm": 47,
+              "cumulativeErrorMm": 2.27
             },
             "7": {
-              "count": 21,
-              "mae": 4.83,
-              "bias": 1.67,
-              "withinTolerancePct": 33.3,
-              "wetDryHitPct": 61.9,
-              "rainHoursObserved": 57,
-              "rainHoursDetected": 27,
-              "rainHoursForecast": 83,
-              "rainHoursFalseAlarm": 48,
-              "cumulativeErrorMm": 3.207
+              "count": 26,
+              "mae": 6.02,
+              "bias": 1.13,
+              "withinTolerancePct": 30.8,
+              "wetDryHitPct": 69.2,
+              "rainHoursObserved": 85,
+              "rainHoursDetected": 33,
+              "rainHoursForecast": 104,
+              "rainHoursFalseAlarm": 59,
+              "cumulativeErrorMm": 4.318
             }
           },
           "windSpeed": {
@@ -5159,6 +5375,13 @@
               "bias": 0.17,
               "withinTolerancePct": 33.3,
               "windToleranceMs": 0.929
+            },
+            "1": {
+              "count": 6,
+              "mae": 1.06,
+              "bias": -0.16,
+              "withinTolerancePct": 66.7,
+              "windToleranceMs": 0.996
             }
           },
           "windGust": {
@@ -5168,6 +5391,13 @@
               "bias": 3.72,
               "withinTolerancePct": 0,
               "windToleranceMs": 0.894
+            },
+            "1": {
+              "count": 2,
+              "mae": 4.1,
+              "bias": 4.1,
+              "withinTolerancePct": 50,
+              "windToleranceMs": 2.224
             }
           }
         }
@@ -5308,34 +5538,34 @@
                   "withinTolerancePct": 66.7
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.13,
-                  "bias": -0.76,
-                  "withinTolerancePct": 72.7
+                  "count": 12,
+                  "mae": 1.14,
+                  "bias": -0.81,
+                  "withinTolerancePct": 75
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 1.48,
+                  "count": 11,
+                  "mae": 1.44,
                   "bias": -0.96,
-                  "withinTolerancePct": 50
+                  "withinTolerancePct": 54.5
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 1.78,
-                  "bias": -1.6,
-                  "withinTolerancePct": 44.4
+                  "count": 10,
+                  "mae": 1.69,
+                  "bias": -1.53,
+                  "withinTolerancePct": 50
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 2,
-                  "bias": -1.63,
-                  "withinTolerancePct": 42.9
+                  "count": 8,
+                  "mae": 1.95,
+                  "bias": -1.23,
+                  "withinTolerancePct": 50
                 },
                 "7": {
-                  "count": 5,
-                  "mae": 1.66,
-                  "bias": -1.18,
-                  "withinTolerancePct": 60
+                  "count": 6,
+                  "mae": 1.6,
+                  "bias": -0.77,
+                  "withinTolerancePct": 66.7
                 }
               },
               "precip": {
@@ -5352,64 +5582,64 @@
                   "cumulativeErrorMm": 0.528
                 },
                 "1": {
-                  "count": 11,
-                  "mae": 1.72,
-                  "bias": 0.81,
-                  "withinTolerancePct": 45.5,
-                  "wetDryHitPct": 81.8,
-                  "rainHoursObserved": 39,
-                  "rainHoursDetected": 39,
-                  "rainHoursForecast": 60,
-                  "rainHoursFalseAlarm": 15,
-                  "cumulativeErrorMm": 0.941
+                  "count": 12,
+                  "mae": 1.79,
+                  "bias": 0.96,
+                  "withinTolerancePct": 41.7,
+                  "wetDryHitPct": 83.3,
+                  "rainHoursObserved": 42,
+                  "rainHoursDetected": 42,
+                  "rainHoursForecast": 66,
+                  "rainHoursFalseAlarm": 17,
+                  "cumulativeErrorMm": 1.005
                 },
                 "2": {
-                  "count": 10,
-                  "mae": 2.03,
-                  "bias": 1.68,
-                  "withinTolerancePct": 60,
-                  "wetDryHitPct": 90,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 32,
-                  "rainHoursForecast": 56,
-                  "rainHoursFalseAlarm": 18,
-                  "cumulativeErrorMm": 1.256
+                  "count": 11,
+                  "mae": 2.09,
+                  "bias": 1.77,
+                  "withinTolerancePct": 54.5,
+                  "wetDryHitPct": 90.9,
+                  "rainHoursObserved": 37,
+                  "rainHoursDetected": 35,
+                  "rainHoursForecast": 67,
+                  "rainHoursFalseAlarm": 25,
+                  "cumulativeErrorMm": 1.275
                 },
                 "3": {
-                  "count": 9,
-                  "mae": 1.18,
-                  "bias": 0.42,
-                  "withinTolerancePct": 77.8,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 18,
-                  "rainHoursDetected": 14,
-                  "rainHoursForecast": 25,
-                  "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 0.704
+                  "count": 10,
+                  "mae": 1.11,
+                  "bias": 0.43,
+                  "withinTolerancePct": 80,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 21,
+                  "rainHoursDetected": 16,
+                  "rainHoursForecast": 30,
+                  "rainHoursFalseAlarm": 11,
+                  "cumulativeErrorMm": 0.729
                 },
                 "5": {
-                  "count": 7,
-                  "mae": 2.37,
-                  "bias": 1.62,
-                  "withinTolerancePct": 71.4,
-                  "wetDryHitPct": 71.4,
-                  "rainHoursObserved": 27,
-                  "rainHoursDetected": 19,
-                  "rainHoursForecast": 26,
-                  "rainHoursFalseAlarm": 4,
-                  "cumulativeErrorMm": 2.035
+                  "count": 8,
+                  "mae": 2.11,
+                  "bias": 1.39,
+                  "withinTolerancePct": 75,
+                  "wetDryHitPct": 75,
+                  "rainHoursObserved": 30,
+                  "rainHoursDetected": 21,
+                  "rainHoursForecast": 32,
+                  "rainHoursFalseAlarm": 9,
+                  "cumulativeErrorMm": 1.969
                 },
                 "7": {
-                  "count": 5,
-                  "mae": 3.99,
-                  "bias": -1.5,
-                  "withinTolerancePct": 20,
-                  "wetDryHitPct": 60,
-                  "rainHoursObserved": 28,
+                  "count": 6,
+                  "mae": 3.4,
+                  "bias": -1.17,
+                  "withinTolerancePct": 33.3,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 31,
                   "rainHoursDetected": 11,
-                  "rainHoursForecast": 22,
-                  "rainHoursFalseAlarm": 9,
-                  "cumulativeErrorMm": 2.783
+                  "rainHoursForecast": 29,
+                  "rainHoursFalseAlarm": 16,
+                  "cumulativeErrorMm": 2.605
                 }
               },
               "windSpeed": {
@@ -5417,6 +5647,13 @@
                   "count": 1,
                   "mae": 1.28,
                   "bias": -1.28,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.57,
+                  "bias": -1.57,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
@@ -5500,33 +5737,33 @@
                   "withinTolerancePct": 80
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 1.42,
-                  "bias": 0,
-                  "withinTolerancePct": 66.7
+                  "count": 10,
+                  "mae": 1.41,
+                  "bias": -0.13,
+                  "withinTolerancePct": 70
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 0.98,
-                  "bias": 0.28,
-                  "withinTolerancePct": 87.5
+                  "count": 9,
+                  "mae": 0.94,
+                  "bias": 0.32,
+                  "withinTolerancePct": 88.9
                 },
                 "3": {
-                  "count": 7,
-                  "mae": 0.86,
-                  "bias": -0.37,
-                  "withinTolerancePct": 85.7
+                  "count": 8,
+                  "mae": 0.81,
+                  "bias": -0.26,
+                  "withinTolerancePct": 87.5
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.67,
-                  "bias": 0.43,
-                  "withinTolerancePct": 66.7
+                  "count": 7,
+                  "mae": 1.63,
+                  "bias": 0.57,
+                  "withinTolerancePct": 71.4
                 },
                 "7": {
-                  "count": 3,
-                  "mae": 0.4,
-                  "bias": 0.2,
+                  "count": 4,
+                  "mae": 0.6,
+                  "bias": -0.15,
                   "withinTolerancePct": 100
                 }
               },
@@ -5535,6 +5772,13 @@
                   "count": 1,
                   "mae": 1.37,
                   "bias": 1.37,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.55,
+                  "bias": 1.55,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
@@ -5546,6 +5790,13 @@
                   "bias": 3.72,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 5.93,
+                  "bias": 5.93,
+                  "withinTolerancePct": 0,
+                  "windToleranceMs": 0.973
                 }
               }
             }
@@ -5701,34 +5952,34 @@
                   "withinTolerancePct": 83.3
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 0.88,
-                  "bias": -0.3,
-                  "withinTolerancePct": 90
+                  "count": 11,
+                  "mae": 0.92,
+                  "bias": -0.39,
+                  "withinTolerancePct": 90.9
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 0.98,
-                  "bias": -0.4,
-                  "withinTolerancePct": 88.9
+                  "count": 10,
+                  "mae": 0.95,
+                  "bias": -0.43,
+                  "withinTolerancePct": 90
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.16,
-                  "bias": -0.81,
-                  "withinTolerancePct": 62.5
+                  "count": 9,
+                  "mae": 1.14,
+                  "bias": -0.83,
+                  "withinTolerancePct": 66.7
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.95,
-                  "bias": -0.92,
-                  "withinTolerancePct": 50
+                  "count": 7,
+                  "mae": 1.93,
+                  "bias": -0.53,
+                  "withinTolerancePct": 42.9
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 1.33,
-                  "bias": -0.23,
-                  "withinTolerancePct": 50
+                  "count": 5,
+                  "mae": 1.1,
+                  "bias": -0.22,
+                  "withinTolerancePct": 60
                 }
               },
               "precip": {
@@ -5745,64 +5996,64 @@
                   "cumulativeErrorMm": 0.633
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.64,
-                  "bias": 0.78,
-                  "withinTolerancePct": 50,
+                  "count": 11,
+                  "mae": 2.37,
+                  "bias": -0.18,
+                  "withinTolerancePct": 45.5,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 32,
-                  "rainHoursDetected": 24,
-                  "rainHoursForecast": 38,
-                  "rainHoursFalseAlarm": 9,
-                  "cumulativeErrorMm": 0.956
+                  "rainHoursObserved": 37,
+                  "rainHoursDetected": 29,
+                  "rainHoursForecast": 45,
+                  "rainHoursFalseAlarm": 10,
+                  "cumulativeErrorMm": 1.62
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.71,
-                  "bias": 0.74,
-                  "withinTolerancePct": 44.4,
+                  "count": 10,
+                  "mae": 2.53,
+                  "bias": -0.33,
+                  "withinTolerancePct": 40,
                   "wetDryHitPct": 100,
-                  "rainHoursObserved": 27,
-                  "rainHoursDetected": 22,
-                  "rainHoursForecast": 30,
-                  "rainHoursFalseAlarm": 5,
-                  "cumulativeErrorMm": 0.943
+                  "rainHoursObserved": 32,
+                  "rainHoursDetected": 27,
+                  "rainHoursForecast": 42,
+                  "rainHoursFalseAlarm": 10,
+                  "cumulativeErrorMm": 1.795
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.31,
-                  "bias": 0.32,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 6,
-                  "rainHoursForecast": 17,
-                  "rainHoursFalseAlarm": 8,
-                  "cumulativeErrorMm": 0.608
+                  "count": 9,
+                  "mae": 2.21,
+                  "bias": -0.76,
+                  "withinTolerancePct": 44.4,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 11,
+                  "rainHoursForecast": 25,
+                  "rainHoursFalseAlarm": 9,
+                  "cumulativeErrorMm": 1.484
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 1.88,
-                  "bias": 1.14,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 83.3,
-                  "rainHoursObserved": 20,
-                  "rainHoursDetected": 17,
-                  "rainHoursForecast": 25,
+                  "count": 7,
+                  "mae": 3.17,
+                  "bias": -0.58,
+                  "withinTolerancePct": 42.9,
+                  "wetDryHitPct": 85.7,
+                  "rainHoursObserved": 25,
+                  "rainHoursDetected": 22,
+                  "rainHoursForecast": 32,
                   "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 1.467
+                  "cumulativeErrorMm": 2.645
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 3.03,
-                  "bias": 1.58,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 11,
+                  "count": 5,
+                  "mae": 5.36,
+                  "bias": -1.68,
+                  "withinTolerancePct": 40,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 16,
                   "rainHoursDetected": 2,
                   "rainHoursForecast": 14,
                   "rainHoursFalseAlarm": 10,
-                  "cumulativeErrorMm": 2.081
+                  "cumulativeErrorMm": 4.156
                 }
               },
               "windSpeed": {
@@ -5812,6 +6063,13 @@
                   "bias": 0.16,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.86,
+                  "bias": -0.86,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.959
                 }
               }
             }
@@ -5952,34 +6210,34 @@
                   "withinTolerancePct": 50
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.63,
-                  "bias": 1.51,
-                  "withinTolerancePct": 50
+                  "count": 11,
+                  "mae": 1.55,
+                  "bias": 1.45,
+                  "withinTolerancePct": 54.5
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.91,
-                  "bias": 1.73,
-                  "withinTolerancePct": 55.6
+                  "count": 10,
+                  "mae": 1.93,
+                  "bias": 1.77,
+                  "withinTolerancePct": 50
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.29,
-                  "bias": 1.71,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 2.16,
+                  "bias": 1.64,
+                  "withinTolerancePct": 44.4
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.03,
-                  "bias": 2.33,
-                  "withinTolerancePct": 16.7
+                  "count": 7,
+                  "mae": 2.9,
+                  "bias": 2.3,
+                  "withinTolerancePct": 14.3
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 4.25,
-                  "bias": 2.85,
-                  "withinTolerancePct": 0
+                  "count": 5,
+                  "mae": 3.68,
+                  "bias": 2,
+                  "withinTolerancePct": 20
                 }
               },
               "precip": {
@@ -5996,64 +6254,64 @@
                   "cumulativeErrorMm": 0.233
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.25,
-                  "bias": 0.75,
-                  "withinTolerancePct": 60,
-                  "wetDryHitPct": 90,
-                  "rainHoursObserved": 10,
-                  "rainHoursDetected": 10,
-                  "rainHoursForecast": 22,
+                  "count": 11,
+                  "mae": 1.16,
+                  "bias": 0.71,
+                  "withinTolerancePct": 63.6,
+                  "wetDryHitPct": 90.9,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 15,
+                  "rainHoursForecast": 28,
                   "rainHoursFalseAlarm": 9,
-                  "cumulativeErrorMm": 0.537
+                  "cumulativeErrorMm": 0.528
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 2,
-                  "bias": 1.44,
-                  "withinTolerancePct": 55.6,
-                  "wetDryHitPct": 88.9,
-                  "rainHoursObserved": 10,
-                  "rainHoursDetected": 10,
-                  "rainHoursForecast": 28,
-                  "rainHoursFalseAlarm": 14,
-                  "cumulativeErrorMm": 0.769
+                  "count": 10,
+                  "mae": 2.52,
+                  "bias": 2.01,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 90,
+                  "rainHoursObserved": 15,
+                  "rainHoursDetected": 15,
+                  "rainHoursForecast": 40,
+                  "rainHoursFalseAlarm": 20,
+                  "cumulativeErrorMm": 0.981
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.72,
-                  "bias": -0.55,
-                  "withinTolerancePct": 75,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 5,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 1,
-                  "rainHoursFalseAlarm": 1,
-                  "cumulativeErrorMm": 0.309
+                  "count": 9,
+                  "mae": 0.77,
+                  "bias": -0.36,
+                  "withinTolerancePct": 77.8,
+                  "wetDryHitPct": 77.8,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 13,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 0.443
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.32,
-                  "bias": 0.32,
-                  "withinTolerancePct": 100,
-                  "wetDryHitPct": 83.3,
-                  "rainHoursObserved": 3,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 2,
-                  "rainHoursFalseAlarm": 2,
-                  "cumulativeErrorMm": 0.23
+                  "count": 7,
+                  "mae": 0.74,
+                  "bias": 0.74,
+                  "withinTolerancePct": 85.7,
+                  "wetDryHitPct": 85.7,
+                  "rainHoursObserved": 8,
+                  "rainHoursDetected": 5,
+                  "rainHoursForecast": 14,
+                  "rainHoursFalseAlarm": 8,
+                  "cumulativeErrorMm": 0.493
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 1.29,
-                  "bias": -0.08,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 2,
+                  "count": 5,
+                  "mae": 2.01,
+                  "bias": -1.04,
+                  "withinTolerancePct": 40,
+                  "wetDryHitPct": 80,
+                  "rainHoursObserved": 7,
                   "rainHoursDetected": 0,
                   "rainHoursForecast": 4,
                   "rainHoursFalseAlarm": 4,
-                  "cumulativeErrorMm": 0.562
+                  "cumulativeErrorMm": 1.421
                 }
               },
               "windSpeed": {
@@ -6062,6 +6320,13 @@
                   "mae": 1.09,
                   "bias": -1.09,
                   "withinTolerancePct": 0,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.4,
+                  "bias": -0.4,
+                  "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
               }
@@ -6203,34 +6468,34 @@
                   "withinTolerancePct": 50
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 2.88,
-                  "bias": 2.59,
-                  "withinTolerancePct": 33.3
+                  "count": 10,
+                  "mae": 2.73,
+                  "bias": 2.47,
+                  "withinTolerancePct": 40
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 2.44,
-                  "bias": 2.09,
-                  "withinTolerancePct": 50
+                  "count": 9,
+                  "mae": 2.3,
+                  "bias": 1.99,
+                  "withinTolerancePct": 55.6
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.55,
-                  "bias": 2.03,
-                  "withinTolerancePct": 37.5
+                  "count": 9,
+                  "mae": 2.34,
+                  "bias": 1.88,
+                  "withinTolerancePct": 44.4
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 3.27,
-                  "bias": 3.27,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.91,
+                  "bias": 2.91,
+                  "withinTolerancePct": 42.9
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 3.78,
-                  "bias": 1.73,
-                  "withinTolerancePct": 25
+                  "count": 5,
+                  "mae": 3.52,
+                  "bias": 0.88,
+                  "withinTolerancePct": 20
                 }
               },
               "precip": {
@@ -6247,64 +6512,64 @@
                   "cumulativeErrorMm": 0.306
                 },
                 "1": {
-                  "count": 9,
-                  "mae": 0.88,
-                  "bias": 0.88,
-                  "withinTolerancePct": 77.8,
-                  "wetDryHitPct": 55.6,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 12,
-                  "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 0.532
+                  "count": 10,
+                  "mae": 0.8,
+                  "bias": 0.79,
+                  "withinTolerancePct": 80,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 24,
+                  "rainHoursFalseAlarm": 13,
+                  "cumulativeErrorMm": 0.53
                 },
                 "2": {
-                  "count": 8,
-                  "mae": 1.5,
-                  "bias": 1.5,
-                  "withinTolerancePct": 62.5,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 20,
-                  "rainHoursFalseAlarm": 20,
-                  "cumulativeErrorMm": 0.802
+                  "count": 9,
+                  "mae": 1.76,
+                  "bias": 1.76,
+                  "withinTolerancePct": 55.6,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 31,
+                  "rainHoursFalseAlarm": 21,
+                  "cumulativeErrorMm": 0.884
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 0.51,
-                  "bias": 0.51,
-                  "withinTolerancePct": 87.5,
-                  "wetDryHitPct": 62.5,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 6,
-                  "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 0.408
+                  "count": 9,
+                  "mae": 0.68,
+                  "bias": 0.22,
+                  "withinTolerancePct": 77.8,
+                  "wetDryHitPct": 66.7,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 18,
+                  "rainHoursFalseAlarm": 7,
+                  "cumulativeErrorMm": 0.632
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 0.74,
-                  "bias": 0.74,
-                  "withinTolerancePct": 66.7,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 7,
-                  "rainHoursFalseAlarm": 7,
-                  "cumulativeErrorMm": 0.423
+                  "count": 7,
+                  "mae": 1.11,
+                  "bias": 0.16,
+                  "withinTolerancePct": 57.1,
+                  "wetDryHitPct": 57.1,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 10,
+                  "rainHoursForecast": 18,
+                  "rainHoursFalseAlarm": 8,
+                  "cumulativeErrorMm": 0.972
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 1.1,
-                  "bias": 1.1,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 50,
-                  "rainHoursObserved": 0,
-                  "rainHoursDetected": 0,
-                  "rainHoursForecast": 4,
-                  "rainHoursFalseAlarm": 4,
-                  "cumulativeErrorMm": 0.765
+                  "count": 5,
+                  "mae": 3.02,
+                  "bias": -1.26,
+                  "withinTolerancePct": 40,
+                  "wetDryHitPct": 60,
+                  "rainHoursObserved": 10,
+                  "rainHoursDetected": 1,
+                  "rainHoursForecast": 6,
+                  "rainHoursFalseAlarm": 5,
+                  "cumulativeErrorMm": 2.068
                 }
               },
               "windSpeed": {
@@ -6312,6 +6577,13 @@
                   "count": 1,
                   "mae": 0.16,
                   "bias": -0.16,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 0.894
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 0.84,
+                  "bias": -0.84,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
@@ -6463,34 +6735,34 @@
                   "withinTolerancePct": 50
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 1.89,
-                  "bias": 1.75,
-                  "withinTolerancePct": 60
+                  "count": 11,
+                  "mae": 1.9,
+                  "bias": 1.77,
+                  "withinTolerancePct": 54.5
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 1.97,
-                  "bias": 1.66,
-                  "withinTolerancePct": 66.7
+                  "count": 10,
+                  "mae": 1.95,
+                  "bias": 1.67,
+                  "withinTolerancePct": 60
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 1.53,
+                  "count": 9,
+                  "mae": 1.49,
                   "bias": 1.13,
-                  "withinTolerancePct": 75
+                  "withinTolerancePct": 77.8
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 2.72,
-                  "bias": 1.58,
-                  "withinTolerancePct": 33.3
+                  "count": 7,
+                  "mae": 2.7,
+                  "bias": 1.73,
+                  "withinTolerancePct": 28.6
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 2.68,
-                  "bias": 2.68,
-                  "withinTolerancePct": 50
+                  "count": 5,
+                  "mae": 2.58,
+                  "bias": 2.58,
+                  "withinTolerancePct": 40
                 }
               },
               "precip": {
@@ -6507,64 +6779,64 @@
                   "cumulativeErrorMm": 1.406
                 },
                 "1": {
-                  "count": 10,
-                  "mae": 2.18,
-                  "bias": 1.6,
-                  "withinTolerancePct": 40,
-                  "wetDryHitPct": 70,
-                  "rainHoursObserved": 26,
-                  "rainHoursDetected": 25,
-                  "rainHoursForecast": 44,
-                  "rainHoursFalseAlarm": 12,
-                  "cumulativeErrorMm": 1.694
+                  "count": 11,
+                  "mae": 2.86,
+                  "bias": 2.33,
+                  "withinTolerancePct": 36.4,
+                  "wetDryHitPct": 72.7,
+                  "rainHoursObserved": 31,
+                  "rainHoursDetected": 30,
+                  "rainHoursForecast": 54,
+                  "rainHoursFalseAlarm": 14,
+                  "cumulativeErrorMm": 1.907
                 },
                 "2": {
-                  "count": 9,
-                  "mae": 2.45,
-                  "bias": 1.95,
-                  "withinTolerancePct": 55.6,
-                  "wetDryHitPct": 66.7,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 28,
-                  "rainHoursForecast": 54,
-                  "rainHoursFalseAlarm": 18,
-                  "cumulativeErrorMm": 2.04
+                  "count": 10,
+                  "mae": 2.83,
+                  "bias": 2.38,
+                  "withinTolerancePct": 50,
+                  "wetDryHitPct": 70,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 33,
+                  "rainHoursForecast": 66,
+                  "rainHoursFalseAlarm": 21,
+                  "cumulativeErrorMm": 2.147
                 },
                 "3": {
-                  "count": 8,
-                  "mae": 2.88,
-                  "bias": -0.35,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 87.5,
-                  "rainHoursObserved": 34,
-                  "rainHoursDetected": 32,
-                  "rainHoursForecast": 41,
-                  "rainHoursFalseAlarm": 6,
-                  "cumulativeErrorMm": 2.205
+                  "count": 9,
+                  "mae": 3.86,
+                  "bias": 0.99,
+                  "withinTolerancePct": 44.4,
+                  "wetDryHitPct": 88.9,
+                  "rainHoursObserved": 39,
+                  "rainHoursDetected": 37,
+                  "rainHoursForecast": 53,
+                  "rainHoursFalseAlarm": 9,
+                  "cumulativeErrorMm": 3.006
                 },
                 "5": {
-                  "count": 6,
-                  "mae": 8.4,
-                  "bias": 5.4,
-                  "withinTolerancePct": 50,
-                  "wetDryHitPct": 33.3,
-                  "rainHoursObserved": 14,
-                  "rainHoursDetected": 11,
-                  "rainHoursForecast": 29,
-                  "rainHoursFalseAlarm": 17,
-                  "cumulativeErrorMm": 4.214
+                  "count": 7,
+                  "mae": 9.47,
+                  "bias": 6.9,
+                  "withinTolerancePct": 42.9,
+                  "wetDryHitPct": 42.9,
+                  "rainHoursObserved": 19,
+                  "rainHoursDetected": 16,
+                  "rainHoursForecast": 41,
+                  "rainHoursFalseAlarm": 20,
+                  "cumulativeErrorMm": 5.314
                 },
                 "7": {
-                  "count": 4,
-                  "mae": 14.97,
-                  "bias": 8.02,
+                  "count": 5,
+                  "mae": 16.84,
+                  "bias": 11.28,
                   "withinTolerancePct": 0,
-                  "wetDryHitPct": 75,
-                  "rainHoursObserved": 16,
-                  "rainHoursDetected": 14,
-                  "rainHoursForecast": 39,
-                  "rainHoursFalseAlarm": 21,
-                  "cumulativeErrorMm": 9.949
+                  "wetDryHitPct": 80,
+                  "rainHoursObserved": 21,
+                  "rainHoursDetected": 19,
+                  "rainHoursForecast": 51,
+                  "rainHoursFalseAlarm": 24,
+                  "cumulativeErrorMm": 11.685
                 }
               },
               "windSpeed": {
@@ -6574,6 +6846,22 @@
                   "bias": 2.03,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 1.103
+                },
+                "1": {
+                  "count": 1,
+                  "mae": 1.16,
+                  "bias": 1.16,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 1.439
+                }
+              },
+              "windGust": {
+                "1": {
+                  "count": 1,
+                  "mae": 2.28,
+                  "bias": 2.28,
+                  "withinTolerancePct": 100,
+                  "windToleranceMs": 3.475
                 }
               }
             }
