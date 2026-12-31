@@ -1,0 +1,548 @@
+[
+  {
+    "stationId": "KACV",
+    "targetDate": "2026-12-30",
+    "window": "day",
+    "startsAt": "2026-12-30T17:00:00.000Z",
+    "endsAt": "2026-12-31T01:00:00.000Z",
+    "obtainedAt": "2026-12-31T02:09:12.718Z",
+    "tempC": 11,
+    "precipMm": 1.8,
+    "windSpeedMs": 6.016,
+    "windGustMs": 18.52,
+    "windSpeedCoveragePct": 75,
+    "windGustCoveragePct": 75,
+    "tempCoveragePct": 87.5,
+    "precipCoveragePct": 87.5,
+    "observationCount": 29,
+    "hours": [
+      {
+        "hourEnding": "2026-12-30T18:00:00.000Z",
+        "tempMinC": 9,
+        "tempMaxC": 10,
+        "windSpeedMs": 9.26,
+        "windGustMs": 18.52,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-30T19:00:00.000Z",
+        "tempMinC": null,
+        "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
+        "precipMm": null,
+        "observations": 0
+      },
+      {
+        "hourEnding": "2026-12-30T20:00:00.000Z",
+        "tempMinC": 8.9,
+        "tempMaxC": 10,
+        "windSpeedMs": 6.271999999999999,
+        "windGustMs": 10.8,
+        "precipMm": 0.8,
+        "observations": 5
+      },
+      {
+        "hourEnding": "2026-12-30T21:00:00.000Z",
+        "tempMinC": 10,
+        "tempMaxC": 11,
+        "windSpeedMs": 5.495,
+        "windGustMs": 11.32,
+        "precipMm": 0,
+        "observations": 7
+      },
+      {
+        "hourEnding": "2026-12-30T22:00:00.000Z",
+        "tempMinC": 8.9,
+        "tempMaxC": 9.4,
+        "windSpeedMs": 4.826,
+        "windGustMs": 13.4,
+        "precipMm": 1,
+        "observations": 6
+      },
+      {
+        "hourEnding": "2026-12-30T23:00:00.000Z",
+        "tempMinC": 9.4,
+        "tempMaxC": 11,
+        "windSpeedMs": 5.145,
+        "windGustMs": 13.899999999999999,
+        "precipMm": 0,
+        "observations": 5
+      },
+      {
+        "hourEnding": "2026-12-31T00:00:00.000Z",
+        "tempMinC": 11,
+        "tempMaxC": 11,
+        "windSpeedMs": null,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 1
+      },
+      {
+        "hourEnding": "2026-12-31T01:00:00.000Z",
+        "tempMinC": 8.9,
+        "tempMaxC": 8.9,
+        "windSpeedMs": 5.1,
+        "windGustMs": 11.799999999999999,
+        "precipMm": 0,
+        "observations": 1
+      }
+    ]
+  },
+  {
+    "stationId": "KEAT",
+    "targetDate": "2026-12-30",
+    "window": "day",
+    "startsAt": "2026-12-30T17:00:00.000Z",
+    "endsAt": "2026-12-31T01:00:00.000Z",
+    "obtainedAt": "2026-12-31T02:09:12.718Z",
+    "tempC": 2,
+    "precipMm": 4.8,
+    "windSpeedMs": 1.449,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 0,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": 100,
+    "observationCount": 35,
+    "hours": [
+      {
+        "hourEnding": "2026-12-30T18:00:00.000Z",
+        "tempMinC": 0,
+        "tempMaxC": 1,
+        "windSpeedMs": 0.6833333333333332,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 6
+      },
+      {
+        "hourEnding": "2026-12-30T19:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1.1,
+        "windSpeedMs": 1.3999999999999997,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T20:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 2,
+        "windSpeedMs": 1.0266666666666666,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T21:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 2,
+        "windSpeedMs": 1.492727272727273,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 12
+      },
+      {
+        "hourEnding": "2026-12-30T22:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 1.1,
+        "windSpeedMs": 1.2133333333333332,
+        "windGustMs": null,
+        "precipMm": 0.3,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T23:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 1.7,
+        "windSpeedMs": 1.65,
+        "windGustMs": null,
+        "precipMm": 2,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-31T00:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 2,
+        "windSpeedMs": 1.0266666666666666,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-31T01:00:00.000Z",
+        "tempMinC": 0,
+        "tempMaxC": 0,
+        "windSpeedMs": 3.1,
+        "windGustMs": null,
+        "precipMm": 2.5,
+        "observations": 1
+      }
+    ]
+  },
+  {
+    "stationId": "KOMK",
+    "targetDate": "2026-12-30",
+    "window": "day",
+    "startsAt": "2026-12-30T17:00:00.000Z",
+    "endsAt": "2026-12-31T01:00:00.000Z",
+    "obtainedAt": "2026-12-31T02:09:12.718Z",
+    "tempC": 1.1,
+    "precipMm": 0.8,
+    "windSpeedMs": 0.911,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 87.5,
+    "windGustCoveragePct": 0,
+    "tempCoveragePct": 87.5,
+    "precipCoveragePct": 87.5,
+    "observationCount": 41,
+    "hours": [
+      {
+        "hourEnding": "2026-12-30T18:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1,
+        "windSpeedMs": 1.0266666666666666,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T19:00:00.000Z",
+        "tempMinC": null,
+        "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
+        "precipMm": null,
+        "observations": 0
+      },
+      {
+        "hourEnding": "2026-12-30T20:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 1.1,
+        "windSpeedMs": 1.79,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-30T21:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1,
+        "windSpeedMs": 0.1711111111111111,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 9
+      },
+      {
+        "hourEnding": "2026-12-30T22:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1.1,
+        "windSpeedMs": 0.6,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 10
+      },
+      {
+        "hourEnding": "2026-12-30T23:00:00.000Z",
+        "tempMinC": 1,
+        "tempMaxC": 1.1,
+        "windSpeedMs": 0.75,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 6
+      },
+      {
+        "hourEnding": "2026-12-31T00:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1,
+        "windSpeedMs": 1.012,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 5
+      },
+      {
+        "hourEnding": "2026-12-31T01:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 0.6,
+        "windSpeedMs": 1.025,
+        "windGustMs": null,
+        "precipMm": 0.8,
+        "observations": 4
+      }
+    ]
+  },
+  {
+    "stationId": "KPAE",
+    "targetDate": "2026-12-30",
+    "window": "day",
+    "startsAt": "2026-12-30T17:00:00.000Z",
+    "endsAt": "2026-12-31T01:00:00.000Z",
+    "obtainedAt": "2026-12-31T02:09:12.718Z",
+    "tempC": 8.3,
+    "precipMm": 1,
+    "windSpeedMs": 3.222,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 75,
+    "windGustCoveragePct": 25,
+    "tempCoveragePct": 75,
+    "precipCoveragePct": 87.5,
+    "observationCount": 26,
+    "hours": [
+      {
+        "hourEnding": "2026-12-30T18:00:00.000Z",
+        "tempMinC": 4.4,
+        "tempMaxC": 5,
+        "windSpeedMs": 3.6,
+        "windGustMs": 8.75,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T19:00:00.000Z",
+        "tempMinC": null,
+        "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
+        "precipMm": null,
+        "observations": 0
+      },
+      {
+        "hourEnding": "2026-12-30T20:00:00.000Z",
+        "tempMinC": 6,
+        "tempMaxC": 7.2,
+        "windSpeedMs": 1.7,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-30T21:00:00.000Z",
+        "tempMinC": 7,
+        "tempMaxC": 8.3,
+        "windSpeedMs": 2.5675,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-30T22:00:00.000Z",
+        "tempMinC": 7.8,
+        "tempMaxC": 8,
+        "windSpeedMs": 2.216666666666667,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T23:00:00.000Z",
+        "tempMinC": 7.8,
+        "tempMaxC": 8,
+        "windSpeedMs": 4.79,
+        "windGustMs": null,
+        "precipMm": 0.5,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-31T00:00:00.000Z",
+        "tempMinC": 7,
+        "tempMaxC": 8,
+        "windSpeedMs": 4.46,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-31T01:00:00.000Z",
+        "tempMinC": null,
+        "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": 12.899999999999999,
+        "precipMm": 0.5,
+        "observations": 1
+      }
+    ]
+  },
+  {
+    "stationId": "KSEA",
+    "targetDate": "2026-12-30",
+    "window": "day",
+    "startsAt": "2026-12-30T17:00:00.000Z",
+    "endsAt": "2026-12-31T01:00:00.000Z",
+    "obtainedAt": "2026-12-31T02:09:12.718Z",
+    "tempC": 9.4,
+    "precipMm": 0,
+    "windSpeedMs": 4.138,
+    "windGustMs": null,
+    "windSpeedCoveragePct": 75,
+    "windGustCoveragePct": 25,
+    "tempCoveragePct": 75,
+    "precipCoveragePct": 87.5,
+    "observationCount": 29,
+    "hours": [
+      {
+        "hourEnding": "2026-12-30T18:00:00.000Z",
+        "tempMinC": 5,
+        "tempMaxC": 6,
+        "windSpeedMs": 2.9299999999999997,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T19:00:00.000Z",
+        "tempMinC": null,
+        "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
+        "precipMm": null,
+        "observations": 0
+      },
+      {
+        "hourEnding": "2026-12-30T20:00:00.000Z",
+        "tempMinC": 8,
+        "tempMaxC": 9,
+        "windSpeedMs": 6.18,
+        "windGustMs": 9.26,
+        "precipMm": 0,
+        "observations": 7
+      },
+      {
+        "hourEnding": "2026-12-30T21:00:00.000Z",
+        "tempMinC": 9,
+        "tempMaxC": 9.4,
+        "windSpeedMs": 4.94875,
+        "windGustMs": 9.77,
+        "precipMm": 0,
+        "observations": 8
+      },
+      {
+        "hourEnding": "2026-12-30T22:00:00.000Z",
+        "tempMinC": 7.8,
+        "tempMaxC": 8,
+        "windSpeedMs": 1.8999999999999997,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T23:00:00.000Z",
+        "tempMinC": 7,
+        "tempMaxC": 7.8,
+        "windSpeedMs": 3.6,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-31T00:00:00.000Z",
+        "tempMinC": 7,
+        "tempMaxC": 8,
+        "windSpeedMs": 5.2700000000000005,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-31T01:00:00.000Z",
+        "tempMinC": null,
+        "tempMaxC": null,
+        "windSpeedMs": null,
+        "windGustMs": null,
+        "precipMm": 0,
+        "observations": 1
+      }
+    ]
+  },
+  {
+    "stationId": "TALPE",
+    "targetDate": "2026-12-30",
+    "window": "day",
+    "startsAt": "2026-12-30T17:00:00.000Z",
+    "endsAt": "2026-12-31T01:00:00.000Z",
+    "obtainedAt": "2026-12-31T02:09:12.718Z",
+    "tempC": 1.3,
+    "precipMm": null,
+    "windSpeedMs": 1.207,
+    "windGustMs": 4.45,
+    "windSpeedCoveragePct": 100,
+    "windGustCoveragePct": 100,
+    "tempCoveragePct": 100,
+    "precipCoveragePct": null,
+    "observationCount": 26,
+    "hours": [
+      {
+        "hourEnding": "2026-12-30T18:00:00.000Z",
+        "tempMinC": -0.3,
+        "tempMaxC": -0.2,
+        "windSpeedMs": 2.223333333333333,
+        "windGustMs": 3.8899999999999997,
+        "precipMm": null,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T19:00:00.000Z",
+        "tempMinC": -0.2,
+        "tempMaxC": 0,
+        "windSpeedMs": 1.1124999999999998,
+        "windGustMs": 4.45,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-30T20:00:00.000Z",
+        "tempMinC": 0.1,
+        "tempMaxC": 0.6,
+        "windSpeedMs": 1.11,
+        "windGustMs": 4.45,
+        "precipMm": null,
+        "observations": 3
+      },
+      {
+        "hourEnding": "2026-12-30T21:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1.3,
+        "windSpeedMs": 0.695,
+        "windGustMs": 2.5,
+        "precipMm": null,
+        "observations": 2
+      },
+      {
+        "hourEnding": "2026-12-30T22:00:00.000Z",
+        "tempMinC": 0.6,
+        "tempMaxC": 1.2,
+        "windSpeedMs": 1.39,
+        "windGustMs": 3.3299999999999996,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-30T23:00:00.000Z",
+        "tempMinC": 0.5,
+        "tempMaxC": 0.6,
+        "windSpeedMs": 1.5975,
+        "windGustMs": 3.61,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-31T00:00:00.000Z",
+        "tempMinC": 0.4,
+        "tempMaxC": 0.6,
+        "windSpeedMs": 1.1099999999999999,
+        "windGustMs": 2.2199999999999998,
+        "precipMm": null,
+        "observations": 4
+      },
+      {
+        "hourEnding": "2026-12-31T01:00:00.000Z",
+        "tempMinC": 0.1,
+        "tempMaxC": 0.2,
+        "windSpeedMs": 0.41999999999999993,
+        "windGustMs": 1.1099999999999999,
+        "precipMm": null,
+        "observations": 2
+      }
+    ]
+  }
+]
