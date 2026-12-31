@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:34:35.469Z",
+  "generatedAt": "2026-12-31T01:21:22.495Z",
   "tolerances": {
     "tempC": 1.6666666666666665,
     "precipMm": 1.27,
@@ -1206,8 +1206,8 @@
                 },
                 "1": {
                   "count": 1,
-                  "mae": 0.62,
-                  "bias": 0.62,
+                  "mae": 0.63,
+                  "bias": 0.63,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
@@ -4576,8 +4576,8 @@
                 },
                 "1": {
                   "count": 1,
-                  "mae": 1.21,
-                  "bias": 1.21,
+                  "mae": 1.22,
+                  "bias": 1.22,
                   "withinTolerancePct": 0,
                   "windToleranceMs": 0.894
                 }
@@ -6324,8 +6324,8 @@
                 },
                 "1": {
                   "count": 1,
-                  "mae": 0.4,
-                  "bias": -0.4,
+                  "mae": 0.39,
+                  "bias": -0.39,
                   "withinTolerancePct": 100,
                   "windToleranceMs": 0.894
                 }
